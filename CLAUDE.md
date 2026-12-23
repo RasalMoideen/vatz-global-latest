@@ -132,7 +132,7 @@ Design ideas to apply everywhere:
   posts; header row label + "Latest *thinking.*" + "All insights" on a hairline, 3 bordered cards (1px `--line-strong`, 1.5rem radius, inner padding,
   lilac border + 4px lift on hover) = rounded 16:9 photo under a violet
   overlay (zoom + white up-right arrow on hover), mono category · date, title with lilac em, excerpt, "Read article";
-  1 column ≤860px). Posts are SAMPLE placeholders (no real blog yet; reuse svc-*.jpg) linking to `insights.html`;
+  1 column ≤860px). Posts are SAMPLE placeholders (no real blog yet; reuse svc-*.jpg) linking to `page-templates/insights/<slug>.html` (planned single posts; same 3 as the newest on the Insights page);
   in WordPress replace the list with a WP_Query loop (posts_per_page 3), CTA = **simple, centred** (Dec 22 2026; client rejected a screen-view CTA and an oversized title): mono eyebrow,
   "Let's build what's *next.*" at normal `.hm-h2` size (data-split, serif lilac em), short line, Start a project /
   Meet VATZ Global buttons, then email + phone as icon-only round links (SVG mail / phone, aria-label + title).
@@ -190,6 +190,44 @@ Design ideas to apply everywhere:
   `services/<slug>.html`. 03 "Six services. *One way* of working." = 4 commitment steps on a dashed line that draws
   on reveal (2 cols ≤1100, line hidden). 04 Ways to engage = ONE rounded comparison card (Model / What it is /
   Typical work rows + UP_FRONT / SEPARATE footer). CTA = home/About `hm-cta`. Photos reuse `home/svc-*.jpg`.
+- **Approach** (`ap-`, dark; Dec 23 2026; block 5e in style.css; `pages/approach.js`) — hero = shared `.page-hero`
+  (title "Strategy, creativity and technology, *in step*", buttons Start a project / How a project runs ↓). 01 Connect the
+  dots: copy (`[data-words]` positioning line, 3 hairline keys) + **hub diagram** (`.ap-hub`, inline SVG: Creative /
+  Marketing / Media / Technology nodes on a turning dashed orbit, lilac pulses travel the dashed spokes into a violet
+  "Your goals" core with ripples; HTML labels with `CAP_0X` chips; CSS only, `data-pause-offscreen`). 02 How a project
+  runs (on `--bg-2`): the 4 commitment steps as **phases** (`PHASE_0X`, lead, "What happens" list + "Who's involved"
+  tags) beside a **sticky dial** (4 arc segments light up to the active phase, lilac hand turns, centre numeral rolls,
+  mono caption); approach.js (`[data-ap-run]`) = mid-screen IntersectionObserver like services.js, root gets
+  `.is-live`; without JS / ≤860px the dial is hidden. 03 Our role: framed `approach-meeting.jpg` (glass tag) + ONE
+  rounded 2×2 hairline card (`OWN_0X`: relationship, requirements, coordination, quality). 04 Clear from day one (on
+  `--bg-2`): **project brief card** (Scope / Deliverables / Timeline / Pricing rows, ticks pop in on reveal, "Quoted
+  separately" tags) + slim hairline row of the 3 engagement models linking to services#sv-engage-title. 05 What guides
+  us: centred "A clear purpose. A future-ready *mindset.*" + quality / innovation / collaboration / continuous
+  improvement as large words in hairline columns (4/2/1). CTA = `hm-cta`.
+- **Work** (`wk-`, dark; Dec 23 2026; block 5f in style.css; `pages/work.js`) — **no real client work yet**, so the
+  page shows KINDS of work (deliverable types from the PDF's service lists), never invented clients, names or results.
+  Hero = shared `.page-hero` ("Ideas, made *real*", buttons Start a project / Browse the work ↓). 01 The work: filter
+  chips (All + 6 services with counts, `aria-pressed`, live "Showing X of 12") over an editorial grid of 12 image
+  tiles (3 equal cards per row, client asked Dec 23 2026; 2 ≤1100px, 1 ≤560px; photo under violet overlay, text at the
+  bottom: `WORK_0X` chip + mono service, title with lilac em, one line; glass up-right arrow; each links to
+  `services/<slug>.html`). work.js toggles `hidden` per `data-wk-cat`; filtered matches fade in, same 3 columns;
+  the bar starts `hidden` (no JS = all tiles, no filter). Swap tiles for real case studies when supplied (WordPress:
+  "project" CPT loop + service taxonomy -> `data-wk-cat`). 02 How the work connects (on `--bg-2`): 3 example goals
+  (Launch a brand / Grow your presence / Simplify operations) as hairline rows, each a chain of 4 capability nodes on
+  a dashed line that draws in (nodes pop in turn, triangle notch at the end; vertical ≤560px). 03 full-bleed
+  vision-summit band (srcset) with the PDF hero line "Creative thinking. Digital impact. Technology in *motion.*".
+  CTA = `hm-cta`.
+- **Insights** (`ins-`, dark; Dec 23 2026; block 5g in style.css; `pages/insights.js`) — client asked for the SAME
+  card as the home 05 Insights section: every article is a `.hm-in-card` / `.hm-in-link` (section 5 CSS, unchanged)
+  with an added "N min read" in the meta. Hero = shared `.page-hero` ("Thinking that moves brands *forward*"). 01 The
+  journal: hm-in-head ("Latest *thinking.*"), toolbar = topic chips (reuses the Work chip classes `.wk-chip` /
+  `.wk-filter-btns` / `.wk-count`) + pill search field + live count; ONE list (3 per row, 2 ≤1100, 1 ≤860): the
+  newest post `.ins-feature` spans the row with the photo left and a FEATURED chip while unfiltered, and becomes a
+  normal card when a topic/search is active (`.is-filtered`). Search = every word must appear in category, title or
+  excerpt (typing debounced 180ms); changes animate (FLIP in insights.js: leaving fade out, staying glide, new fade in; featured fades when it changes shape; instant under reduced motion); tight card gap (~1rem); no match -> dashed empty state (fades in) + "Show all articles". `?topic=<slug>` preselects a topic. Toolbar starts
+  `hidden` (no JS = all cards). 9 SAMPLE posts (placeholders; the newest 3 = the home cards); cards link to
+  `insights/<slug>.html` (planned single-post pages; home cards link there too). WordPress: main loop with category
+  slug -> `data-ins-cat`, first post = feature, `the_posts_pagination()`. CTA = `hm-cta`.
 
 ## File structure
 ```
@@ -206,6 +244,9 @@ assets/js/pages/           Page-specific JS, one file per page that needs it
   home.js                  Scroll/pointer engine for the home page (hero, marquee, reel, card light, headings)
   contact.js               Contact form validation + mailto fallback
   services.js              Services chapters: active chapter -> sticky frame photo/caption/tick
+  approach.js              Approach phases: active phase -> sticky dial (segments, hand, numeral, caption)
+  work.js                  Work grid filter (chips -> tiles by data-wk-cat, live count)
+  insights.js              Insights list: topic chips + search, featured card, empty state, ?topic=
 assets/images/favicon.svg
 assets/images/home/        Self-hosted Unsplash photos for the home page (+ CREDITS.txt). svc-*.jpg are no longer
                            used on home; kept for the service detail pages.
@@ -230,9 +271,9 @@ white versions). ≤860px: photo hidden, number + name only (no arrow/descriptor
 (600–1100px): rows on top, photo as a wide band filling the space below. Short landscape (≤500px tall): no photo,
 compact rows. Verified to fit without scrolling from 320×568 to 2560×1440 (rules at the end of style.css).
 Captions reuse site lines only.
-**All inner pages go in `page-templates/`** (built: `about.html`, `contact.html`, `services.html`). Planned:
-`services/{digital-marketing,branding,web-software,ui-ux,media-production,ai-automation}.html`, `approach.html`,
-`work.html`, `insights.html`, `privacy.html`, `terms.html` — all inside `page-templates/`.
+**All inner pages go in `page-templates/`** (built: `about.html`, `contact.html`, `services.html`, `approach.html`, `work.html`, `insights.html`). Planned:
+`services/{digital-marketing,branding,web-software,ui-ux,media-production,ai-automation}.html`,
+`insights/<slug>.html` (single posts), `privacy.html`, `terms.html` — all inside `page-templates/`.
 
 Path rules:
 - `index.html` (root) links to inner pages as `page-templates/<page>.html`.
@@ -255,7 +296,7 @@ breadcrumb, then design the page's own layouts (see Design concept).
 JS auto-sets `aria-current="page"` on nav links by comparing resolved paths, so it works at any folder depth.
 
 ## Coding standards
-- Local CSS/JS links carry a cache-busting `?v=YYYYMMDD` (currently `20261223u`); bump it on every page when CSS/JS
+- Local CSS/JS links carry a cache-busting `?v=YYYYMMDD` (currently `20261223z`); bump it on every page when CSS/JS
   changes so browsers fetch the new files (WordPress: use the `ver` argument of `wp_enqueue_*`).
 - Semantic HTML5, one `<h1>` per page, sections use `aria-labelledby`, skip link, visible `:focus-visible`.
 - Accessibility: keyboard-operable menus (Esc closes, `aria-expanded`), `prefers-reduced-motion` respected,
@@ -271,7 +312,7 @@ JS auto-sets `aria-current="page"` on nav links by comparing resolved paths, so 
   with a guard (`if (!el) return;`) and run immediately (defer = DOM is ready). Only create one if the page
   needs JS. Shared helpers used by 2+ pages (e.g. `[data-words]`) stay in main.js.
   Looping CSS animations (spins, pulses): add `data-pause-offscreen` to a sized ancestor (not a 0×0 box) — main.js
-  toggles `.is-paused` and CSS pauses every animation inside it. Page files: home.js, contact.js, services.js.
+  toggles `.is-paused` and CSS pauses every animation inside it. Page files: home.js, contact.js, services.js, approach.js, work.js, insights.js.
 - Breakpoints: 1100px (mobile nav), 860px (stacking), 560px (small phones).
 
 ## Security rules
@@ -299,5 +340,8 @@ JS auto-sets `aria-current="page"` on nav links by comparing resolved paths, so 
 - [x] About page (page-templates/about.html) — dark (Dec 14 2026), updated to the newer home design system (Dec 23 2026); awaiting client review.
 - [x] Contact page (page-templates/contact.html) — dark (Dec 14 2026); form uses mailto fallback until a backend exists.
 - [x] Services page (page-templates/services.html) — Dec 23 2026; awaiting client review.
-- [ ] Remaining inner pages (service detail pages, approach, work, insights, privacy, terms).
+- [x] Approach page (page-templates/approach.html) — Dec 23 2026; awaiting client review.
+- [x] Work page (page-templates/work.html) — Dec 23 2026; work types only until real projects are supplied.
+- [x] Insights page (page-templates/insights.html) — Dec 23 2026; sample posts until a blog exists.
+- [ ] Remaining inner pages (service detail pages, single insight posts, privacy, terms).
 - [ ] Real project/portfolio imagery (Unsplash used for now; swap in client work when supplied).

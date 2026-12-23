@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Security: strict CSP. Move to HTTP response headers in production (see CLAUDE.md). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>Insights — VATZ Global</title>
+  <meta name="description" content="Insights from VATZ Global: practical notes on digital marketing, branding, web and software, UI/UX, photography and media, and AI automation.">
+  <meta name="theme-color" content="#08060D">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VATZ Global">
+  <meta property="og:title" content="Insights — VATZ Global">
+  <meta property="og:description" content="Practical thinking on marketing, branding, web, design, media and AI.">
+  <meta property="og:image" content="../assets/images/logo/vatz-icon.png">
+
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/images/logo/vatz-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&amp;family=Instrument+Serif:ital@0;1&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261223z">
+
+  <script src="../assets/js/main.js?v=20261223z"></script>
+  <script src="../assets/js/pages/insights.js?v=20261223z" defer></script>
+</head>
+<body class="page-insights">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="VATZ Global — Home">
+        <img src="../assets/images/logo/vatz-logo-white.svg" alt="VATZ" width="112" height="39">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu" data-menu-toggle>
+        <i aria-hidden="true"></i><i aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ FULL-SCREEN MENU ============ -->
+  <div class="site-menu" id="site-menu" data-menu inert>
+    <div class="site-menu-panel">
+      <div class="container site-menu-inner">
+        <div class="menu-media" aria-hidden="true">
+          <div class="menu-media-frame">
+          <img data-src="../assets/images/home/hero-abstract-sm.jpg" alt="" width="1200" height="1500" decoding="async" class="is-active">
+          <img data-src="../assets/images/home/company-team.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="../assets/images/home/svc-branding.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="../assets/images/home/approach-meeting.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="../assets/images/home/svc-web.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="../assets/images/home/reel-visual-sm.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="../assets/images/home/vision-summit-sm.jpg" alt="" width="1200" height="1500" decoding="async">
+          </div>
+          <div class="menu-caps">
+          <p class="menu-cap is-active">Beyond digital. Built for <em>growth.</em></p>
+          <p class="menu-cap">Visual · Audio · Tech · <em>Zone.</em></p>
+          <p class="menu-cap">Six capabilities. One connected <em>ecosystem.</em></p>
+          <p class="menu-cap">Understand the need. Deliver with <em>care.</em></p>
+          <p class="menu-cap">Creative thinking. Digital <em>impact.</em></p>
+          <p class="menu-cap">Markets shift. We keep <em>evolving.</em></p>
+          <p class="menu-cap">Let's start a <em>conversation.</em></p>
+          </div>
+        </div>
+
+        <nav class="site-menu-nav" aria-label="Primary">
+          <ul class="menu-list">
+          <li>
+            <a href="about.html" data-menu-item="1">
+              <span class="menu-n">01</span>
+              <span class="menu-w"><span>About</span></span>
+              <span class="menu-d">Who we are</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="services.html" data-menu-item="2">
+              <span class="menu-n">02</span>
+              <span class="menu-w"><span>Services</span></span>
+              <span class="menu-d">Six capabilities</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="approach.html" data-menu-item="3">
+              <span class="menu-n">03</span>
+              <span class="menu-w"><span>Approach</span></span>
+              <span class="menu-d">How we work</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="work.html" data-menu-item="4">
+              <span class="menu-n">04</span>
+              <span class="menu-w"><span>Work</span></span>
+              <span class="menu-d">Our work</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="insights.html" data-menu-item="5">
+              <span class="menu-n">05</span>
+              <span class="menu-w"><span>Insights</span></span>
+              <span class="menu-d">Ideas &amp; notes</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="contact.html" data-menu-item="6">
+              <span class="menu-n">06</span>
+              <span class="menu-w"><span>Contact</span></span>
+              <span class="menu-d">Start a conversation</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          </ul>
+        </nav>
+
+        <div class="site-menu-foot">
+          <a class="menu-contact" href="mailto:vatzglobal@gmail.com">vatzglobal@gmail.com</a>
+          <a class="menu-contact" href="tel:+918111868800">+91 8111 86 88 00</a>
+          <a class="btn btn-light" href="contact.html">Start a project <span class="btn-dot" aria-hidden="true"></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <!-- Shared inner-page hero (same pattern as the other inner pages). -->
+    <section class="page-hero ins-hero" aria-labelledby="ins-title">
+      <div class="page-hero-grid" aria-hidden="true"></div>
+      <div class="container">
+        <nav class="crumbs reveal" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="insights.html" aria-current="page">Insights</a></li>
+          </ol>
+        </nav>
+
+        <p class="page-hero-kicker reveal"><span class="hm-dot" aria-hidden="true"></span>Insights · Ideas &amp; notes</p>
+        <h1 class="page-title reveal" id="ins-title">Thinking that moves brands <em>forward</em><span class="page-title-dot" aria-hidden="true"></span></h1>
+
+        <div class="page-hero-foot reveal">
+          <p class="page-lede">Practical notes on marketing, branding, web, design, media and AI, from the team that connects them.</p>
+          <div class="page-hero-actions">
+            <a class="btn btn-violet" href="#ins-all-title">Browse articles <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a>
+            <a class="btn btn-ghost" href="contact.html">Start a project <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAMPLE posts for the static build: titles, excerpts, dates and read times are
+         placeholders (the newest three match the home page). Cards reuse the home article
+         card (.hm-in-card / .hm-in-link, section 5). WordPress: the first item (.ins-feature)
+         = the newest post; then the main loop of the rest with the_permalink(),
+         the_post_thumbnail(), the category (slug -> data-ins-cat), get_the_date(),
+         the_title(), get_the_excerpt(), plus the_posts_pagination(). -->
+
+    <!-- ============ 01 ARTICLES ============ -->
+    <!-- One list: the newest post is featured (spans the row, photo beside text); topic
+         chips + search filter the list (insights.js) and, while filtered, the featured post
+         becomes a normal card. The toolbar starts hidden, so without JS every card shows. -->
+    <section class="ins-all section" aria-labelledby="ins-all-title">
+      <div class="container">
+        <header class="hm-in-head">
+          <div class="hm-in-head-main">
+            <span class="index-label"><span>01</span> The journal</span>
+            <h2 id="ins-all-title" class="hm-h2 reveal">Latest <em>thinking.</em></h2>
+          </div>
+          <p class="ins-head-note reveal">Notes from across our six capabilities, newest first.</p>
+        </header>
+
+        <div class="ins-tools" data-ins-tools hidden>
+          <div class="wk-filter-btns" role="group" aria-label="Filter articles by topic">
+            <button type="button" class="wk-chip ins-chip" data-ins-btn="all" aria-pressed="true">All <span class="wk-chip-n">9</span></button>
+            <button type="button" class="wk-chip ins-chip" data-ins-btn="growth" aria-pressed="false">Growth <span class="wk-chip-n">1</span></button>
+            <button type="button" class="wk-chip ins-chip" data-ins-btn="branding" aria-pressed="false">Branding <span class="wk-chip-n">2</span></button>
+            <button type="button" class="wk-chip ins-chip" data-ins-btn="ai" aria-pressed="false">AI &amp; Automation <span class="wk-chip-n">1</span></button>
+            <button type="button" class="wk-chip ins-chip" data-ins-btn="web" aria-pressed="false">Web <span class="wk-chip-n">1</span></button>
+            <button type="button" class="wk-chip ins-chip" data-ins-btn="uiux" aria-pressed="false">UI/UX <span class="wk-chip-n">1</span></button>
+            <button type="button" class="wk-chip ins-chip" data-ins-btn="media" aria-pressed="false">Media <span class="wk-chip-n">1</span></button>
+            <button type="button" class="wk-chip ins-chip" data-ins-btn="process" aria-pressed="false">Process <span class="wk-chip-n">2</span></button>
+          </div>
+          <div class="ins-search">
+            <label class="visually-hidden" for="ins-q">Search articles</label>
+            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg>
+            <input class="ins-input" id="ins-q" type="search" placeholder="Search articles" autocomplete="off" data-ins-q>
+          </div>
+          <p class="wk-count ins-count" data-ins-count aria-live="polite">Showing 9 of 9</p>
+        </div>
+
+        <ul class="hm-in-grid ins-grid" data-ins-grid>
+          <li class="hm-in-card ins-card ins-feature reveal" data-ins-cat="growth">
+            <a class="hm-in-link" href="insights/growth-starts-with-measurement.html">
+              <span class="hm-in-media">
+                <img src="../assets/images/home/svc-marketing.jpg" alt="" width="1200" height="855" loading="lazy" decoding="async">
+                <span class="hm-in-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+              </span>
+              <span class="ins-feature-body">
+              <span class="hm-chip ins-flag">FEATURED</span>
+              <span class="hm-in-meta"><span class="hm-in-cat">Growth</span><time datetime="2026-12-18">18 Dec 2026</time><span class="ins-read">4 min read</span></span>
+              <h3 class="hm-in-title">Growth starts with knowing what to <em>measure</em></h3>
+              <span class="hm-in-excerpt">Before a campaign goes live, agree on the goals, the audience and the signals that show real progress.</span>
+              <span class="hm-in-more">Read article <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+              </span>
+            </a>
+          </li>
+          <li class="hm-in-card ins-card reveal" data-ins-cat="branding">
+            <a class="hm-in-link" href="insights/brand-consistency.html">
+              <span class="hm-in-media">
+                <img src="../assets/images/home/svc-branding.jpg" alt="" width="1200" height="1500" loading="lazy" decoding="async">
+                <span class="hm-in-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+              </span>
+              <span class="hm-in-meta"><span class="hm-in-cat">Branding</span><time datetime="2026-12-09">9 Dec 2026</time><span class="ins-read">5 min read</span></span>
+              <h3 class="hm-in-title">Consistency is your brand’s quiet <em>advantage</em></h3>
+              <span class="hm-in-excerpt">A clear, consistent presence across every touchpoint builds recognition long before a customer reaches out.</span>
+              <span class="hm-in-more">Read article <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+            </a>
+          </li>
+          <li class="hm-in-card ins-card reveal" data-ins-cat="ai">
+            <a class="hm-in-link" href="insights/where-automation-helps.html">
+              <span class="hm-in-media">
+                <img src="../assets/images/home/svc-ai.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async">
+                <span class="hm-in-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+              </span>
+              <span class="hm-in-meta"><span class="hm-in-cat">AI &amp; Automation</span><time datetime="2026-11-27">27 Nov 2026</time><span class="ins-read">6 min read</span></span>
+              <h3 class="hm-in-title">Where automation actually helps a growing <em>business</em></h3>
+              <span class="hm-in-excerpt">Start with the repetitive work. Small, well-chosen automations free your team for the work that needs people.</span>
+              <span class="hm-in-more">Read article <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+            </a>
+          </li>
+          <li class="hm-in-card ins-card reveal" data-ins-cat="web">
+            <a class="hm-in-link" href="insights/website-is-a-tool.html">
+              <span class="hm-in-media">
+                <img src="../assets/images/home/svc-web.jpg" alt="" width="1200" height="1500" loading="lazy" decoding="async">
+                <span class="hm-in-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+              </span>
+              <span class="hm-in-meta"><span class="hm-in-cat">Web</span><time datetime="2026-11-14">14 Nov 2026</time><span class="ins-read">5 min read</span></span>
+              <h3 class="hm-in-title">Your website is a tool, not a <em>brochure</em></h3>
+              <span class="hm-in-excerpt">Design it around what visitors need to do next, and keep it maintained long after launch day.</span>
+              <span class="hm-in-more">Read article <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+            </a>
+          </li>
+          <li class="hm-in-card ins-card reveal" data-ins-cat="uiux">
+            <a class="hm-in-link" href="insights/prototype-first.html">
+              <span class="hm-in-media">
+                <img src="../assets/images/home/svc-uiux.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async">
+                <span class="hm-in-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+              </span>
+              <span class="hm-in-meta"><span class="hm-in-cat">UI/UX</span><time datetime="2026-10-31">31 Oct 2026</time><span class="ins-read">4 min read</span></span>
+              <h3 class="hm-in-title">Prototype first, build <em>second</em></h3>
+              <span class="hm-in-excerpt">Wireframes and clickable prototypes surface problems while they are still quick and cheap to fix.</span>
+              <span class="hm-in-more">Read article <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+            </a>
+          </li>
+          <li class="hm-in-card ins-card reveal" data-ins-cat="media">
+            <a class="hm-in-link" href="insights/product-photos-explain.html">
+              <span class="hm-in-media">
+                <img src="../assets/images/home/svc-media.jpg" alt="" width="1200" height="1500" loading="lazy" decoding="async">
+                <span class="hm-in-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+              </span>
+              <span class="hm-in-meta"><span class="hm-in-cat">Media</span><time datetime="2026-10-17">17 Oct 2026</time><span class="ins-read">4 min read</span></span>
+              <h3 class="hm-in-title">Let your product photos do the <em>explaining</em></h3>
+              <span class="hm-in-excerpt">Good product photography answers a customer’s questions before they think to ask them.</span>
+              <span class="hm-in-more">Read article <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+            </a>
+          </li>
+          <li class="hm-in-card ins-card reveal" data-ins-cat="process">
+            <a class="hm-in-link" href="insights/retainer-or-project.html">
+              <span class="hm-in-media">
+                <img src="../assets/images/home/approach-meeting.jpg" alt="" width="1400" height="934" loading="lazy" decoding="async">
+                <span class="hm-in-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+              </span>
+              <span class="hm-in-meta"><span class="hm-in-cat">Process</span><time datetime="2026-10-03">3 Oct 2026</time><span class="ins-read">5 min read</span></span>
+              <h3 class="hm-in-title">Retainer or project? Choosing the right <em>engagement</em></h3>
+              <span class="hm-in-excerpt">Ongoing support suits work that never stops. Defined projects suit work with a clear finish line.</span>
+              <span class="hm-in-more">Read article <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+            </a>
+          </li>
+          <li class="hm-in-card ins-card reveal" data-ins-cat="branding">
+            <a class="hm-in-link" href="insights/brand-guidelines.html">
+              <span class="hm-in-media">
+                <img src="../assets/images/home/hero-abstract-sm.jpg" alt="" width="1440" height="1080" loading="lazy" decoding="async">
+                <span class="hm-in-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+              </span>
+              <span class="hm-in-meta"><span class="hm-in-cat">Branding</span><time datetime="2026-09-19">19 Sep 2026</time><span class="ins-read">6 min read</span></span>
+              <h3 class="hm-in-title">What brand guidelines should actually <em>include</em></h3>
+              <span class="hm-in-excerpt">Logo rules are only the start. Colour, type, tone of voice and real examples keep everyone consistent.</span>
+              <span class="hm-in-more">Read article <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+            </a>
+          </li>
+          <li class="hm-in-card ins-card reveal" data-ins-cat="process">
+            <a class="hm-in-link" href="insights/one-partner-or-many.html">
+              <span class="hm-in-media">
+                <img src="../assets/images/home/company-team.jpg" alt="" width="1400" height="934" loading="lazy" decoding="async">
+                <span class="hm-in-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+              </span>
+              <span class="hm-in-meta"><span class="hm-in-cat">Process</span><time datetime="2026-09-05">5 Sep 2026</time><span class="ins-read">5 min read</span></span>
+              <h3 class="hm-in-title">One partner or many suppliers? The cost of <em>coordination</em></h3>
+              <span class="hm-in-excerpt">When creative, marketing and technology work to one plan, far less gets lost between teams.</span>
+              <span class="hm-in-more">Read article <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="ins-empty" data-ins-empty hidden>
+          <span class="hm-glyph ab-glyph-dash" aria-hidden="true"></span>
+          <p>No articles match that yet.</p>
+          <button type="button" class="btn btn-ghost" data-ins-reset>Show all articles</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <!-- Same as the other pages: simple, centred. -->
+    <section class="hm-cta" aria-labelledby="cta-title">
+      <div class="container hm-cta-inner">
+        <p class="hm-cta-eyebrow"><span class="hm-dot" aria-hidden="true"></span>Ideas into action</p>
+        <h2 id="cta-title" class="hm-h2 hm-cta-title reveal">Let's build what's <em>next.</em></h2>
+        <p class="hm-cta-lead reveal">Tell us what you need. We'll bring the right expertise — with scope, timeline and pricing defined up front.</p>
+        <div class="hm-cta-actions reveal">
+          <a class="btn btn-violet" href="contact.html">Start a project <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+          <a class="btn btn-ghost" href="services.html">Explore services</a>
+        </div>
+        <ul class="hm-cta-icons reveal">
+          <li><a class="hm-cta-icon" href="mailto:vatzglobal@gmail.com" aria-label="Email vatzglobal@gmail.com" title="vatzglobal@gmail.com"><svg class="ico" viewBox="0 0 24 24" focusable="false"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></a></li>
+          <li><a class="hm-cta-icon" href="tel:+918111868800" aria-label="Call +91 8111 86 88 00" title="+91 8111 86 88 00"><svg class="ico" viewBox="0 0 24 24" focusable="false"><path d="M6.6 3.5h2.6l1.5 4.2-2 1.4a11 11 0 0 0 6.2 6.2l1.4-2 4.2 1.5v2.6A2.1 2.1 0 0 1 18.4 19.5 15.5 15.5 0 0 1 4.5 5.6 2.1 2.1 0 0 1 6.6 3.5z"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="../assets/images/logo/vatz-global-white.svg" alt="VATZ Global" width="168" height="79">
+          <p>A creative, digital and technology solutions company. Beyond digital. Built for growth.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <div>
+            <h3 class="footer-heading">Company</h3>
+            <ul>
+              <li><a href="about.html">About</a></li>
+              <li><a href="approach.html">Approach</a></li>
+              <li><a href="work.html">Work</a></li>
+              <li><a href="insights.html">Insights</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Services</h3>
+            <ul>
+              <li><a href="services/digital-marketing.html">Digital Marketing</a></li>
+              <li><a href="services/branding.html">Branding &amp; Design</a></li>
+              <li><a href="services/web-software.html">Web &amp; Software</a></li>
+              <li><a href="services/ui-ux.html">UI/UX Design</a></li>
+              <li><a href="services/media-production.html">Media Production</a></li>
+              <li><a href="services/ai-automation.html">AI &amp; Automation</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Contact</h3>
+            <ul>
+              <li><a href="mailto:vatzglobal@gmail.com">vatzglobal@gmail.com</a></li>
+              <li><a href="tel:+918111868800">+91 8111 86 88 00</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <p class="footer-mark" aria-hidden="true">VATZ</p>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> VATZ Global. All rights reserved.</span>
+        <span class="footer-acronym">Visual • Audio • Tech • Zone</span>
+        <span><a href="privacy.html">Privacy</a> <span aria-hidden="true">/</span> <a href="terms.html">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+  <!-- Floating WhatsApp contact (every page). The bubble pops up once per visit
+       (main.js initWhatsApp); hidden without JS. -->
+  <div class="wa-float-wrap" data-wa>
+    <div class="wa-tip" data-wa-tip hidden>
+      <button class="wa-tip-close" type="button" aria-label="Dismiss" data-wa-close><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+      <span class="wa-tip-k"><span class="wa-tip-live" aria-hidden="true"></span>VATZ Global</span>
+      <p class="wa-tip-text">Hi there! Have a project in mind? Chat with us on WhatsApp.</p>
+      <a class="wa-tip-go" href="https://wa.me/918111868800?text=Hi%20VATZ%20Global%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">Start a chat <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span></a>
+    </div>
+    <a class="wa-float" href="https://wa.me/918111868800?text=Hi%20VATZ%20Global%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat with VATZ Global on WhatsApp (opens in a new tab)">
+      <svg class="wa-float-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+    </a>
+  </div>
+</body>
+</html>
