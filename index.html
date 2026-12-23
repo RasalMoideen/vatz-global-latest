@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Security: strict CSP. Move to HTTP response headers in production (see CLAUDE.md). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>VATZ Global — Creative, Digital &amp; Technology Solutions</title>
+  <meta name="description" content="VATZ Global is a creative, digital and technology solutions company helping businesses build stronger brands, grow their presence and move forward.">
+  <meta name="theme-color" content="#08060D">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VATZ Global">
+  <meta property="og:title" content="VATZ Global — Beyond digital. Built for growth.">
+  <meta property="og:description" content="Branding, digital marketing, web &amp; software, UI/UX, media production and AI automation — one connected partner for business growth.">
+  <meta property="og:image" content="assets/images/logo/vatz-icon.png">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/logo/vatz-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&amp;family=Instrument+Serif:ital@0;1&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261223u">
+  <link rel="preload" as="image" href="assets/images/home/hero-abstract.jpg" imagesrcset="assets/images/home/hero-abstract-sm.jpg 1440w, assets/images/home/hero-abstract.jpg 2880w" imagesizes="(max-width: 860px) 190vw, 125vw">
+
+  <script src="assets/js/main.js?v=20261223u"></script>
+  <script src="assets/js/pages/home.js?v=20261223u" defer></script>
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="hm-loader" aria-hidden="true">
+    <div class="hm-loader-inner">
+      <img src="assets/images/logo/vatz-icon-white.svg" alt="" width="56" height="35">
+      <span class="hm-loader-bar"><i></i></span>
+      <span class="hm-loader-tag">Beyond digital. Built for growth.</span>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="VATZ Global — Home">
+        <img src="assets/images/logo/vatz-logo-white.svg" alt="VATZ" width="112" height="39">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu" data-menu-toggle>
+        <i aria-hidden="true"></i><i aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ FULL-SCREEN MENU ============ -->
+  <div class="site-menu" id="site-menu" data-menu inert>
+    <div class="site-menu-panel">
+      <div class="container site-menu-inner">
+        <div class="menu-media" aria-hidden="true">
+          <div class="menu-media-frame">
+          <img data-src="assets/images/home/hero-abstract-sm.jpg" alt="" width="1200" height="1500" decoding="async" class="is-active">
+          <img data-src="assets/images/home/company-team.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="assets/images/home/svc-branding.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="assets/images/home/approach-meeting.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="assets/images/home/svc-web.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="assets/images/home/reel-visual-sm.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="assets/images/home/vision-summit-sm.jpg" alt="" width="1200" height="1500" decoding="async">
+          </div>
+          <div class="menu-caps">
+          <p class="menu-cap is-active">Beyond digital. Built for <em>growth.</em></p>
+          <p class="menu-cap">Visual · Audio · Tech · <em>Zone.</em></p>
+          <p class="menu-cap">Six capabilities. One connected <em>ecosystem.</em></p>
+          <p class="menu-cap">Understand the need. Deliver with <em>care.</em></p>
+          <p class="menu-cap">Creative thinking. Digital <em>impact.</em></p>
+          <p class="menu-cap">Markets shift. We keep <em>evolving.</em></p>
+          <p class="menu-cap">Let's start a <em>conversation.</em></p>
+          </div>
+        </div>
+
+        <nav class="site-menu-nav" aria-label="Primary">
+          <ul class="menu-list">
+          <li>
+            <a href="page-templates/about.html" data-menu-item="1">
+              <span class="menu-n">01</span>
+              <span class="menu-w"><span>About</span></span>
+              <span class="menu-d">Who we are</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="page-templates/services.html" data-menu-item="2">
+              <span class="menu-n">02</span>
+              <span class="menu-w"><span>Services</span></span>
+              <span class="menu-d">Six capabilities</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="page-templates/approach.html" data-menu-item="3">
+              <span class="menu-n">03</span>
+              <span class="menu-w"><span>Approach</span></span>
+              <span class="menu-d">How we work</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="page-templates/work.html" data-menu-item="4">
+              <span class="menu-n">04</span>
+              <span class="menu-w"><span>Work</span></span>
+              <span class="menu-d">Our work</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="page-templates/insights.html" data-menu-item="5">
+              <span class="menu-n">05</span>
+              <span class="menu-w"><span>Insights</span></span>
+              <span class="menu-d">Ideas &amp; notes</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="page-templates/contact.html" data-menu-item="6">
+              <span class="menu-n">06</span>
+              <span class="menu-w"><span>Contact</span></span>
+              <span class="menu-d">Start a conversation</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          </ul>
+        </nav>
+
+        <div class="site-menu-foot">
+          <a class="menu-contact" href="mailto:vatzglobal@gmail.com">vatzglobal@gmail.com</a>
+          <a class="menu-contact" href="tel:+918111868800">+91 8111 86 88 00</a>
+          <a class="btn btn-light" href="page-templates/contact.html">Start a project <span class="btn-dot" aria-hidden="true"></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO: the VATZ aperture (pinned, scroll-driven) ============ -->
+    <section class="hm-hero" aria-labelledby="hero-title" data-hero>
+      <div class="hm-hero-pin">
+        <div class="hm-hero-media" aria-hidden="true">
+          <img fetchpriority="high" src="assets/images/home/hero-abstract.jpg" srcset="assets/images/home/hero-abstract-sm.jpg 1440w, assets/images/home/hero-abstract.jpg 2880w" sizes="(max-width: 860px) 190vw, 125vw" alt="" width="2880" height="2160" decoding="async">
+          <span class="hm-hero-sheen"></span>
+        </div>
+
+        <div class="hm-ap-wrap" aria-hidden="true">
+          <svg class="hm-ap" viewBox="-160 -263 1400 900" preserveAspectRatio="xMidYMid meet" focusable="false" data-aperture>
+            <path class="hm-ap-cover" fill-rule="evenodd" d="M-8000,-8000H9080V8374H-8000ZM522.7,373.55l-99.62-199.25-99.63,199.25h-82.1L386.59,83.07c15.03-30.06,57.94-30.06,72.97,0l145.24,290.48H522.7ZM281.35,0l-99.62,199.25L82.1,0H0l145.24,290.48c15.03,30.07,57.94,30.07,72.97,0L363.45,0H281.35ZM981.41,373.55c-6.52-10.81-10.29-23.49-10.29-37.02s3.73-26.08,10.2-36.86v-.03h-112.19l105.31-210.9c9.58-19.15,8.56-41.47-2.7-59.67-11.27-18.21-30.78-29.07-52.18-29.07h-440.31l19.68,39.37c10.5,21,31.97,34.27,55.43,34.27h86.37v299.91h73.63V73.64h172.83v-.03h12.52l-149.78,299.94H981.41Z"/>
+            <path class="hm-ap-line" d="M522.7,373.55l-99.62-199.25-99.63,199.25h-82.1L386.59,83.07c15.03-30.06,57.94-30.06,72.97,0l145.24,290.48H522.7ZM281.35,0l-99.62,199.25L82.1,0H0l145.24,290.48c15.03,30.07,57.94,30.07,72.97,0L363.45,0H281.35ZM981.41,373.55c-6.52-10.81-10.29-23.49-10.29-37.02s3.73-26.08,10.2-36.86v-.03h-112.19l105.31-210.9c9.58-19.15,8.56-41.47-2.7-59.67-11.27-18.21-30.78-29.07-52.18-29.07h-440.31l19.68,39.37c10.5,21,31.97,34.27,55.43,34.27h86.37v299.91h73.63V73.64h172.83v-.03h12.52l-149.78,299.94H981.41Z"/>
+            <g class="hm-ap-marks">
+              <path d="M459.37,360.86l-28.45-56.89c-3.23-6.47-12.46-6.47-15.69,0l-28.44,56.89c-2.92,5.83,1.32,12.69,7.84,12.69h5.07s46.75,0,46.75,0h5.07C458.04,373.55,462.28,366.69,459.37,360.86Z"/>
+              <path d="M217.36,14.01l-27.79,55.58c-3.23,6.46-12.46,6.46-15.69,0l-27.79-55.58C142.87,7.57,147.55,0,154.75,0h3.6s46.75,0,46.75,0h3.6C215.9,0,220.58,7.57,217.36,14.01Z"/>
+              <path d="M1080,336.53c0,20.45-16.59,37.02-37.03,37.02s-37.02-16.57-37.02-37.02,16.57-37.03,37.02-37.03S1080,316.09,1080,336.53Z"/>
+            </g>
+          </svg>
+        </div>
+
+
+        <div class="container hm-hero-ui">
+          <h1 class="hm-title" id="hero-title">
+            <span class="line"><span class="line-inner">Creative thinking. Digital <em>impact.</em></span></span>
+            <span class="line"><span class="line-inner">Technology in motion.</span></span>
+          </h1>
+          <a class="hm-hero-scroll" href="#company"><i aria-hidden="true"></i>Scroll</a>
+          <p class="hm-hero-meta"><span>Visual</span><span>Audio</span><span>Tech</span><span>Zone</span></p>
+        </div>
+
+        <p class="hm-hero-final"><span>Beyond digital.<br>Built for <em>growth.</em></span></p>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE (decorative; services are listed below) ============ -->
+    <div class="hm-marquee" aria-hidden="true">
+      <div class="hm-marquee-track">
+        <ul>
+          <li>Digital Marketing</li><li>Branding</li><li>Web &amp; Software</li><li>UI/UX Design</li><li>Photography &amp; Film</li><li>AI &amp; Automation</li>
+        </ul>
+        <ul>
+          <li>Digital Marketing</li><li>Branding</li><li>Web &amp; Software</li><li>UI/UX Design</li><li>Photography &amp; Film</li><li>AI &amp; Automation</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ============ DESIGN · BUILD · MARKET (pinned, scroll-driven) ============ -->
+    <section class="hm-dbm" aria-labelledby="dbm-title" data-dbm>
+      <div class="hm-dbm-pin">
+        <div class="container hm-dbm-top">
+          <h2 class="hm-dbm-label" id="dbm-title"><span class="dot" aria-hidden="true"></span>What we do</h2>
+          <span class="hm-dbm-count" aria-hidden="true">01 / 03</span>
+        </div>
+
+        <div class="hm-dbm-stage">
+          <svg class="hm-dbm-shape" viewBox="-260 -260 520 520" aria-hidden="true" focusable="false">
+            <path class="hm-dbm-echo" d=""/>
+            <g class="hm-dbm-g">
+              <path class="hm-dbm-path" d=""/>
+              <circle class="hm-dbm-dot" r="5" cx="0" cy="-150"/>
+            </g>
+          </svg>
+          <ol class="hm-dbm-words">
+            <li class="hm-dbm-item">
+              <p class="hm-dbm-word">Design</p>
+              <p class="hm-dbm-sub">Branding &amp; creative design · UI/UX &amp; product design</p>
+            </li>
+            <li class="hm-dbm-item">
+              <p class="hm-dbm-word">Build</p>
+              <p class="hm-dbm-sub">Web &amp; software development · AI solutions &amp; automation</p>
+            </li>
+            <li class="hm-dbm-item">
+              <p class="hm-dbm-word">Market</p>
+              <p class="hm-dbm-sub">Digital marketing &amp; growth · Photography &amp; media production</p>
+            </li>
+          </ol>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ 01 COMPANY ============ -->
+    <!-- Two columns: title + statement left, framed photo right; below, "connect the dots":
+         one line draws left to right and lights each of the 3 pillars as it reaches it. -->
+    <section class="hm-company section" id="company" aria-labelledby="company-title">
+      <div class="container">
+        <div class="hm-co-head">
+          <div class="hm-co-title">
+            <span class="index-label"><span>01</span> The company</span>
+            <h2 id="company-title" class="hm-h2" data-split>More than individual <em>services.</em></h2>
+            <p class="hm-statement" data-words>
+              VATZ Global is one connected partner that brings creative thinking, digital strategy and technology together to help businesses establish, manage and grow their presence.
+            </p>
+          </div>
+
+          <figure class="hm-media hm-co-media reveal" data-parallax>
+            <img src="assets/images/home/company-team.jpg" alt="A team collaborating around laptops at a shared table" width="1400" height="934" loading="lazy" decoding="async">
+            <figcaption class="hm-glass-tag"><span class="hm-dot" aria-hidden="true"></span>One partner. Every capability, connected.</figcaption>
+          </figure>
+        </div>
+
+        <div class="hm-co-path reveal" data-pause-offscreen>
+          <span class="hm-co-line" aria-hidden="true"><i></i></span>
+          <ul class="hm-co-nodes">
+            <li class="hm-co-node">
+              <span class="hm-co-dot" aria-hidden="true"></span>
+              <span class="hm-co-k">01 · Purpose</span>
+              <h3>Build stronger <em>brands</em></h3>
+              <p>Meaningful brand experiences and a clear, consistent presence across every customer touchpoint.</p>
+            </li>
+            <li class="hm-co-node">
+              <span class="hm-co-dot" aria-hidden="true"></span>
+              <span class="hm-co-k">02 · Approach</span>
+              <h3>Connect the <em>dots</em></h3>
+              <p>Creative, marketing, media and technology capabilities coordinated around your business goals.</p>
+            </li>
+            <li class="hm-co-node">
+              <span class="hm-co-dot" aria-hidden="true"></span>
+              <span class="hm-co-k">03 · Ambition</span>
+              <h3>Grow <em>together</em></h3>
+              <p>A trusted, integrated partner that evolves as your requirements — and technology — change.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE NAME, DECODED (pinned, scroll-driven) ============ -->
+    <section class="hm-reel" aria-labelledby="reel-title" data-reel>
+      <div class="hm-reel-sticky">
+        <div class="hm-reel-frame">
+          <figure class="is-active" data-reel-img><img src="assets/images/home/reel-visual.jpg" srcset="assets/images/home/reel-visual-sm.jpg 1280w, assets/images/home/reel-visual.jpg 2400w" sizes="100vw" alt="" width="2400" height="1600" loading="lazy" decoding="async"></figure>
+          <figure data-reel-img><img src="assets/images/home/reel-audio.jpg" srcset="assets/images/home/reel-audio-sm.jpg 1280w, assets/images/home/reel-audio.jpg 2400w" sizes="100vw" alt="" width="2400" height="1600" loading="lazy" decoding="async"></figure>
+          <figure data-reel-img><img src="assets/images/home/reel-tech.jpg" srcset="assets/images/home/reel-tech-sm.jpg 1280w, assets/images/home/reel-tech.jpg 2400w" sizes="100vw" alt="" width="2400" height="1600" loading="lazy" decoding="async"></figure>
+          <figure data-reel-img><img src="assets/images/home/reel-zone.jpg" srcset="assets/images/home/reel-zone-sm.jpg 1280w, assets/images/home/reel-zone.jpg 2400w" sizes="100vw" alt="" width="2400" height="1597" loading="lazy" decoding="async"></figure>
+        </div>
+
+        <div class="container hm-reel-copy">
+          <div class="hm-reel-top">
+            <span class="index-label"><span>VATZ</span> The name, decoded</span>
+            <h2 id="reel-title" class="visually-hidden">VATZ: Visual, Audio, Tech, Zone</h2>
+          </div>
+
+          <ol class="hm-reel-words">
+            <li class="is-active" data-reel-step>
+              <span class="hm-reel-word"><b>V</b>isual</span>
+              <span class="hm-reel-sub">Brands, design and imagery people remember.</span>
+            </li>
+            <li data-reel-step>
+              <span class="hm-reel-word"><b>A</b>udio</span>
+              <span class="hm-reel-sub">Films, reels and stories that move.</span>
+            </li>
+            <li data-reel-step>
+              <span class="hm-reel-word"><b>T</b>ech</span>
+              <span class="hm-reel-sub">Websites, software and AI that simply work.</span>
+            </li>
+            <li data-reel-step>
+              <span class="hm-reel-word"><b>Z</b>one</span>
+              <span class="hm-reel-sub">One place where every capability connects.</span>
+            </li>
+          </ol>
+
+          <div class="hm-reel-foot" aria-hidden="true">
+            <ul class="hm-reel-index">
+              <li class="is-active" data-reel-key>V</li><li data-reel-key>A</li><li data-reel-key>T</li><li data-reel-key>Z</li>
+            </ul>
+            <span class="hm-reel-bar"><i></i></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 SERVICES ============ -->
+    <!-- Blueprint grid (ref: raycast.com): hairline cells, FIG chips, isometric drawings.
+         The SVGs are generated (true 30deg isometric prisms); colours come from CSS classes. -->
+    <section class="hm-services section" id="services" aria-labelledby="svc-title">
+      <div class="container">
+        <div class="hm-bp">
+          <header class="hm-bp-head">
+            <div class="hm-bp-cell hm-bp-title">
+              <span class="index-label"><span>02</span> What we do</span>
+              <h2 id="svc-title" class="hm-h2" data-split>Six capabilities. <em>One connected</em> ecosystem.</h2>
+            </div>
+            <div class="hm-bp-cell hm-bp-intro reveal">
+              <p>A portfolio built to cover the essential creative, marketing and technology needs of growing businesses — <span class="hm-hl">delivered through a single point of accountability.</span></p>
+              <a class="link-arrow" href="page-templates/services.html">All services <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+            </div>
+          </header>
+
+          <ul class="hm-bp-grid" data-pause-offscreen>
+          <li class="hm-bp-cell hm-bp-card reveal">
+            <a class="hm-bp-link" href="page-templates/services/digital-marketing.html">
+              <span class="hm-bp-top"><span class="hm-bp-fig" aria-hidden="true">FIG_01</span><span class="hm-bp-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span></span>
+              <span class="hm-bp-art"><svg class="hm-iso" viewBox="-54.5 -43.5 174.8 143.5" width="175" height="144" aria-hidden="true" focusable="false"><path class="o-a" d="M114.3 66.0 L65.8 94.0 L65.8 88.0 L114.3 60.0 Z"/><path class="o-b" d="M65.8 94.0 L-48.5 28.0 L-48.5 22.0 L65.8 88.0 Z"/><path class="o-t" d="M0.0 -6.0 L114.3 60.0 L65.8 88.0 L-48.5 22.0 Z"/><path class="o-s" d="M-48.5 22.0 L0.0 -6.0 L114.3 60.0 L114.3 66.0 L65.8 94.0 L-48.5 28.0 Z M0.0 -6.0 L114.3 60.0 L65.8 88.0 L-48.5 22.0 Z M65.8 94.0 L65.8 88.0"/><path class="o-a" d="M7.8 17.5 L-7.8 26.5 L-7.8 4.5 L7.8 -4.5 Z"/><path class="o-b" d="M-7.8 26.5 L-23.4 17.5 L-23.4 -4.5 L-7.8 4.5 Z"/><path class="o-t" d="M-7.8 -13.5 L7.8 -4.5 L-7.8 4.5 L-23.4 -4.5 Z"/><path class="o-s" d="M-23.4 -4.5 L-7.8 -13.5 L7.8 -4.5 L7.8 17.5 L-7.8 26.5 L-23.4 17.5 Z M-7.8 -13.5 L7.8 -4.5 L-7.8 4.5 L-23.4 -4.5 Z M-7.8 26.5 L-7.8 4.5"/><path class="o-a" d="M33.8 32.5 L18.2 41.5 L18.2 5.5 L33.8 -3.5 Z"/><path class="o-b" d="M18.2 41.5 L2.6 32.5 L2.6 -3.5 L18.2 5.5 Z"/><path class="o-t" d="M18.2 -12.5 L33.8 -3.5 L18.2 5.5 L2.6 -3.5 Z"/><path class="o-s" d="M2.6 -3.5 L18.2 -12.5 L33.8 -3.5 L33.8 32.5 L18.2 41.5 L2.6 32.5 Z M18.2 -12.5 L33.8 -3.5 L18.2 5.5 L2.6 -3.5 Z M18.2 41.5 L18.2 5.5"/><path class="o-a" d="M59.8 47.5 L44.2 56.5 L44.2 4.5 L59.8 -4.5 Z"/><path class="o-b" d="M44.2 56.5 L28.6 47.5 L28.6 -4.5 L44.2 4.5 Z"/><path class="o-t" d="M44.2 -13.5 L59.8 -4.5 L44.2 4.5 L28.6 -4.5 Z"/><path class="o-s" d="M28.6 -4.5 L44.2 -13.5 L59.8 -4.5 L59.8 47.5 L44.2 56.5 L28.6 47.5 Z M44.2 -13.5 L59.8 -4.5 L44.2 4.5 L28.6 -4.5 Z M44.2 56.5 L44.2 4.5"/><path class="d-s" d="M-7.8 -18.5 L18.2 -17.5 L44.2 -18.5 L70.1 -27.5"/><g class="hm-iso-lift"><path class="l-a" d="M85.7 62.5 L70.1 71.5 L70.1 -4.5 L85.7 -13.5 Z"/><path class="l-b" d="M70.1 71.5 L54.6 62.5 L54.6 -13.5 L70.1 -4.5 Z"/><path class="l-t" d="M70.1 -22.5 L85.7 -13.5 L70.1 -4.5 L54.6 -13.5 Z"/><path class="l-s" d="M54.6 -13.5 L70.2 -22.5 L85.7 -13.5 L85.7 62.5 L70.2 71.5 L54.6 62.5 Z M70.1 -22.5 L85.7 -13.5 L70.1 -4.5 L54.6 -13.5 Z M70.1 71.5 L70.1 -4.5"/></g></svg></span>
+              <span class="hm-bp-body">
+                <h3 class="hm-bp-name">Digital Marketing &amp; Growth</h3>
+                <span class="hm-bp-desc">Improve visibility, reach the right audience and drive measurable marketing outcomes.</span>
+                <span class="hm-bp-tags">Social media management · SEO · Google &amp; Meta Ads · Content strategy</span>
+              </span>
+            </a>
+          </li>
+          <li class="hm-bp-cell hm-bp-card reveal">
+            <a class="hm-bp-link" href="page-templates/services/branding.html">
+              <span class="hm-bp-top"><span class="hm-bp-fig" aria-hidden="true">FIG_02</span><span class="hm-bp-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span></span>
+              <span class="hm-bp-art"><svg class="hm-iso" viewBox="-73.7 -21.1 183.6 129.0" width="184" height="129" aria-hidden="true" focusable="false"><path class="o-a" d="M67.7 42.0 L67.3 43.8 L67.3 35.8 L67.7 34.0 Z M67.3 43.8 L66.0 45.5 L66.0 37.5 L67.3 35.8 Z M66.0 45.5 L64.1 47.0 L64.1 39.0 L66.0 37.5 Z M64.1 47.0 L8.7 79.0 L8.7 71.0 L64.1 39.0 Z M8.7 79.0 L6.1 80.1 L6.1 72.1 L8.7 71.0 Z M6.1 80.1 L3.2 80.8 L3.2 72.8 L6.1 72.1 Z M3.2 80.8 L0.0 81.1 L0.0 73.1 L3.2 72.8 Z"/><path class="o-b" d="M0.0 81.1 L-3.2 80.8 L-3.2 72.8 L0.0 73.1 Z M-3.2 80.8 L-6.1 80.1 L-6.1 72.1 L-3.2 72.8 Z M-6.1 80.1 L-8.7 79.0 L-8.7 71.0 L-6.1 72.1 Z M-8.7 79.0 L-64.1 47.0 L-64.1 39.0 L-8.7 71.0 Z M-64.1 47.0 L-66.0 45.5 L-66.0 37.5 L-64.1 39.0 Z M-66.0 45.5 L-67.3 43.8 L-67.3 35.8 L-66.0 37.5 Z M-67.3 43.8 L-67.7 42.0 L-67.7 34.0 L-67.3 35.8 Z"/><path class="o-t" d="M64.1 29.0 L66.0 30.5 L67.3 32.2 L67.7 34.0 L67.3 35.8 L66.0 37.5 L64.1 39.0 L8.7 71.0 L6.1 72.1 L3.2 72.8 L0.0 73.1 L-3.2 72.8 L-6.1 72.1 L-8.7 71.0 L-64.1 39.0 L-66.0 37.5 L-67.3 35.8 L-67.7 34.0 L-67.3 32.2 L-66.0 30.5 L-64.1 29.0 L-8.7 -3.0 L-6.1 -4.1 L-3.2 -4.8 L-0.0 -5.1 L3.2 -4.8 L6.1 -4.1 L8.7 -3.0 Z"/><path class="o-s" d="M-67.7 34.0 L-67.3 32.2 L-66.0 30.5 L-64.1 29.0 L-8.7 -3.0 L-6.1 -4.1 L-3.2 -4.8 L-0.0 -5.1 L3.2 -4.8 L6.1 -4.1 L8.7 -3.0 L64.1 29.0 L66.0 30.5 L67.3 32.2 L67.7 34.0 L67.7 42.0 L67.3 43.8 L66.0 45.5 L64.1 47.0 L8.7 79.0 L6.1 80.1 L3.2 80.8 L0.0 81.1 L-3.2 80.8 L-6.1 80.1 L-8.7 79.0 L-64.1 47.0 L-66.0 45.5 L-67.3 43.8 L-67.7 42.0 Z M64.1 29.0 L66.0 30.5 L67.3 32.2 L67.7 34.0 L67.3 35.8 L66.0 37.5 L64.1 39.0 L8.7 71.0 L6.1 72.1 L3.2 72.8 L0.0 73.1 L-3.2 72.8 L-6.1 72.1 L-8.7 71.0 L-64.1 39.0 L-66.0 37.5 L-67.3 35.8 L-67.7 34.0 L-67.3 32.2 L-66.0 30.5 L-64.1 29.0 L-8.7 -3.0 L-6.1 -4.1 L-3.2 -4.8 L-0.0 -5.1 L3.2 -4.8 L6.1 -4.1 L8.7 -3.0 Z"/><path class="kv-s" d="M-3.5 16.0 L17.3 44.0 L-31.2 32.0 Z"/><path class="k-s" d="M-48.5 34.0 L-13.9 54.0"/><path class="o-a" d="M97.9 76.5 L95.1 77.8 L95.1 69.8 L97.9 68.5 Z M95.1 77.8 L91.9 78.9 L91.9 70.9 L95.1 69.8 Z M91.9 78.9 L88.5 79.6 L88.5 71.6 L91.9 70.9 Z M88.5 79.6 L85.0 80.0 L85.0 72.0 L88.5 71.6 Z M103.9 69.0 L103.2 71.1 L103.2 63.1 L103.9 61.0 Z M103.2 71.1 L102.0 73.1 L102.0 65.1 L103.2 63.1 Z M102.0 73.1 L100.2 74.9 L100.2 66.9 L102.0 65.1 Z M100.2 74.9 L97.9 76.5 L97.9 68.5 L100.2 66.9 Z"/><path class="o-b" d="M85.0 80.0 L81.3 80.0 L81.3 72.0 L85.0 72.0 Z M81.3 80.0 L77.7 79.6 L77.7 71.6 L81.3 72.0 Z M77.7 79.6 L74.3 78.9 L74.3 70.9 L77.7 71.6 Z M74.3 78.9 L71.2 77.8 L71.2 69.8 L74.3 70.9 Z M71.2 77.8 L68.4 76.5 L68.4 68.5 L71.2 69.8 Z M68.4 76.5 L66.1 74.9 L66.1 66.9 L68.4 68.5 Z M66.1 74.9 L64.3 73.1 L64.3 65.1 L66.1 66.9 Z M64.3 73.1 L63.0 71.1 L63.0 63.1 L64.3 65.1 Z M63.0 71.1 L62.4 69.0 L62.4 61.0 L63.0 63.1 Z"/><path class="o-t" d="M97.9 68.5 L95.1 69.8 L91.9 70.9 L88.5 71.6 L85.0 72.0 L81.3 72.0 L77.7 71.6 L74.3 70.9 L71.2 69.8 L68.4 68.5 L66.1 66.9 L64.3 65.1 L63.0 63.1 L62.4 61.0 L62.4 59.0 L63.0 56.9 L64.3 54.9 L66.1 53.1 L68.4 51.5 L71.2 50.2 L74.3 49.1 L77.7 48.4 L81.3 48.0 L85.0 48.0 L88.5 48.4 L91.9 49.1 L95.1 50.2 L97.9 51.5 L100.2 53.1 L102.0 54.9 L103.2 56.9 L103.9 59.0 L103.9 61.0 L103.2 63.1 L102.0 65.1 L100.2 66.9 Z"/><path class="o-s" d="M62.4 59.0 L63.0 56.9 L64.3 54.9 L66.1 53.1 L68.4 51.5 L71.2 50.1 L74.3 49.1 L77.8 48.4 L81.3 48.0 L85.0 48.0 L88.5 48.4 L91.9 49.1 L95.1 50.1 L97.9 51.5 L100.2 53.1 L102.0 54.9 L103.2 56.9 L103.9 59.0 L103.9 69.0 L103.2 71.1 L102.0 73.1 L100.2 74.9 L97.9 76.5 L95.1 77.8 L91.9 78.9 L88.5 79.6 L85.0 80.0 L81.3 80.0 L77.8 79.6 L74.3 78.9 L71.2 77.8 L68.4 76.5 L66.1 74.9 L64.3 73.1 L63.0 71.1 L62.4 69.0 Z M97.9 68.5 L95.1 69.8 L91.9 70.9 L88.5 71.6 L85.0 72.0 L81.3 72.0 L77.7 71.6 L74.3 70.9 L71.2 69.8 L68.4 68.5 L66.1 66.9 L64.3 65.1 L63.0 63.1 L62.4 61.0 L62.4 59.0 L63.0 56.9 L64.3 54.9 L66.1 53.1 L68.4 51.5 L71.2 50.2 L74.3 49.1 L77.7 48.4 L81.3 48.0 L85.0 48.0 L88.5 48.4 L91.9 49.1 L95.1 50.2 L97.9 51.5 L100.2 53.1 L102.0 54.9 L103.2 56.9 L103.9 59.0 L103.9 61.0 L103.2 63.1 L102.0 65.1 L100.2 66.9 Z"/><path class="v-a" d="M59.8 98.5 L57.0 99.8 L57.0 91.8 L59.8 90.5 Z M57.0 99.8 L53.8 100.9 L53.8 92.9 L57.0 91.8 Z M53.8 100.9 L50.4 101.6 L50.4 93.6 L53.8 92.9 Z M50.4 101.6 L46.8 102.0 L46.8 94.0 L50.4 93.6 Z M65.8 91.0 L65.1 93.1 L65.1 85.1 L65.8 83.0 Z M65.1 93.1 L63.9 95.1 L63.9 87.1 L65.1 85.1 Z M63.9 95.1 L62.1 96.9 L62.1 88.9 L63.9 87.1 Z M62.1 96.9 L59.8 98.5 L59.8 90.5 L62.1 88.9 Z"/><path class="v-b" d="M46.8 102.0 L43.2 102.0 L43.2 94.0 L46.8 94.0 Z M43.2 102.0 L39.6 101.6 L39.6 93.6 L43.2 94.0 Z M39.6 101.6 L36.2 100.9 L36.2 92.9 L39.6 93.6 Z M36.2 100.9 L33.1 99.8 L33.1 91.8 L36.2 92.9 Z M33.1 99.8 L30.3 98.5 L30.3 90.5 L33.1 91.8 Z M30.3 98.5 L28.0 96.9 L28.0 88.9 L30.3 90.5 Z M28.0 96.9 L26.2 95.1 L26.2 87.1 L28.0 88.9 Z M26.2 95.1 L24.9 93.1 L24.9 85.1 L26.2 87.1 Z M24.9 93.1 L24.3 91.0 L24.3 83.0 L24.9 85.1 Z"/><path class="v-t" d="M59.8 90.5 L57.0 91.8 L53.8 92.9 L50.4 93.6 L46.8 94.0 L43.2 94.0 L39.6 93.6 L36.2 92.9 L33.1 91.8 L30.3 90.5 L28.0 88.9 L26.2 87.1 L24.9 85.1 L24.3 83.0 L24.3 81.0 L24.9 78.9 L26.2 76.9 L28.0 75.1 L30.3 73.5 L33.1 72.2 L36.2 71.1 L39.6 70.4 L43.2 70.0 L46.8 70.0 L50.4 70.4 L53.8 71.1 L57.0 72.2 L59.8 73.5 L62.1 75.1 L63.9 76.9 L65.1 78.9 L65.8 81.0 L65.8 83.0 L65.1 85.1 L63.9 87.1 L62.1 88.9 Z"/><path class="v-s" d="M24.3 81.0 L24.9 78.9 L26.2 76.9 L28.0 75.1 L30.3 73.5 L33.1 72.2 L36.2 71.1 L39.6 70.4 L43.2 70.0 L46.9 70.0 L50.4 70.4 L53.8 71.1 L57.0 72.2 L59.8 73.5 L62.1 75.1 L63.9 76.9 L65.1 78.9 L65.8 81.0 L65.8 91.0 L65.1 93.1 L63.9 95.1 L62.1 96.9 L59.8 98.5 L57.0 99.8 L53.8 100.9 L50.4 101.6 L46.9 102.0 L43.2 102.0 L39.6 101.6 L36.2 100.9 L33.1 99.8 L30.3 98.5 L28.0 96.9 L26.2 95.1 L24.9 93.1 L24.3 91.0 Z M59.8 90.5 L57.0 91.8 L53.8 92.9 L50.4 93.6 L46.8 94.0 L43.2 94.0 L39.6 93.6 L36.2 92.9 L33.1 91.8 L30.3 90.5 L28.0 88.9 L26.2 87.1 L24.9 85.1 L24.3 83.0 L24.3 81.0 L24.9 78.9 L26.2 76.9 L28.0 75.1 L30.3 73.5 L33.1 72.2 L36.2 71.1 L39.6 70.4 L43.2 70.0 L46.8 70.0 L50.4 70.4 L53.8 71.1 L57.0 72.2 L59.8 73.5 L62.1 75.1 L63.9 76.9 L65.1 78.9 L65.8 81.0 L65.8 83.0 L65.1 85.1 L63.9 87.1 L62.1 88.9 Z"/><g class="hm-iso-lift"><path class="l-a" d="M54.6 81.5 L52.8 82.4 L52.8 76.4 L54.6 75.5 Z M52.8 82.4 L50.7 83.0 L50.7 77.0 L52.8 76.4 Z M50.7 83.0 L48.5 83.5 L48.5 77.5 L50.7 77.0 Z M48.5 83.5 L46.2 83.7 L46.2 77.7 L48.5 77.5 Z M58.5 76.7 L58.0 78.0 L58.0 72.0 L58.5 70.7 Z M58.0 78.0 L57.2 79.3 L57.2 73.3 L58.0 72.0 Z M57.2 79.3 L56.1 80.5 L56.1 74.5 L57.2 73.3 Z M56.1 80.5 L54.6 81.5 L54.6 75.5 L56.1 74.5 Z"/><path class="l-b" d="M46.2 83.7 L43.9 83.7 L43.9 77.7 L46.2 77.7 Z M43.9 83.7 L41.5 83.5 L41.5 77.5 L43.9 77.7 Z M41.5 83.5 L39.3 83.0 L39.3 77.0 L41.5 77.5 Z M39.3 83.0 L37.3 82.4 L37.3 76.4 L39.3 77.0 Z M37.3 82.4 L35.5 81.5 L35.5 75.5 L37.3 76.4 Z M35.5 81.5 L34.0 80.5 L34.0 74.5 L35.5 75.5 Z M34.0 80.5 L32.8 79.3 L32.8 73.3 L34.0 74.5 Z M32.8 79.3 L32.0 78.0 L32.0 72.0 L32.8 73.3 Z M32.0 78.0 L31.6 76.7 L31.6 70.7 L32.0 72.0 Z"/><path class="l-t" d="M54.6 75.5 L52.8 76.4 L50.7 77.0 L48.5 77.5 L46.2 77.7 L43.9 77.7 L41.5 77.5 L39.3 77.0 L37.3 76.4 L35.5 75.5 L34.0 74.5 L32.8 73.3 L32.0 72.0 L31.6 70.7 L31.6 69.3 L32.0 68.0 L32.8 66.7 L34.0 65.5 L35.5 64.5 L37.3 63.6 L39.3 63.0 L41.5 62.5 L43.9 62.3 L46.2 62.3 L48.5 62.5 L50.7 63.0 L52.8 63.6 L54.6 64.5 L56.1 65.5 L57.2 66.7 L58.0 68.0 L58.5 69.3 L58.5 70.7 L58.0 72.0 L57.2 73.3 L56.1 74.5 Z"/><path class="l-s" d="M31.6 69.3 L32.0 68.0 L32.8 66.7 L34.0 65.5 L35.5 64.5 L37.3 63.6 L39.3 63.0 L41.5 62.5 L43.9 62.2 L46.2 62.2 L48.5 62.5 L50.7 63.0 L52.8 63.6 L54.6 64.5 L56.1 65.5 L57.2 66.7 L58.0 68.0 L58.5 69.3 L58.5 76.7 L58.0 78.0 L57.2 79.3 L56.1 80.5 L54.6 81.5 L52.8 82.4 L50.7 83.0 L48.5 83.5 L46.2 83.8 L43.9 83.8 L41.5 83.5 L39.3 83.0 L37.3 82.4 L35.5 81.5 L34.0 80.5 L32.8 79.3 L32.0 78.0 L31.6 76.7 Z M54.6 75.5 L52.8 76.4 L50.7 77.0 L48.5 77.5 L46.2 77.7 L43.9 77.7 L41.5 77.5 L39.3 77.0 L37.3 76.4 L35.5 75.5 L34.0 74.5 L32.8 73.3 L32.0 72.0 L31.6 70.7 L31.6 69.3 L32.0 68.0 L32.8 66.7 L34.0 65.5 L35.5 64.5 L37.3 63.6 L39.3 63.0 L41.5 62.5 L43.9 62.3 L46.2 62.3 L48.5 62.5 L50.7 63.0 L52.8 63.6 L54.6 64.5 L56.1 65.5 L57.2 66.7 L58.0 68.0 L58.5 69.3 L58.5 70.7 L58.0 72.0 L57.2 73.3 L56.1 74.5 Z"/></g></svg></span>
+              <span class="hm-bp-body">
+                <h3 class="hm-bp-name">Branding &amp; Creative Design</h3>
+                <span class="hm-bp-desc">Distinctive identities and consistent visual communication that set you apart.</span>
+                <span class="hm-bp-tags">Brand strategy · Logo &amp; guidelines · Social design · Print &amp; advertising</span>
+              </span>
+            </a>
+          </li>
+          <li class="hm-bp-cell hm-bp-card reveal">
+            <a class="hm-bp-link" href="page-templates/services/web-software.html">
+              <span class="hm-bp-top"><span class="hm-bp-fig" aria-hidden="true">FIG_03</span><span class="hm-bp-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span></span>
+              <span class="hm-bp-art"><svg class="hm-iso" viewBox="-73.5 -88.0 183.5 193.0" width="183" height="193" aria-hidden="true" focusable="false"><path class="o-a" d="M103.9 60.0 L36.4 99.0 L36.4 89.0 L103.9 50.0 Z"/><path class="o-b" d="M36.4 99.0 L-67.5 39.0 L-67.5 29.0 L36.4 89.0 Z"/><path class="o-t" d="M0.0 -10.0 L103.9 50.0 L36.4 89.0 L-67.5 29.0 Z"/><path class="o-s" d="M-67.5 29.0 L0.0 -10.0 L103.9 50.0 L103.9 60.0 L36.4 99.0 L-67.5 39.0 Z M0.0 -10.0 L103.9 50.0 L36.4 89.0 L-67.5 29.0 Z M36.4 99.0 L36.4 89.0"/><path class="v-a" d="M103.9 26.0 L36.4 65.0 L36.4 62.0 L103.9 23.0 Z"/><path class="v-b" d="M36.4 65.0 L-67.5 5.0 L-67.5 2.0 L36.4 62.0 Z"/><path class="v-t" d="M0.0 -37.0 L103.9 23.0 L36.4 62.0 L-67.5 2.0 Z"/><path class="v-s" d="M-67.5 2.0 L0.0 -37.0 L103.9 23.0 L103.9 26.0 L36.4 65.0 L-67.5 5.0 Z M0.0 -37.0 L103.9 23.0 L36.4 62.0 L-67.5 2.0 Z M36.4 65.0 L36.4 62.0"/><path class="kv-s" d="M-1.7 -24.0 L58.9 11.0"/><path class="kv-s" d="M-13.9 -17.0 L31.2 9.0"/><path class="kv-s" d="M-26.0 -10.0 L46.8 32.0"/><path class="kv-s" d="M-38.1 -3.0 L-3.5 17.0"/><g class="hm-iso-lift"><path class="l-a" d="M60.6 35.0 L51.1 40.5 L51.1 37.5 L60.6 32.0 Z"/><path class="l-b" d="M51.1 40.5 L-39.0 -11.5 L-39.0 -14.5 L51.1 37.5 Z"/><path class="l-t" d="M-29.4 -20.0 L60.6 32.0 L51.1 37.5 L-39.0 -14.5 Z"/><path class="l-s" d="M-39.0 -14.5 L-29.4 -20.0 L60.6 32.0 L60.6 35.0 L51.1 40.5 L-39.0 -11.5 Z M-29.4 -20.0 L60.6 32.0 L51.1 37.5 L-39.0 -14.5 Z M51.1 40.5 L51.1 37.5"/></g><path class="w-s" d="M-67.5 -33.0 L0.0 -72.0 L103.9 -12.0 L103.9 -10.0 L36.4 29.0 L-67.5 -31.0 Z M0.0 -72.0 L103.9 -12.0 L36.4 27.0 L-67.5 -33.0 Z M36.4 29.0 L36.4 27.0"/><path class="k-s" d="M0.0 -64.0 L90.1 -12.0 L81.4 -7.0 L-8.7 -59.0 Z"/><path class="k-s" d="M-52.8 -33.5 L-25.1 -17.5"/></svg></span>
+              <span class="hm-bp-body">
+                <h3 class="hm-bp-name">Web &amp; Software Development</h3>
+                <span class="hm-bp-desc">Functional digital platforms that power your online presence and operations.</span>
+                <span class="hm-bp-tags">Business websites · E-commerce · Web applications · Custom software</span>
+              </span>
+            </a>
+          </li>
+          <li class="hm-bp-cell hm-bp-card reveal">
+            <a class="hm-bp-link" href="page-templates/services/ui-ux.html">
+              <span class="hm-bp-top"><span class="hm-bp-fig" aria-hidden="true">FIG_04</span><span class="hm-bp-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span></span>
+              <span class="hm-bp-art"><svg class="hm-iso" viewBox="-104.8 -19.6 189.8 132.4" width="190" height="132" aria-hidden="true" focusable="false"><path class="o-a" d="M-22.4 60.0 L-22.8 61.8 L-22.8 51.8 L-22.4 50.0 Z M-22.8 61.8 L-24.0 63.5 L-24.0 53.5 L-22.8 51.8 Z M-24.0 63.5 L-26.0 65.0 L-26.0 55.0 L-24.0 53.5 Z M-26.0 65.0 L-52.0 80.0 L-52.0 70.0 L-26.0 55.0 Z M-52.0 80.0 L-54.5 81.1 L-54.5 71.1 L-52.0 70.0 Z M-54.5 81.1 L-57.5 81.8 L-57.5 71.8 L-54.5 71.1 Z M-57.5 81.8 L-60.6 82.1 L-60.6 72.1 L-57.5 71.8 Z"/><path class="o-b" d="M-60.6 82.1 L-63.8 81.8 L-63.8 71.8 L-60.6 72.1 Z M-63.8 81.8 L-66.7 81.1 L-66.7 71.1 L-63.8 71.8 Z M-66.7 81.1 L-69.3 80.0 L-69.3 70.0 L-66.7 71.1 Z M-69.3 80.0 L-95.3 65.0 L-95.3 55.0 L-69.3 70.0 Z M-95.3 65.0 L-97.2 63.5 L-97.2 53.5 L-95.3 55.0 Z M-97.2 63.5 L-98.4 61.8 L-98.4 51.8 L-97.2 53.5 Z M-98.4 61.8 L-98.8 60.0 L-98.8 50.0 L-98.4 51.8 Z"/><path class="o-t" d="M-26.0 45.0 L-24.0 46.5 L-22.8 48.2 L-22.4 50.0 L-22.8 51.8 L-24.0 53.5 L-26.0 55.0 L-52.0 70.0 L-54.5 71.1 L-57.5 71.8 L-60.6 72.1 L-63.8 71.8 L-66.7 71.1 L-69.3 70.0 L-95.3 55.0 L-97.2 53.5 L-98.4 51.8 L-98.8 50.0 L-98.4 48.2 L-97.2 46.5 L-95.3 45.0 L-69.3 30.0 L-66.7 28.9 L-63.8 28.2 L-60.6 27.9 L-57.5 28.2 L-54.5 28.9 L-52.0 30.0 Z"/><path class="o-s" d="M-98.8 50.0 L-98.4 48.2 L-97.2 46.5 L-95.3 45.0 L-69.3 30.0 L-66.8 28.9 L-63.8 28.2 L-60.6 27.9 L-57.5 28.2 L-54.5 28.9 L-52.0 30.0 L-26.0 45.0 L-24.0 46.5 L-22.8 48.2 L-22.4 50.0 L-22.4 60.0 L-22.8 61.8 L-24.0 63.5 L-26.0 65.0 L-52.0 80.0 L-54.5 81.1 L-57.5 81.8 L-60.6 82.1 L-63.8 81.8 L-66.8 81.1 L-69.3 80.0 L-95.3 65.0 L-97.2 63.5 L-98.4 61.8 L-98.8 60.0 Z M-26.0 45.0 L-24.0 46.5 L-22.8 48.2 L-22.4 50.0 L-22.8 51.8 L-24.0 53.5 L-26.0 55.0 L-52.0 70.0 L-54.5 71.1 L-57.5 71.8 L-60.6 72.1 L-63.8 71.8 L-66.7 71.1 L-69.3 70.0 L-95.3 55.0 L-97.2 53.5 L-98.4 51.8 L-98.8 50.0 L-98.4 48.2 L-97.2 46.5 L-95.3 45.0 L-69.3 30.0 L-66.7 28.9 L-63.8 28.2 L-60.6 27.9 L-57.5 28.2 L-54.5 28.9 L-52.0 30.0 Z"/><path class="kv-s" d="M-69.3 40.0 L-74.5 55.0 L-32.9 49.0"/><path class="o-a" d="M78.9 52.0 L78.8 53.5 L78.8 43.5 L78.9 42.0 Z M78.8 53.5 L78.4 55.0 L78.4 45.0 L78.8 43.5 Z M78.4 55.0 L77.7 56.5 L77.7 46.5 L78.4 45.0 Z M77.7 56.5 L76.9 58.0 L76.9 48.0 L77.7 46.5 Z M76.9 58.0 L75.7 59.3 L75.7 49.3 L76.9 48.0 Z M75.7 59.3 L74.4 60.6 L74.4 50.6 L75.7 49.3 Z M74.4 60.6 L72.8 61.9 L72.8 51.9 L74.4 50.6 Z M72.8 61.9 L71.0 63.0 L71.0 53.0 L72.8 51.9 Z M71.0 63.0 L69.1 64.0 L69.1 54.0 L71.0 53.0 Z M69.1 64.0 L66.9 64.9 L66.9 54.9 L69.1 54.0 Z M66.9 64.9 L64.7 65.7 L64.7 55.7 L66.9 54.9 Z M64.7 65.7 L62.3 66.4 L62.3 56.4 L64.7 55.7 Z M62.3 66.4 L59.8 66.9 L59.8 56.9 L62.3 56.4 Z M59.8 66.9 L57.2 67.3 L57.2 57.3 L59.8 56.9 Z M57.2 67.3 L54.6 67.5 L54.6 57.5 L57.2 57.3 Z M54.6 67.5 L52.0 67.6 L52.0 57.6 L54.6 57.5 Z"/><path class="o-b" d="M52.0 67.6 L49.3 67.5 L49.3 57.5 L52.0 57.6 Z M49.3 67.5 L46.7 67.3 L46.7 57.3 L49.3 57.5 Z M46.7 67.3 L44.1 66.9 L44.1 56.9 L46.7 57.3 Z M44.1 66.9 L41.7 66.4 L41.7 56.4 L44.1 56.9 Z M41.7 66.4 L39.3 65.7 L39.3 55.7 L41.7 56.4 Z M39.3 65.7 L37.0 64.9 L37.0 54.9 L39.3 55.7 Z M37.0 64.9 L34.9 64.0 L34.9 54.0 L37.0 54.9 Z M34.9 64.0 L32.9 63.0 L32.9 53.0 L34.9 54.0 Z M32.9 63.0 L-19.1 33.0 L-19.1 23.0 L32.9 53.0 Z M-19.1 33.0 L-20.8 31.9 L-20.8 21.9 L-19.1 23.0 Z M-20.8 31.9 L-22.4 30.6 L-22.4 20.6 L-20.8 21.9 Z M-22.4 30.6 L-23.8 29.3 L-23.8 19.3 L-22.4 20.6 Z M-23.8 29.3 L-24.9 28.0 L-24.9 18.0 L-23.8 19.3 Z M-24.9 28.0 L-25.8 26.5 L-25.8 16.5 L-24.9 18.0 Z M-25.8 26.5 L-26.4 25.0 L-26.4 15.0 L-25.8 16.5 Z M-26.4 25.0 L-26.8 23.5 L-26.8 13.5 L-26.4 15.0 Z M-26.8 23.5 L-26.9 22.0 L-26.9 12.0 L-26.8 13.5 Z"/><path class="o-t" d="M71.0 31.0 L72.8 32.1 L74.4 33.4 L75.7 34.7 L76.9 36.0 L77.7 37.5 L78.4 39.0 L78.8 40.5 L78.9 42.0 L78.8 43.5 L78.4 45.0 L77.7 46.5 L76.9 48.0 L75.7 49.3 L74.4 50.6 L72.8 51.9 L71.0 53.0 L71.0 53.0 L69.1 54.0 L66.9 54.9 L64.7 55.7 L62.3 56.4 L59.8 56.9 L57.2 57.3 L54.6 57.5 L52.0 57.6 L49.3 57.5 L46.7 57.3 L44.1 56.9 L41.7 56.4 L39.3 55.7 L37.0 54.9 L34.9 54.0 L32.9 53.0 L-19.1 23.0 L-20.8 21.9 L-22.4 20.6 L-23.8 19.3 L-24.9 18.0 L-25.8 16.5 L-26.4 15.0 L-26.8 13.5 L-26.9 12.0 L-26.8 10.5 L-26.4 9.0 L-25.8 7.5 L-24.9 6.0 L-23.8 4.7 L-22.4 3.4 L-20.8 2.1 L-19.1 1.0 L-19.1 1.0 L-17.1 -0.0 L-15.0 -0.9 L-12.7 -1.7 L-10.3 -2.4 L-7.8 -2.9 L-5.3 -3.3 L-2.6 -3.5 L-0.0 -3.6 L2.6 -3.5 L5.3 -3.3 L7.8 -2.9 L10.3 -2.4 L12.7 -1.7 L15.0 -0.9 L17.1 -0.0 L19.1 1.0 Z"/><path class="o-s" d="M-26.9 12.0 L-26.8 10.5 L-26.4 9.0 L-25.8 7.5 L-24.9 6.0 L-23.8 4.7 L-22.4 3.4 L-20.8 2.1 L-19.1 1.0 L-17.1 -0.0 L-15.0 -0.9 L-12.7 -1.7 L-10.3 -2.4 L-7.8 -2.9 L-5.3 -3.3 L-2.6 -3.5 L-0.0 -3.6 L2.6 -3.5 L5.3 -3.3 L7.8 -2.9 L10.3 -2.4 L12.7 -1.7 L15.0 -0.9 L17.1 -0.0 L19.1 1.0 L71.0 31.0 L72.8 32.1 L74.4 33.4 L75.7 34.7 L76.8 36.0 L77.8 37.5 L78.4 39.0 L78.8 40.5 L78.9 42.0 L78.9 52.0 L78.8 53.5 L78.4 55.0 L77.8 56.5 L76.8 58.0 L75.7 59.3 L74.4 60.6 L72.8 61.9 L71.0 63.0 L69.0 64.0 L66.9 64.9 L64.7 65.7 L62.3 66.4 L59.8 66.9 L57.2 67.3 L54.6 67.5 L52.0 67.6 L49.3 67.5 L46.7 67.3 L44.1 66.9 L41.6 66.4 L39.3 65.7 L37.0 64.9 L34.9 64.0 L32.9 63.0 L-19.1 33.0 L-20.8 31.9 L-22.4 30.6 L-23.8 29.3 L-24.9 27.9 L-25.8 26.5 L-26.4 25.0 L-26.8 23.5 L-26.9 22.0 Z M71.0 31.0 L72.8 32.1 L74.4 33.4 L75.7 34.7 L76.9 36.0 L77.7 37.5 L78.4 39.0 L78.8 40.5 L78.9 42.0 L78.8 43.5 L78.4 45.0 L77.7 46.5 L76.9 48.0 L75.7 49.3 L74.4 50.6 L72.8 51.9 L71.0 53.0 L71.0 53.0 L69.1 54.0 L66.9 54.9 L64.7 55.7 L62.3 56.4 L59.8 56.9 L57.2 57.3 L54.6 57.5 L52.0 57.6 L49.3 57.5 L46.7 57.3 L44.1 56.9 L41.7 56.4 L39.3 55.7 L37.0 54.9 L34.9 54.0 L32.9 53.0 L-19.1 23.0 L-20.8 21.9 L-22.4 20.6 L-23.8 19.3 L-24.9 18.0 L-25.8 16.5 L-26.4 15.0 L-26.8 13.5 L-26.9 12.0 L-26.8 10.5 L-26.4 9.0 L-25.8 7.5 L-24.9 6.0 L-23.8 4.7 L-22.4 3.4 L-20.8 2.1 L-19.1 1.0 L-19.1 1.0 L-17.1 -0.0 L-15.0 -0.9 L-12.7 -1.7 L-10.3 -2.4 L-7.8 -2.9 L-5.3 -3.3 L-2.6 -3.5 L-0.0 -3.6 L2.6 -3.5 L5.3 -3.3 L7.8 -2.9 L10.3 -2.4 L12.7 -1.7 L15.0 -0.9 L17.1 -0.0 L19.1 1.0 Z"/><path class="v-a" d="M13.9 104.0 L11.6 105.1 L11.6 97.1 L13.9 96.0 Z M11.6 105.1 L9.0 106.0 L9.0 98.0 L11.6 97.1 Z M9.0 106.0 L6.2 106.6 L6.2 98.6 L9.0 98.0 Z M6.2 106.6 L3.2 106.9 L3.2 98.9 L6.2 98.6 Z M18.8 97.9 L18.3 99.6 L18.3 91.6 L18.8 89.9 Z M18.3 99.6 L17.3 101.2 L17.3 93.2 L18.3 91.6 Z M17.3 101.2 L15.8 102.7 L15.8 94.7 L17.3 93.2 Z M15.8 102.7 L13.9 104.0 L13.9 96.0 L15.8 94.7 Z"/><path class="v-b" d="M3.2 106.9 L0.2 106.9 L0.2 98.9 L3.2 98.9 Z M0.2 106.9 L-2.7 106.6 L-2.7 98.6 L0.2 98.9 Z M-2.7 106.6 L-5.5 106.0 L-5.5 98.0 L-2.7 98.6 Z M-5.5 106.0 L-8.1 105.1 L-8.1 97.1 L-5.5 98.0 Z M-8.1 105.1 L-10.4 104.0 L-10.4 96.0 L-8.1 97.1 Z M-10.4 104.0 L-12.3 102.7 L-12.3 94.7 L-10.4 96.0 Z M-12.3 102.7 L-13.8 101.2 L-13.8 93.2 L-12.3 94.7 Z M-13.8 101.2 L-14.8 99.6 L-14.8 91.6 L-13.8 93.2 Z M-14.8 99.6 L-15.3 97.9 L-15.3 89.9 L-14.8 91.6 Z"/><path class="v-t" d="M13.9 96.0 L11.6 97.1 L9.0 98.0 L6.2 98.6 L3.2 98.9 L0.2 98.9 L-2.7 98.6 L-5.5 98.0 L-8.1 97.1 L-10.4 96.0 L-12.3 94.7 L-13.8 93.2 L-14.8 91.6 L-15.3 89.9 L-15.3 88.1 L-14.8 86.4 L-13.8 84.8 L-12.3 83.3 L-10.4 82.0 L-8.1 80.9 L-5.5 80.0 L-2.7 79.4 L0.2 79.1 L3.2 79.1 L6.2 79.4 L9.0 80.0 L11.6 80.9 L13.9 82.0 L15.8 83.3 L17.3 84.8 L18.3 86.4 L18.8 88.1 L18.8 89.9 L18.3 91.6 L17.3 93.2 L15.8 94.7 Z"/><path class="v-s" d="M-15.3 88.1 L-14.8 86.4 L-13.8 84.8 L-12.3 83.3 L-10.4 82.0 L-8.1 80.9 L-5.5 80.0 L-2.7 79.4 L0.2 79.1 L3.2 79.1 L6.2 79.4 L9.0 80.0 L11.6 80.9 L13.9 82.0 L15.8 83.3 L17.3 84.8 L18.3 86.4 L18.8 88.1 L18.8 97.9 L18.3 99.6 L17.3 101.2 L15.8 102.7 L13.9 104.0 L11.6 105.1 L9.0 106.0 L6.2 106.6 L3.2 106.9 L0.2 106.9 L-2.7 106.6 L-5.5 106.0 L-8.1 105.1 L-10.4 104.0 L-12.3 102.7 L-13.8 101.2 L-14.8 99.6 L-15.3 97.9 Z M13.9 96.0 L11.6 97.1 L9.0 98.0 L6.2 98.6 L3.2 98.9 L0.2 98.9 L-2.7 98.6 L-5.5 98.0 L-8.1 97.1 L-10.4 96.0 L-12.3 94.7 L-13.8 93.2 L-14.8 91.6 L-15.3 89.9 L-15.3 88.1 L-14.8 86.4 L-13.8 84.8 L-12.3 83.3 L-10.4 82.0 L-8.1 80.9 L-5.5 80.0 L-2.7 79.4 L0.2 79.1 L3.2 79.1 L6.2 79.4 L9.0 80.0 L11.6 80.9 L13.9 82.0 L15.8 83.3 L17.3 84.8 L18.3 86.4 L18.8 88.1 L18.8 89.9 L18.3 91.6 L17.3 93.2 L15.8 94.7 Z"/><g class="hm-iso-lift"><path class="l-a" d="M63.2 48.5 L60.8 49.7 L60.8 40.7 L63.2 39.5 Z M60.8 49.7 L58.0 50.6 L58.0 41.6 L60.8 40.7 Z M58.0 50.6 L55.0 51.2 L55.0 42.2 L58.0 41.6 Z M55.0 51.2 L51.8 51.6 L51.8 42.6 L55.0 42.2 Z M68.5 41.9 L68.0 43.7 L68.0 34.7 L68.5 32.9 Z M68.0 43.7 L66.9 45.5 L66.9 36.5 L68.0 34.7 Z M66.9 45.5 L65.3 47.1 L65.3 38.1 L66.9 36.5 Z M65.3 47.1 L63.2 48.5 L63.2 39.5 L65.3 38.1 Z"/><path class="l-b" d="M51.8 51.6 L48.6 51.6 L48.6 42.6 L51.8 42.6 Z M48.6 51.6 L45.5 51.2 L45.5 42.2 L48.6 42.6 Z M45.5 51.2 L42.5 50.6 L42.5 41.6 L45.5 42.2 Z M42.5 50.6 L39.7 49.7 L39.7 40.7 L42.5 41.6 Z M39.7 49.7 L37.2 48.5 L37.2 39.5 L39.7 40.7 Z M37.2 48.5 L35.2 47.1 L35.2 38.1 L37.2 39.5 Z M35.2 47.1 L33.6 45.5 L33.6 36.5 L35.2 38.1 Z M33.6 45.5 L32.5 43.7 L32.5 34.7 L33.6 36.5 Z M32.5 43.7 L31.9 41.9 L31.9 32.9 L32.5 34.7 Z"/><path class="l-t" d="M63.2 39.5 L60.8 40.7 L58.0 41.6 L55.0 42.2 L51.8 42.6 L48.6 42.6 L45.5 42.2 L42.5 41.6 L39.7 40.7 L37.2 39.5 L35.2 38.1 L33.6 36.5 L32.5 34.7 L31.9 32.9 L31.9 31.1 L32.5 29.3 L33.6 27.5 L35.2 25.9 L37.2 24.5 L39.7 23.3 L42.5 22.4 L45.5 21.8 L48.6 21.4 L51.8 21.4 L55.0 21.8 L58.0 22.4 L60.8 23.3 L63.2 24.5 L65.3 25.9 L66.9 27.5 L68.0 29.3 L68.5 31.1 L68.5 32.9 L68.0 34.7 L66.9 36.5 L65.3 38.1 Z"/><path class="l-s" d="M31.9 31.1 L32.5 29.2 L33.6 27.5 L35.2 25.9 L37.2 24.5 L39.7 23.3 L42.5 22.4 L45.5 21.8 L48.6 21.4 L51.8 21.4 L55.0 21.8 L58.0 22.4 L60.8 23.3 L63.2 24.5 L65.3 25.9 L66.9 27.5 L68.0 29.2 L68.5 31.1 L68.5 41.9 L68.0 43.8 L66.9 45.5 L65.3 47.1 L63.2 48.5 L60.8 49.7 L58.0 50.6 L55.0 51.2 L51.8 51.6 L48.6 51.6 L45.5 51.2 L42.5 50.6 L39.7 49.7 L37.2 48.5 L35.2 47.1 L33.6 45.5 L32.5 43.8 L31.9 41.9 Z M63.2 39.5 L60.8 40.7 L58.0 41.6 L55.0 42.2 L51.8 42.6 L48.6 42.6 L45.5 42.2 L42.5 41.6 L39.7 40.7 L37.2 39.5 L35.2 38.1 L33.6 36.5 L32.5 34.7 L31.9 32.9 L31.9 31.1 L32.5 29.3 L33.6 27.5 L35.2 25.9 L37.2 24.5 L39.7 23.3 L42.5 22.4 L45.5 21.8 L48.6 21.4 L51.8 21.4 L55.0 21.8 L58.0 22.4 L60.8 23.3 L63.2 24.5 L65.3 25.9 L66.9 27.5 L68.0 29.3 L68.5 31.1 L68.5 32.9 L68.0 34.7 L66.9 36.5 L65.3 38.1 Z"/></g></svg></span>
+              <span class="hm-bp-body">
+                <h3 class="hm-bp-name">UI/UX &amp; Product Design</h3>
+                <span class="hm-bp-desc">Intuitive, user-centred experiences for websites, apps and software products.</span>
+                <span class="hm-bp-tags">Research &amp; IA · Wireframes · Prototypes · Design systems</span>
+              </span>
+            </a>
+          </li>
+          <li class="hm-bp-cell hm-bp-card reveal">
+            <a class="hm-bp-link" href="page-templates/services/media-production.html">
+              <span class="hm-bp-top"><span class="hm-bp-fig" aria-hidden="true">FIG_05</span><span class="hm-bp-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span></span>
+              <span class="hm-bp-art"><svg class="hm-iso" viewBox="-73.7 -39.1 176.8 143.1" width="177" height="143" aria-hidden="true" focusable="false"><path class="o-a" d="M97.1 59.0 L96.7 60.8 L96.7 34.8 L97.1 33.0 Z M96.7 60.8 L95.5 62.5 L95.5 36.5 L96.7 34.8 Z M95.5 62.5 L93.5 64.0 L93.5 38.0 L95.5 36.5 Z M93.5 64.0 L38.1 96.0 L38.1 70.0 L93.5 38.0 Z M38.1 96.0 L35.6 97.1 L35.6 71.1 L38.1 70.0 Z M35.6 97.1 L32.6 97.8 L32.6 71.8 L35.6 71.1 Z M32.6 97.8 L29.4 98.1 L29.4 72.1 L32.6 71.8 Z"/><path class="o-b" d="M29.4 98.1 L26.3 97.8 L26.3 71.8 L29.4 72.1 Z M26.3 97.8 L23.3 97.1 L23.3 71.1 L26.3 71.8 Z M23.3 97.1 L20.8 96.0 L20.8 70.0 L23.3 71.1 Z M20.8 96.0 L-64.1 47.0 L-64.1 21.0 L20.8 70.0 Z M-64.1 47.0 L-66.0 45.5 L-66.0 19.5 L-64.1 21.0 Z M-66.0 45.5 L-67.3 43.8 L-67.3 17.8 L-66.0 19.5 Z M-67.3 43.8 L-67.7 42.0 L-67.7 16.0 L-67.3 17.8 Z"/><path class="o-t" d="M93.5 28.0 L95.5 29.5 L96.7 31.2 L97.1 33.0 L96.7 34.8 L95.5 36.5 L93.5 38.0 L38.1 70.0 L35.6 71.1 L32.6 71.8 L29.4 72.1 L26.3 71.8 L23.3 71.1 L20.8 70.0 L-64.1 21.0 L-66.0 19.5 L-67.3 17.8 L-67.7 16.0 L-67.3 14.2 L-66.0 12.5 L-64.1 11.0 L-8.7 -21.0 L-6.1 -22.1 L-3.2 -22.8 L-0.0 -23.1 L3.2 -22.8 L6.1 -22.1 L8.7 -21.0 Z"/><path class="o-s" d="M-67.7 16.0 L-67.3 14.2 L-66.0 12.5 L-64.1 11.0 L-8.7 -21.0 L-6.1 -22.1 L-3.2 -22.8 L-0.0 -23.1 L3.2 -22.8 L6.1 -22.1 L8.7 -21.0 L93.5 28.0 L95.5 29.5 L96.7 31.2 L97.1 33.0 L97.1 59.0 L96.7 60.8 L95.5 62.5 L93.5 64.0 L38.1 96.0 L35.6 97.1 L32.6 97.8 L29.4 98.1 L26.3 97.8 L23.3 97.1 L20.8 96.0 L-64.1 47.0 L-66.0 45.5 L-67.3 43.8 L-67.7 42.0 Z M93.5 28.0 L95.5 29.5 L96.7 31.2 L97.1 33.0 L96.7 34.8 L95.5 36.5 L93.5 38.0 L38.1 70.0 L35.6 71.1 L32.6 71.8 L29.4 72.1 L26.3 71.8 L23.3 71.1 L20.8 70.0 L-64.1 21.0 L-66.0 19.5 L-67.3 17.8 L-67.7 16.0 L-67.3 14.2 L-66.0 12.5 L-64.1 11.0 L-8.7 -21.0 L-6.1 -22.1 L-3.2 -22.8 L-0.0 -23.1 L3.2 -22.8 L6.1 -22.1 L8.7 -21.0 Z"/><path class="o-a" d="M20.8 -6.0 L8.7 1.0 L8.7 -5.0 L20.8 -12.0 Z"/><path class="o-b" d="M8.7 1.0 L-10.4 -10.0 L-10.4 -16.0 L8.7 -5.0 Z"/><path class="o-t" d="M1.7 -23.0 L20.8 -12.0 L8.7 -5.0 L-10.4 -16.0 Z"/><path class="o-s" d="M-10.4 -16.0 L1.7 -23.0 L20.8 -12.0 L20.8 -6.0 L8.7 1.0 L-10.4 -10.0 Z M1.7 -23.0 L20.8 -12.0 L8.7 -5.0 L-10.4 -16.0 Z M8.7 1.0 L8.7 -5.0"/><path class="v-a" d="M77.1 32.5 L75.9 33.1 L75.9 29.1 L77.1 28.5 Z M75.9 33.1 L74.6 33.5 L74.6 29.5 L75.9 29.1 Z M74.6 33.5 L73.2 33.8 L73.2 29.8 L74.6 29.5 Z M73.2 33.8 L71.8 33.9 L71.8 29.9 L73.2 29.8 Z M71.8 33.9 L70.3 33.9 L70.3 29.9 L71.8 29.9 Z M79.6 29.4 L79.3 30.3 L79.3 26.3 L79.6 25.4 Z M79.3 30.3 L78.8 31.1 L78.8 27.1 L79.3 26.3 Z M78.8 31.1 L78.0 31.8 L78.0 27.8 L78.8 27.1 Z M78.0 31.8 L77.1 32.5 L77.1 28.5 L78.0 27.8 Z"/><path class="v-b" d="M70.3 33.9 L68.8 33.8 L68.8 29.8 L70.3 29.9 Z M68.8 33.8 L67.4 33.5 L67.4 29.5 L68.8 29.8 Z M67.4 33.5 L66.1 33.1 L66.1 29.1 L67.4 29.5 Z M66.1 33.1 L65.0 32.5 L65.0 28.5 L66.1 29.1 Z M65.0 32.5 L64.0 31.8 L64.0 27.8 L65.0 28.5 Z M64.0 31.8 L63.2 31.1 L63.2 27.1 L64.0 27.8 Z M63.2 31.1 L62.7 30.3 L62.7 26.3 L63.2 27.1 Z M62.7 30.3 L62.5 29.4 L62.5 25.4 L62.7 26.3 Z"/><path class="v-t" d="M77.1 28.5 L75.9 29.1 L74.6 29.5 L73.2 29.8 L71.8 29.9 L70.3 29.9 L68.8 29.8 L67.4 29.5 L66.1 29.1 L65.0 28.5 L64.0 27.8 L63.2 27.1 L62.7 26.3 L62.5 25.4 L62.5 24.6 L62.7 23.7 L63.2 22.9 L64.0 22.2 L65.0 21.5 L66.1 20.9 L67.4 20.5 L68.8 20.2 L70.3 20.1 L71.8 20.1 L73.2 20.2 L74.6 20.5 L75.9 20.9 L77.1 21.5 L78.0 22.2 L78.8 22.9 L79.3 23.7 L79.6 24.6 L79.6 25.4 L79.3 26.3 L78.8 27.1 L78.0 27.8 Z"/><path class="v-s" d="M62.5 24.6 L62.7 23.7 L63.2 22.9 L64.0 22.2 L65.0 21.5 L66.1 20.9 L67.4 20.5 L68.8 20.2 L70.3 20.1 L71.8 20.1 L73.2 20.2 L74.6 20.5 L75.9 20.9 L77.1 21.5 L78.0 22.2 L78.8 22.9 L79.3 23.7 L79.5 24.6 L79.5 29.4 L79.3 30.3 L78.8 31.1 L78.0 31.8 L77.1 32.5 L75.9 33.0 L74.6 33.5 L73.2 33.8 L71.8 33.9 L70.3 33.9 L68.8 33.8 L67.4 33.5 L66.1 33.0 L65.0 32.5 L64.0 31.8 L63.2 31.1 L62.7 30.3 L62.5 29.4 Z M77.1 28.5 L75.9 29.1 L74.6 29.5 L73.2 29.8 L71.8 29.9 L70.3 29.9 L68.8 29.8 L67.4 29.5 L66.1 29.1 L65.0 28.5 L64.0 27.8 L63.2 27.1 L62.7 26.3 L62.5 25.4 L62.5 24.6 L62.7 23.7 L63.2 22.9 L64.0 22.2 L65.0 21.5 L66.1 20.9 L67.4 20.5 L68.8 20.2 L70.3 20.1 L71.8 20.1 L73.2 20.2 L74.6 20.5 L75.9 20.9 L77.1 21.5 L78.0 22.2 L78.8 22.9 L79.3 23.7 L79.6 24.6 L79.6 25.4 L79.3 26.3 L78.8 27.1 L78.0 27.8 Z"/><path class="o-a" d="M39.8 43.0 L34.9 45.4 L34.9 29.4 L39.8 27.0 Z M34.9 45.4 L29.4 47.2 L29.4 31.2 L34.9 29.4 Z M29.4 47.2 L23.4 48.5 L23.4 32.5 L29.4 31.2 Z M23.4 48.5 L17.1 49.1 L17.1 33.1 L23.4 32.5 Z M17.1 49.1 L10.7 49.1 L10.7 33.1 L17.1 33.1 Z M50.5 29.8 L49.3 33.5 L49.3 17.5 L50.5 13.8 Z M49.3 33.5 L47.2 37.0 L47.2 21.0 L49.3 17.5 Z M47.2 37.0 L44.0 40.2 L44.0 24.2 L47.2 21.0 Z M44.0 40.2 L39.8 43.0 L39.8 27.0 L44.0 24.2 Z"/><path class="o-b" d="M10.7 49.1 L4.3 48.5 L4.3 32.5 L10.7 33.1 Z M4.3 48.5 L-1.7 47.2 L-1.7 31.2 L4.3 32.5 Z M-1.7 47.2 L-7.2 45.4 L-7.2 29.4 L-1.7 31.2 Z M-7.2 45.4 L-12.1 43.0 L-12.1 27.0 L-7.2 29.4 Z M-12.1 43.0 L-16.2 40.2 L-16.2 24.2 L-12.1 27.0 Z M-16.2 40.2 L-19.4 37.0 L-19.4 21.0 L-16.2 24.2 Z M-19.4 37.0 L-21.6 33.5 L-21.6 17.5 L-19.4 21.0 Z M-21.6 33.5 L-22.7 29.8 L-22.7 13.8 L-21.6 17.5 Z"/><path class="o-t" d="M39.8 27.0 L34.9 29.4 L29.4 31.2 L23.4 32.5 L17.1 33.1 L10.7 33.1 L4.3 32.5 L-1.7 31.2 L-7.2 29.4 L-12.1 27.0 L-16.2 24.2 L-19.4 21.0 L-21.6 17.5 L-22.7 13.8 L-22.7 10.2 L-21.6 6.5 L-19.4 3.0 L-16.2 -0.2 L-12.1 -3.0 L-7.2 -5.4 L-1.7 -7.2 L4.3 -8.5 L10.7 -9.1 L17.1 -9.1 L23.4 -8.5 L29.4 -7.2 L34.9 -5.4 L39.8 -3.0 L44.0 -0.2 L47.2 3.0 L49.3 6.5 L50.5 10.2 L50.5 13.8 L49.3 17.5 L47.2 21.0 L44.0 24.2 Z"/><path class="o-s" d="M-22.8 10.2 L-21.6 6.5 L-19.4 3.0 L-16.2 -0.2 L-12.1 -3.0 L-7.2 -5.4 L-1.7 -7.2 L4.3 -8.5 L10.7 -9.1 L17.1 -9.1 L23.4 -8.5 L29.4 -7.2 L34.9 -5.4 L39.8 -3.0 L44.0 -0.2 L47.2 3.0 L49.4 6.5 L50.5 10.2 L50.5 29.9 L49.4 33.5 L47.2 37.0 L44.0 40.2 L39.8 43.0 L34.9 45.4 L29.4 47.2 L23.4 48.5 L17.1 49.1 L10.7 49.1 L4.3 48.5 L-1.7 47.2 L-7.2 45.4 L-12.1 43.0 L-16.2 40.2 L-19.4 37.0 L-21.6 33.5 L-22.8 29.9 Z M39.8 27.0 L34.9 29.4 L29.4 31.2 L23.4 32.5 L17.1 33.1 L10.7 33.1 L4.3 32.5 L-1.7 31.2 L-7.2 29.4 L-12.1 27.0 L-16.2 24.2 L-19.4 21.0 L-21.6 17.5 L-22.7 13.8 L-22.7 10.2 L-21.6 6.5 L-19.4 3.0 L-16.2 -0.2 L-12.1 -3.0 L-7.2 -5.4 L-1.7 -7.2 L4.3 -8.5 L10.7 -9.1 L17.1 -9.1 L23.4 -8.5 L29.4 -7.2 L34.9 -5.4 L39.8 -3.0 L44.0 -0.2 L47.2 3.0 L49.3 6.5 L50.5 10.2 L50.5 13.8 L49.3 17.5 L47.2 21.0 L44.0 24.2 Z"/><path class="v-a" d="M35.5 24.5 L31.4 26.5 L31.4 18.5 L35.5 16.5 Z M31.4 26.5 L26.8 28.0 L26.8 20.0 L31.4 18.5 Z M26.8 28.0 L21.8 29.1 L21.8 21.1 L26.8 20.0 Z M21.8 29.1 L16.5 29.6 L16.5 21.6 L21.8 21.1 Z M16.5 29.6 L11.2 29.6 L11.2 21.6 L16.5 21.6 Z M44.4 13.5 L43.4 16.6 L43.4 8.6 L44.4 5.5 Z M43.4 16.6 L41.6 19.5 L41.6 11.5 L43.4 8.6 Z M41.6 19.5 L38.9 22.1 L38.9 14.1 L41.6 11.5 Z M38.9 22.1 L35.5 24.5 L35.5 16.5 L38.9 14.1 Z"/><path class="v-b" d="M11.2 29.6 L5.9 29.1 L5.9 21.1 L11.2 21.6 Z M5.9 29.1 L0.9 28.0 L0.9 20.0 L5.9 21.1 Z M0.9 28.0 L-3.7 26.5 L-3.7 18.5 L0.9 20.0 Z M-3.7 26.5 L-7.8 24.5 L-7.8 16.5 L-3.7 18.5 Z M-7.8 24.5 L-11.2 22.1 L-11.2 14.1 L-7.8 16.5 Z M-11.2 22.1 L-13.9 19.5 L-13.9 11.5 L-11.2 14.1 Z M-13.9 19.5 L-15.7 16.6 L-15.7 8.6 L-13.9 11.5 Z M-15.7 16.6 L-16.6 13.5 L-16.6 5.5 L-15.7 8.6 Z"/><path class="v-t" d="M35.5 16.5 L31.4 18.5 L26.8 20.0 L21.8 21.1 L16.5 21.6 L11.2 21.6 L5.9 21.1 L0.9 20.0 L-3.7 18.5 L-7.8 16.5 L-11.2 14.1 L-13.9 11.5 L-15.7 8.6 L-16.6 5.5 L-16.6 2.5 L-15.7 -0.6 L-13.9 -3.5 L-11.2 -6.1 L-7.8 -8.5 L-3.7 -10.5 L0.9 -12.0 L5.9 -13.1 L11.2 -13.6 L16.5 -13.6 L21.8 -13.1 L26.8 -12.0 L31.4 -10.5 L35.5 -8.5 L38.9 -6.1 L41.6 -3.5 L43.4 -0.6 L44.4 2.5 L44.4 5.5 L43.4 8.6 L41.6 11.5 L38.9 14.1 Z"/><path class="v-s" d="M-16.6 2.5 L-15.7 -0.6 L-13.9 -3.5 L-11.2 -6.1 L-7.8 -8.5 L-3.7 -10.5 L0.9 -12.0 L5.9 -13.1 L11.2 -13.6 L16.5 -13.6 L21.8 -13.1 L26.8 -12.0 L31.4 -10.5 L35.5 -8.5 L38.9 -6.1 L41.6 -3.5 L43.4 -0.6 L44.4 2.5 L44.4 13.5 L43.4 16.6 L41.6 19.5 L38.9 22.1 L35.5 24.5 L31.4 26.5 L26.8 28.0 L21.8 29.1 L16.5 29.6 L11.2 29.6 L5.9 29.1 L0.9 28.0 L-3.7 26.5 L-7.8 24.5 L-11.2 22.1 L-13.9 19.5 L-15.7 16.6 L-16.6 13.5 Z M35.5 16.5 L31.4 18.5 L26.8 20.0 L21.8 21.1 L16.5 21.6 L11.2 21.6 L5.9 21.1 L0.9 20.0 L-3.7 18.5 L-7.8 16.5 L-11.2 14.1 L-13.9 11.5 L-15.7 8.6 L-16.6 5.5 L-16.6 2.5 L-15.7 -0.6 L-13.9 -3.5 L-11.2 -6.1 L-7.8 -8.5 L-3.7 -10.5 L0.9 -12.0 L5.9 -13.1 L11.2 -13.6 L16.5 -13.6 L21.8 -13.1 L26.8 -12.0 L31.4 -10.5 L35.5 -8.5 L38.9 -6.1 L41.6 -3.5 L43.4 -0.6 L44.4 2.5 L44.4 5.5 L43.4 8.6 L41.6 11.5 L38.9 14.1 Z"/><g class="hm-iso-lift"><path class="l-a" d="M26.8 9.5 L24.4 10.7 L24.4 5.7 L26.8 4.5 Z M24.4 10.7 L21.6 11.6 L21.6 6.6 L24.4 5.7 Z M21.6 11.6 L18.6 12.2 L18.6 7.2 L21.6 6.6 Z M18.6 12.2 L15.5 12.6 L15.5 7.6 L18.6 7.2 Z M32.2 2.9 L31.6 4.7 L31.6 -0.3 L32.2 -2.1 Z M31.6 4.7 L30.5 6.5 L30.5 1.5 L31.6 -0.3 Z M30.5 6.5 L28.9 8.1 L28.9 3.1 L30.5 1.5 Z M28.9 8.1 L26.8 9.5 L26.8 4.5 L28.9 3.1 Z"/><path class="l-b" d="M15.5 12.6 L12.3 12.6 L12.3 7.6 L15.5 7.6 Z M12.3 12.6 L9.1 12.2 L9.1 7.2 L12.3 7.6 Z M9.1 12.2 L6.1 11.6 L6.1 6.6 L9.1 7.2 Z M6.1 11.6 L3.3 10.7 L3.3 5.7 L6.1 6.6 Z M3.3 10.7 L0.9 9.5 L0.9 4.5 L3.3 5.7 Z M0.9 9.5 L-1.2 8.1 L-1.2 3.1 L0.9 4.5 Z M-1.2 8.1 L-2.8 6.5 L-2.8 1.5 L-1.2 3.1 Z M-2.8 6.5 L-3.9 4.7 L-3.9 -0.3 L-2.8 1.5 Z M-3.9 4.7 L-4.4 2.9 L-4.4 -2.1 L-3.9 -0.3 Z"/><path class="l-t" d="M26.8 4.5 L24.4 5.7 L21.6 6.6 L18.6 7.2 L15.5 7.6 L12.3 7.6 L9.1 7.2 L6.1 6.6 L3.3 5.7 L0.9 4.5 L-1.2 3.1 L-2.8 1.5 L-3.9 -0.3 L-4.4 -2.1 L-4.4 -3.9 L-3.9 -5.7 L-2.8 -7.5 L-1.2 -9.1 L0.9 -10.5 L3.3 -11.7 L6.1 -12.6 L9.1 -13.2 L12.3 -13.6 L15.5 -13.6 L18.6 -13.2 L21.6 -12.6 L24.4 -11.7 L26.8 -10.5 L28.9 -9.1 L30.5 -7.5 L31.6 -5.7 L32.2 -3.9 L32.2 -2.1 L31.6 -0.3 L30.5 1.5 L28.9 3.1 Z"/><path class="l-s" d="M-4.4 -3.9 L-3.9 -5.8 L-2.8 -7.5 L-1.2 -9.1 L0.9 -10.5 L3.3 -11.7 L6.1 -12.6 L9.1 -13.2 L12.3 -13.6 L15.5 -13.6 L18.6 -13.2 L21.6 -12.6 L24.4 -11.7 L26.9 -10.5 L28.9 -9.1 L30.5 -7.5 L31.6 -5.8 L32.2 -3.9 L32.2 2.9 L31.6 4.8 L30.5 6.5 L28.9 8.1 L26.9 9.5 L24.4 10.7 L21.6 11.6 L18.6 12.2 L15.5 12.6 L12.3 12.6 L9.1 12.2 L6.1 11.6 L3.3 10.7 L0.9 9.5 L-1.2 8.1 L-2.8 6.5 L-3.9 4.8 L-4.4 2.9 Z M26.8 4.5 L24.4 5.7 L21.6 6.6 L18.6 7.2 L15.5 7.6 L12.3 7.6 L9.1 7.2 L6.1 6.6 L3.3 5.7 L0.9 4.5 L-1.2 3.1 L-2.8 1.5 L-3.9 -0.3 L-4.4 -2.1 L-4.4 -3.9 L-3.9 -5.7 L-2.8 -7.5 L-1.2 -9.1 L0.9 -10.5 L3.3 -11.7 L6.1 -12.6 L9.1 -13.2 L12.3 -13.6 L15.5 -13.6 L18.6 -13.2 L21.6 -12.6 L24.4 -11.7 L26.8 -10.5 L28.9 -9.1 L30.5 -7.5 L31.6 -5.7 L32.2 -3.9 L32.2 -2.1 L31.6 -0.3 L30.5 1.5 L28.9 3.1 Z"/></g></svg></span>
+              <span class="hm-bp-body">
+                <h3 class="hm-bp-name">Photography &amp; Media Production</h3>
+                <span class="hm-bp-desc">Visual content that communicates your products, people and brand story.</span>
+                <span class="hm-bp-tags">Product &amp; corporate · Events · Brand films &amp; reels · Motion graphics</span>
+              </span>
+            </a>
+          </li>
+          <li class="hm-bp-cell hm-bp-card reveal">
+            <a class="hm-bp-link" href="page-templates/services/ai-automation.html">
+              <span class="hm-bp-top"><span class="hm-bp-fig" aria-hidden="true">FIG_06</span><span class="hm-bp-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span></span>
+              <span class="hm-bp-art"><svg class="hm-iso" viewBox="-96.1 -23.0 192.1 133.0" width="192" height="133" aria-hidden="true" focusable="false"><path class="o-a" d="M26.8 3.5 L16.5 9.5 L16.5 6.5 L26.8 0.5 Z"/><path class="o-b" d="M16.5 9.5 L11.3 6.5 L11.3 3.5 L16.5 6.5 Z"/><path class="o-t" d="M21.7 -2.5 L26.8 0.5 L16.5 6.5 L11.3 3.5 Z"/><path class="o-s" d="M11.3 3.5 L21.6 -2.5 L26.9 0.5 L26.9 3.5 L16.4 9.5 L11.3 6.5 Z M21.7 -2.5 L26.8 0.5 L16.5 6.5 L11.3 3.5 Z M16.5 9.5 L16.5 6.5"/><path class="o-a" d="M-11.3 6.5 L-16.5 9.5 L-16.5 6.5 L-11.3 3.5 Z"/><path class="o-b" d="M-16.5 9.5 L-26.8 3.5 L-26.8 0.5 L-16.5 6.5 Z"/><path class="o-t" d="M-21.7 -2.5 L-11.3 3.5 L-16.5 6.5 L-26.8 0.5 Z"/><path class="o-s" d="M-26.9 0.5 L-21.6 -2.5 L-11.3 3.5 L-11.3 6.5 L-16.4 9.5 L-26.9 3.5 Z M-21.7 -2.5 L-11.3 3.5 L-16.5 6.5 L-26.8 0.5 Z M-16.5 9.5 L-16.5 6.5"/><path class="o-a" d="M47.6 15.5 L37.2 21.5 L37.2 18.5 L47.6 12.5 Z"/><path class="o-b" d="M37.2 21.5 L32.0 18.5 L32.0 15.5 L37.2 18.5 Z"/><path class="o-t" d="M42.4 9.5 L47.6 12.5 L37.2 18.5 L32.0 15.5 Z"/><path class="o-s" d="M32.0 15.5 L42.4 9.5 L47.6 12.5 L47.6 15.5 L37.2 21.5 L32.0 18.5 Z M42.4 9.5 L47.6 12.5 L37.2 18.5 L32.0 15.5 Z M37.2 21.5 L37.2 18.5"/><path class="o-a" d="M-32.0 18.5 L-37.2 21.5 L-37.2 18.5 L-32.0 15.5 Z"/><path class="o-b" d="M-37.2 21.5 L-47.6 15.5 L-47.6 12.5 L-37.2 18.5 Z"/><path class="o-t" d="M-42.4 9.5 L-32.0 15.5 L-37.2 18.5 L-47.6 12.5 Z"/><path class="o-s" d="M-47.6 12.5 L-42.4 9.5 L-32.0 15.5 L-32.0 18.5 L-37.2 21.5 L-47.6 15.5 Z M-42.4 9.5 L-32.0 15.5 L-37.2 18.5 L-47.6 12.5 Z M-37.2 21.5 L-37.2 18.5"/><path class="o-a" d="M68.4 27.5 L58.0 33.5 L58.0 30.5 L68.4 24.5 Z"/><path class="o-b" d="M58.0 33.5 L52.8 30.5 L52.8 27.5 L58.0 30.5 Z"/><path class="o-t" d="M63.2 21.5 L68.4 24.5 L58.0 30.5 L52.8 27.5 Z"/><path class="o-s" d="M52.8 27.5 L63.2 21.5 L68.4 24.5 L68.4 27.5 L58.0 33.5 L52.8 30.5 Z M63.2 21.5 L68.4 24.5 L58.0 30.5 L52.8 27.5 Z M58.0 33.5 L58.0 30.5"/><path class="o-a" d="M-52.8 30.5 L-58.0 33.5 L-58.0 30.5 L-52.8 27.5 Z"/><path class="o-b" d="M-58.0 33.5 L-68.4 27.5 L-68.4 24.5 L-58.0 30.5 Z"/><path class="o-t" d="M-63.2 21.5 L-52.8 27.5 L-58.0 30.5 L-68.4 24.5 Z"/><path class="o-s" d="M-68.4 24.5 L-63.2 21.5 L-52.8 27.5 L-52.8 30.5 L-58.0 33.5 L-68.4 27.5 Z M-63.2 21.5 L-52.8 27.5 L-58.0 30.5 L-68.4 24.5 Z M-58.0 33.5 L-58.0 30.5"/><path class="o-a" d="M89.2 39.5 L78.8 45.5 L78.8 42.5 L89.2 36.5 Z"/><path class="o-b" d="M78.8 45.5 L73.6 42.5 L73.6 39.5 L78.8 42.5 Z"/><path class="o-t" d="M84.0 33.5 L89.2 36.5 L78.8 42.5 L73.6 39.5 Z"/><path class="o-s" d="M73.6 39.5 L84.0 33.5 L89.2 36.5 L89.2 39.5 L78.8 45.5 L73.6 42.5 Z M84.0 33.5 L89.2 36.5 L78.8 42.5 L73.6 39.5 Z M78.8 45.5 L78.8 42.5"/><path class="o-a" d="M-73.6 42.5 L-78.8 45.5 L-78.8 42.5 L-73.6 39.5 Z"/><path class="o-b" d="M-78.8 45.5 L-89.2 39.5 L-89.2 36.5 L-78.8 42.5 Z"/><path class="o-t" d="M-84.0 33.5 L-73.6 39.5 L-78.8 42.5 L-89.2 36.5 Z"/><path class="o-s" d="M-89.2 36.5 L-84.0 33.5 L-73.6 39.5 L-73.6 42.5 L-78.8 45.5 L-89.2 39.5 Z M-84.0 33.5 L-73.6 39.5 L-78.8 42.5 L-89.2 36.5 Z M-78.8 45.5 L-78.8 42.5"/><path class="o-a" d="M90.1 52.0 L0.0 104.0 L0.0 97.0 L90.1 45.0 Z"/><path class="o-b" d="M0.0 104.0 L-90.1 52.0 L-90.1 45.0 L0.0 97.0 Z"/><path class="o-t" d="M0.0 -7.0 L90.1 45.0 L0.0 97.0 L-90.1 45.0 Z"/><path class="o-s" d="M-90.1 45.0 L0.0 -7.0 L90.1 45.0 L90.1 52.0 L0.0 104.0 L-90.1 52.0 Z M0.0 -7.0 L90.1 45.0 L0.0 97.0 L-90.1 45.0 Z M0.0 104.0 L0.0 97.0"/><path class="o-a" d="M89.2 64.5 L84.0 67.5 L84.0 64.5 L89.2 61.5 Z"/><path class="o-b" d="M84.0 67.5 L73.6 61.5 L73.6 58.5 L84.0 64.5 Z"/><path class="o-t" d="M78.8 55.5 L89.2 61.5 L84.0 64.5 L73.6 58.5 Z"/><path class="o-s" d="M73.6 58.5 L78.8 55.5 L89.2 61.5 L89.2 64.5 L84.0 67.5 L73.6 61.5 Z M78.8 55.5 L89.2 61.5 L84.0 64.5 L73.6 58.5 Z M84.0 67.5 L84.0 64.5"/><path class="o-a" d="M-73.6 61.5 L-84.0 67.5 L-84.0 64.5 L-73.6 58.5 Z"/><path class="o-b" d="M-84.0 67.5 L-89.2 64.5 L-89.2 61.5 L-84.0 64.5 Z"/><path class="o-t" d="M-78.8 55.5 L-73.6 58.5 L-84.0 64.5 L-89.2 61.5 Z"/><path class="o-s" d="M-89.2 61.5 L-78.8 55.5 L-73.6 58.5 L-73.6 61.5 L-84.0 67.5 L-89.2 64.5 Z M-78.8 55.5 L-73.6 58.5 L-84.0 64.5 L-89.2 61.5 Z M-84.0 67.5 L-84.0 64.5"/><path class="o-a" d="M68.4 76.5 L63.2 79.5 L63.2 76.5 L68.4 73.5 Z"/><path class="o-b" d="M63.2 79.5 L52.8 73.5 L52.8 70.5 L63.2 76.5 Z"/><path class="o-t" d="M58.0 67.5 L68.4 73.5 L63.2 76.5 L52.8 70.5 Z"/><path class="o-s" d="M52.8 70.5 L58.0 67.5 L68.4 73.5 L68.4 76.5 L63.2 79.5 L52.8 73.5 Z M58.0 67.5 L68.4 73.5 L63.2 76.5 L52.8 70.5 Z M63.2 79.5 L63.2 76.5"/><path class="o-a" d="M-52.8 73.5 L-63.2 79.5 L-63.2 76.5 L-52.8 70.5 Z"/><path class="o-b" d="M-63.2 79.5 L-68.4 76.5 L-68.4 73.5 L-63.2 76.5 Z"/><path class="o-t" d="M-58.0 67.5 L-52.8 70.5 L-63.2 76.5 L-68.4 73.5 Z"/><path class="o-s" d="M-68.4 73.5 L-58.0 67.5 L-52.8 70.5 L-52.8 73.5 L-63.2 79.5 L-68.4 76.5 Z M-58.0 67.5 L-52.8 70.5 L-63.2 76.5 L-68.4 73.5 Z M-63.2 79.5 L-63.2 76.5"/><path class="o-a" d="M47.6 88.5 L42.4 91.5 L42.4 88.5 L47.6 85.5 Z"/><path class="o-b" d="M42.4 91.5 L32.0 85.5 L32.0 82.5 L42.4 88.5 Z"/><path class="o-t" d="M37.2 79.5 L47.6 85.5 L42.4 88.5 L32.0 82.5 Z"/><path class="o-s" d="M32.0 82.5 L37.2 79.5 L47.6 85.5 L47.6 88.5 L42.4 91.5 L32.0 85.5 Z M37.2 79.5 L47.6 85.5 L42.4 88.5 L32.0 82.5 Z M42.4 91.5 L42.4 88.5"/><path class="o-a" d="M-32.0 85.5 L-42.4 91.5 L-42.4 88.5 L-32.0 82.5 Z"/><path class="o-b" d="M-42.4 91.5 L-47.6 88.5 L-47.6 85.5 L-42.4 88.5 Z"/><path class="o-t" d="M-37.2 79.5 L-32.0 82.5 L-42.4 88.5 L-47.6 85.5 Z"/><path class="o-s" d="M-47.6 85.5 L-37.2 79.5 L-32.0 82.5 L-32.0 85.5 L-42.4 91.5 L-47.6 88.5 Z M-37.2 79.5 L-32.0 82.5 L-42.4 88.5 L-47.6 85.5 Z M-42.4 91.5 L-42.4 88.5"/><path class="o-a" d="M26.8 100.5 L21.7 103.5 L21.7 100.5 L26.8 97.5 Z"/><path class="o-b" d="M21.7 103.5 L11.3 97.5 L11.3 94.5 L21.7 100.5 Z"/><path class="o-t" d="M16.5 91.5 L26.8 97.5 L21.7 100.5 L11.3 94.5 Z"/><path class="o-s" d="M11.3 94.5 L16.4 91.5 L26.9 97.5 L26.9 100.5 L21.6 103.5 L11.3 97.5 Z M16.5 91.5 L26.8 97.5 L21.7 100.5 L11.3 94.5 Z M21.7 103.5 L21.7 100.5"/><path class="o-a" d="M-11.3 97.5 L-21.7 103.5 L-21.7 100.5 L-11.3 94.5 Z"/><path class="o-b" d="M-21.7 103.5 L-26.8 100.5 L-26.8 97.5 L-21.7 100.5 Z"/><path class="o-t" d="M-16.5 91.5 L-11.3 94.5 L-21.7 100.5 L-26.8 97.5 Z"/><path class="o-s" d="M-26.9 97.5 L-16.4 91.5 L-11.3 94.5 L-11.3 97.5 L-21.6 103.5 L-26.9 100.5 Z M-16.5 91.5 L-11.3 94.5 L-21.7 100.5 L-26.8 97.5 Z M-21.7 103.5 L-21.7 100.5"/><path class="d-s" d="M0.0 7.0 L65.8 45.0 L0.0 83.0 L-65.8 45.0 Z"/><path class="v-a" d="M48.5 45.0 L0.0 73.0 L0.0 64.0 L48.5 36.0 Z"/><path class="v-b" d="M0.0 73.0 L-48.5 45.0 L-48.5 36.0 L0.0 64.0 Z"/><path class="v-t" d="M0.0 8.0 L48.5 36.0 L0.0 64.0 L-48.5 36.0 Z"/><path class="v-s" d="M-48.5 36.0 L0.0 8.0 L48.5 36.0 L48.5 45.0 L0.0 73.0 L-48.5 45.0 Z M0.0 8.0 L48.5 36.0 L0.0 64.0 L-48.5 36.0 Z M0.0 73.0 L0.0 64.0"/><g class="hm-iso-lift"><path class="l-a" d="M24.2 36.0 L0.0 50.0 L0.0 44.0 L24.2 30.0 Z"/><path class="l-b" d="M0.0 50.0 L-24.2 36.0 L-24.2 30.0 L0.0 44.0 Z"/><path class="l-t" d="M0.0 16.0 L24.2 30.0 L0.0 44.0 L-24.2 30.0 Z"/><path class="l-s" d="M-24.2 30.0 L0.0 16.0 L24.2 30.0 L24.2 36.0 L0.0 50.0 L-24.2 36.0 Z M0.0 16.0 L24.2 30.0 L0.0 44.0 L-24.2 30.0 Z M0.0 50.0 L0.0 44.0"/></g></svg></span>
+              <span class="hm-bp-body">
+                <h3 class="hm-bp-name">AI Solutions &amp; Automation</h3>
+                <span class="hm-bp-desc">AI and automation that improve productivity and simplify business workflows.</span>
+                <span class="hm-bp-tags">AI-assisted creative · Process automation · Integrations · Productivity tools</span>
+              </span>
+            </a>
+          </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AT A GLANCE ============ -->
+    <section class="hm-facts" aria-labelledby="facts-title">
+      <div class="container">
+        <h2 id="facts-title" class="hm-facts-label"><span class="dot" aria-hidden="true"></span>At a glance</h2>
+        <ul class="hm-facts-grid">
+          <li class="reveal"><span class="hm-chip" aria-hidden="true">STAT_01</span><span class="hm-fact-n">06</span><span class="hm-fact-t">Capabilities under one roof</span></li>
+          <li class="reveal"><span class="hm-chip" aria-hidden="true">STAT_02</span><span class="hm-fact-n">03</span><span class="hm-fact-t">Ways to engage — retainers, projects, campaigns</span></li>
+          <li class="reveal"><span class="hm-chip" aria-hidden="true">STAT_03</span><span class="hm-fact-n">04</span><span class="hm-fact-t">Commitments behind every project</span></li>
+          <li class="reveal"><span class="hm-chip" aria-hidden="true">STAT_04</span><span class="hm-fact-n">01</span><span class="hm-fact-t">Accountable point of contact</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 03 APPROACH ============ -->
+    <section class="hm-approach section" aria-labelledby="approach-title" data-commit>
+      <div class="container hm-approach-grid">
+        <div class="hm-approach-aside">
+          <span class="index-label"><span>03</span> Our commitment</span>
+          <h2 id="approach-title" class="hm-h2" data-split>Connected to <em>outcomes.</em></h2>
+          <a class="link-arrow reveal" href="page-templates/approach.html">How we work <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+          <!-- rolling step counter + progress (motion only) -->
+          <div class="hm-cm-count" aria-hidden="true">
+            <span class="hm-cm-digits"><span class="hm-cm-strip"><span>01</span><span>02</span><span>03</span><span>04</span></span></span>
+            <span class="hm-cm-of">/ 04</span>
+            <span class="hm-cm-bar"><i></i></span>
+          </div>
+        </div>
+
+        <!-- focus reel: the step at the centre of the screen is in focus, the others dim; a lilac
+             rail fills key to key with a dot riding it (home.js). Static dashed path without motion. -->
+        <div class="hm-cm-track" data-commit-track>
+        <span class="hm-cm-rail" aria-hidden="true"><span class="hm-cm-fill"></span><span class="hm-cm-dot"></span></span>
+        <ol class="hm-path">
+          <li class="hm-path-step reveal">
+            <span class="hm-path-key" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle class="ico-fill" cx="12" cy="12" r="1.6"/></svg></span>
+            <div class="hm-path-body">
+              <span class="hm-chip" aria-hidden="true">STEP_01</span>
+              <h3>Understand the need.</h3>
+              <p>Every engagement begins with your business — goals, audience and context — so the work answers the right question.</p>
+            </div>
+          </li>
+          <li class="hm-path-step reveal">
+            <span class="hm-path-key" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" focusable="false"><path d="M8 8.2l2.6 7M16 8.2l-2.6 7M8.4 6.5h7.2"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="6.5" r="2.5"/><circle cx="12" cy="17.5" r="2.5"/></svg></span>
+            <div class="hm-path-body">
+              <span class="hm-chip" aria-hidden="true">STEP_02</span>
+              <h3>Bring the right expertise.</h3>
+              <p>We assemble the specialists your project calls for, coordinated by a core team that owns direction and quality.</p>
+            </div>
+          </li>
+          <li class="hm-path-step reveal">
+            <span class="hm-path-key" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" focusable="false"><rect x="4" y="4" width="16" height="16" rx="3.5"/><path d="M8.5 12.3l2.5 2.5 4.6-5.1"/></svg></span>
+            <div class="hm-path-body">
+              <span class="hm-chip" aria-hidden="true">STEP_03</span>
+              <h3>Deliver with care.</h3>
+              <p>Clear scope, deliverables, timelines and pricing — then craft and attention to detail at every stage.</p>
+            </div>
+          </li>
+          <li class="hm-path-step reveal">
+            <span class="hm-path-key" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" focusable="false"><path d="M18.6 9.5A7 7 0 0 0 6.3 7.7M5.4 14.5a7 7 0 0 0 12.3 1.8"/><path d="M6.2 4.2v3.6h3.6M17.8 19.8v-3.6h-3.6"/></svg></span>
+            <div class="hm-path-body">
+              <span class="hm-chip" aria-hidden="true">STEP_04</span>
+              <h3>Keep evolving.</h3>
+              <p>Markets, platforms and technology shift. We measure, refine and grow with you through continuous improvement.</p>
+            </div>
+          </li>
+        </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 DELIVERY MODEL ============ -->
+    <section class="hm-model section" aria-labelledby="model-title">
+      <div class="container">
+        <header class="hm-head">
+          <div class="hm-head-main">
+            <span class="index-label"><span>04</span> How we deliver</span>
+            <h2 id="model-title" class="hm-h2" data-split>A lean core. <em>A trusted</em> extended team.</h2>
+          </div>
+          <div class="hm-intro reveal">
+            <p>We manage the relationship, requirements, coordination and quality standards — then bring in the right professionals for each project's scope. <span class="hm-hl">Specialist depth, with one accountable point of contact.</span></p>
+          </div>
+        </header>
+
+        <ol class="hm-stack">
+          <li class="hm-stack-card is-core">
+            <div class="hm-stack-inner">
+              <span class="hm-stack-art" aria-hidden="true"><svg class="hm-iso" viewBox="-96.2 -19.1 192.4 132.1" width="192" height="132" aria-hidden="true" focusable="false"><path class="o-a" d="M90.2 55.0 L89.8 56.8 L89.8 50.8 L90.2 49.0 Z M89.8 56.8 L88.5 58.5 L88.5 52.5 L89.8 50.8 Z M88.5 58.5 L86.6 60.0 L86.6 54.0 L88.5 52.5 Z M86.6 60.0 L8.7 105.0 L8.7 99.0 L86.6 54.0 Z M8.7 105.0 L6.1 106.1 L6.1 100.1 L8.7 99.0 Z M6.1 106.1 L3.2 106.8 L3.2 100.8 L6.1 100.1 Z M3.2 106.8 L0.0 107.1 L0.0 101.1 L3.2 100.8 Z"/><path class="o-b" d="M0.0 107.1 L-3.2 106.8 L-3.2 100.8 L0.0 101.1 Z M-3.2 106.8 L-6.1 106.1 L-6.1 100.1 L-3.2 100.8 Z M-6.1 106.1 L-8.7 105.0 L-8.7 99.0 L-6.1 100.1 Z M-8.7 105.0 L-86.6 60.0 L-86.6 54.0 L-8.7 99.0 Z M-86.6 60.0 L-88.5 58.5 L-88.5 52.5 L-86.6 54.0 Z M-88.5 58.5 L-89.8 56.8 L-89.8 50.8 L-88.5 52.5 Z M-89.8 56.8 L-90.2 55.0 L-90.2 49.0 L-89.8 50.8 Z"/><path class="o-t" d="M86.6 44.0 L88.5 45.5 L89.8 47.2 L90.2 49.0 L89.8 50.8 L88.5 52.5 L86.6 54.0 L8.7 99.0 L6.1 100.1 L3.2 100.8 L0.0 101.1 L-3.2 100.8 L-6.1 100.1 L-8.7 99.0 L-86.6 54.0 L-88.5 52.5 L-89.8 50.8 L-90.2 49.0 L-89.8 47.2 L-88.5 45.5 L-86.6 44.0 L-8.7 -1.0 L-6.1 -2.1 L-3.2 -2.8 L-0.0 -3.1 L3.2 -2.8 L6.1 -2.1 L8.7 -1.0 Z"/><path class="o-s" d="M-90.2 49.0 L-89.8 47.2 L-88.5 45.5 L-86.6 44.0 L-8.7 -1.0 L-6.1 -2.1 L-3.2 -2.8 L-0.0 -3.1 L3.2 -2.8 L6.1 -2.1 L8.7 -1.0 L86.6 44.0 L88.5 45.5 L89.8 47.2 L90.2 49.0 L90.2 55.0 L89.8 56.8 L88.5 58.5 L86.6 60.0 L8.7 105.0 L6.1 106.1 L3.2 106.8 L0.0 107.1 L-3.2 106.8 L-6.1 106.1 L-8.7 105.0 L-86.6 60.0 L-88.5 58.5 L-89.8 56.8 L-90.2 55.0 Z M86.6 44.0 L88.5 45.5 L89.8 47.2 L90.2 49.0 L89.8 50.8 L88.5 52.5 L86.6 54.0 L8.7 99.0 L6.1 100.1 L3.2 100.8 L0.0 101.1 L-3.2 100.8 L-6.1 100.1 L-8.7 99.0 L-86.6 54.0 L-88.5 52.5 L-89.8 50.8 L-90.2 49.0 L-89.8 47.2 L-88.5 45.5 L-86.6 44.0 L-8.7 -1.0 L-6.1 -2.1 L-3.2 -2.8 L-0.0 -3.1 L3.2 -2.8 L6.1 -2.1 L8.7 -1.0 Z"/><path class="d-s" d="M0.0 10.0 L67.5 49.0 L0.0 88.0 L-67.5 49.0 Z"/><g class="hm-iso-lift"><path class="l-a" d="M29.4 49.0 L0.0 66.0 L0.0 42.0 L29.4 25.0 Z"/><path class="l-b" d="M0.0 66.0 L-29.4 49.0 L-29.4 25.0 L0.0 42.0 Z"/><path class="l-t" d="M0.0 8.0 L29.4 25.0 L0.0 42.0 L-29.4 25.0 Z"/><path class="l-s" d="M-29.4 25.0 L0.0 8.0 L29.4 25.0 L29.4 49.0 L0.0 66.0 L-29.4 49.0 Z M0.0 8.0 L29.4 25.0 L0.0 42.0 L-29.4 25.0 Z M0.0 66.0 L0.0 42.0"/></g></svg></span>
+              <div class="hm-stack-body">
+                <span class="hm-stack-kicker">The core</span>
+                <h3>Core team</h3>
+                <p>Owns the relationship, requirements, coordination and quality — your single point of contact.</p>
+                <p class="hm-stack-list">Client communication · Project planning · Creative direction · Quality control</p>
+              </div>
+              <span class="hm-chip hm-stack-chip" aria-hidden="true">LAYER_01</span>
+            </div>
+          </li>
+          <li class="hm-stack-card">
+            <div class="hm-stack-inner">
+              <span class="hm-stack-art" aria-hidden="true"><svg class="hm-iso" viewBox="-112.5 -18.5 225.0 151.0" width="225" height="151" aria-hidden="true" focusable="false"><path class="o-a" d="M106.5 65.0 L106.0 67.2 L106.0 61.2 L106.5 59.0 Z M106.0 67.2 L104.5 69.2 L104.5 63.2 L106.0 61.2 Z M104.5 69.2 L102.2 71.0 L102.2 65.0 L104.5 63.2 Z M102.2 71.0 L10.4 124.0 L10.4 118.0 L102.2 65.0 Z M10.4 124.0 L7.3 125.3 L7.3 119.3 L10.4 118.0 Z M7.3 125.3 L3.8 126.2 L3.8 120.2 L7.3 119.3 Z M3.8 126.2 L0.0 126.5 L0.0 120.5 L3.8 120.2 Z"/><path class="o-b" d="M0.0 126.5 L-3.8 126.2 L-3.8 120.2 L0.0 120.5 Z M-3.8 126.2 L-7.3 125.3 L-7.3 119.3 L-3.8 120.2 Z M-7.3 125.3 L-10.4 124.0 L-10.4 118.0 L-7.3 119.3 Z M-10.4 124.0 L-102.2 71.0 L-102.2 65.0 L-10.4 118.0 Z M-102.2 71.0 L-104.5 69.2 L-104.5 63.2 L-102.2 65.0 Z M-104.5 69.2 L-106.0 67.2 L-106.0 61.2 L-104.5 63.2 Z M-106.0 67.2 L-106.5 65.0 L-106.5 59.0 L-106.0 61.2 Z"/><path class="o-t" d="M102.2 53.0 L104.5 54.8 L106.0 56.8 L106.5 59.0 L106.0 61.2 L104.5 63.2 L102.2 65.0 L10.4 118.0 L7.3 119.3 L3.8 120.2 L0.0 120.5 L-3.8 120.2 L-7.3 119.3 L-10.4 118.0 L-102.2 65.0 L-104.5 63.2 L-106.0 61.2 L-106.5 59.0 L-106.0 56.8 L-104.5 54.8 L-102.2 53.0 L-10.4 0.0 L-7.3 -1.3 L-3.8 -2.2 L-0.0 -2.5 L3.8 -2.2 L7.3 -1.3 L10.4 -0.0 Z"/><path class="o-s" d="M-106.5 59.0 L-106.0 56.8 L-104.5 54.8 L-102.2 53.0 L-10.4 0.0 L-7.3 -1.4 L-3.8 -2.2 L-0.0 -2.5 L3.8 -2.2 L7.3 -1.4 L10.4 -0.0 L102.2 53.0 L104.5 54.8 L106.0 56.8 L106.5 59.0 L106.5 65.0 L106.0 67.2 L104.5 69.2 L102.2 71.0 L10.4 124.0 L7.3 125.3 L3.8 126.2 L0.0 126.5 L-3.8 126.2 L-7.3 125.3 L-10.4 124.0 L-102.2 71.0 L-104.5 69.2 L-106.0 67.2 L-106.5 65.0 Z M102.2 53.0 L104.5 54.8 L106.0 56.8 L106.5 59.0 L106.0 61.2 L104.5 63.2 L102.2 65.0 L10.4 118.0 L7.3 119.3 L3.8 120.2 L0.0 120.5 L-3.8 120.2 L-7.3 119.3 L-10.4 118.0 L-102.2 65.0 L-104.5 63.2 L-106.0 61.2 L-106.5 59.0 L-106.0 56.8 L-104.5 54.8 L-102.2 53.0 L-10.4 0.0 L-7.3 -1.3 L-3.8 -2.2 L-0.0 -2.5 L3.8 -2.2 L7.3 -1.3 L10.4 -0.0 Z"/><path class="d-s" d="M0.0 59.0 L-34.6 39.0"/><path class="d-s" d="M0.0 59.0 L34.6 39.0"/><path class="d-s" d="M0.0 59.0 L34.6 79.0"/><path class="d-s" d="M0.0 59.0 L-34.6 79.0"/><g class="hm-iso-lift"><path class="l-a" d="M-25.1 44.5 L-26.9 45.4 L-26.9 33.4 L-25.1 32.5 Z M-26.9 45.4 L-28.9 46.0 L-28.9 34.0 L-26.9 33.4 Z M-28.9 46.0 L-31.2 46.5 L-31.2 34.5 L-28.9 34.0 Z M-31.2 46.5 L-33.5 46.7 L-33.5 34.7 L-31.2 34.5 Z M-33.5 46.7 L-35.8 46.7 L-35.8 34.7 L-33.5 34.7 Z M-21.2 39.7 L-21.6 41.0 L-21.6 29.0 L-21.2 27.7 Z M-21.6 41.0 L-22.4 42.3 L-22.4 30.3 L-21.6 29.0 Z M-22.4 42.3 L-23.6 43.5 L-23.6 31.5 L-22.4 30.3 Z M-23.6 43.5 L-25.1 44.5 L-25.1 32.5 L-23.6 31.5 Z"/><path class="l-b" d="M-35.8 46.7 L-38.1 46.5 L-38.1 34.5 L-35.8 34.7 Z M-38.1 46.5 L-40.3 46.0 L-40.3 34.0 L-38.1 34.5 Z M-40.3 46.0 L-42.4 45.4 L-42.4 33.4 L-40.3 34.0 Z M-42.4 45.4 L-44.2 44.5 L-44.2 32.5 L-42.4 33.4 Z M-44.2 44.5 L-45.7 43.5 L-45.7 31.5 L-44.2 32.5 Z M-45.7 43.5 L-46.9 42.3 L-46.9 30.3 L-45.7 31.5 Z M-46.9 42.3 L-47.7 41.0 L-47.7 29.0 L-46.9 30.3 Z M-47.7 41.0 L-48.1 39.7 L-48.1 27.7 L-47.7 29.0 Z"/><path class="l-t" d="M-25.1 32.5 L-26.9 33.4 L-28.9 34.0 L-31.2 34.5 L-33.5 34.7 L-35.8 34.7 L-38.1 34.5 L-40.3 34.0 L-42.4 33.4 L-44.2 32.5 L-45.7 31.5 L-46.9 30.3 L-47.7 29.0 L-48.1 27.7 L-48.1 26.3 L-47.7 25.0 L-46.9 23.7 L-45.7 22.5 L-44.2 21.5 L-42.4 20.6 L-40.3 20.0 L-38.1 19.5 L-35.8 19.3 L-33.5 19.3 L-31.2 19.5 L-28.9 20.0 L-26.9 20.6 L-25.1 21.5 L-23.6 22.5 L-22.4 23.7 L-21.6 25.0 L-21.2 26.3 L-21.2 27.7 L-21.6 29.0 L-22.4 30.3 L-23.6 31.5 Z"/><path class="l-s" d="M-48.1 26.3 L-47.6 25.0 L-46.9 23.7 L-45.7 22.5 L-44.2 21.5 L-42.4 20.6 L-40.3 19.9 L-38.1 19.5 L-35.8 19.2 L-33.5 19.2 L-31.1 19.5 L-28.9 19.9 L-26.9 20.6 L-25.1 21.5 L-23.6 22.5 L-22.4 23.7 L-21.6 25.0 L-21.2 26.3 L-21.2 39.7 L-21.6 41.0 L-22.4 42.3 L-23.6 43.5 L-25.1 44.5 L-26.9 45.4 L-28.9 46.0 L-31.1 46.5 L-33.5 46.8 L-35.8 46.8 L-38.1 46.5 L-40.3 46.0 L-42.4 45.4 L-44.2 44.5 L-45.7 43.5 L-46.9 42.3 L-47.6 41.0 L-48.1 39.7 Z M-25.1 32.5 L-26.9 33.4 L-28.9 34.0 L-31.2 34.5 L-33.5 34.7 L-35.8 34.7 L-38.1 34.5 L-40.3 34.0 L-42.4 33.4 L-44.2 32.5 L-45.7 31.5 L-46.9 30.3 L-47.7 29.0 L-48.1 27.7 L-48.1 26.3 L-47.7 25.0 L-46.9 23.7 L-45.7 22.5 L-44.2 21.5 L-42.4 20.6 L-40.3 20.0 L-38.1 19.5 L-35.8 19.3 L-33.5 19.3 L-31.2 19.5 L-28.9 20.0 L-26.9 20.6 L-25.1 21.5 L-23.6 22.5 L-22.4 23.7 L-21.6 25.0 L-21.2 26.3 L-21.2 27.7 L-21.6 29.0 L-22.4 30.3 L-23.6 31.5 Z"/><path class="l-a" d="M44.2 44.5 L42.4 45.4 L42.4 33.4 L44.2 32.5 Z M42.4 45.4 L40.3 46.0 L40.3 34.0 L42.4 33.4 Z M40.3 46.0 L38.1 46.5 L38.1 34.5 L40.3 34.0 Z M38.1 46.5 L35.8 46.7 L35.8 34.7 L38.1 34.5 Z M48.1 39.7 L47.7 41.0 L47.7 29.0 L48.1 27.7 Z M47.7 41.0 L46.9 42.3 L46.9 30.3 L47.7 29.0 Z M46.9 42.3 L45.7 43.5 L45.7 31.5 L46.9 30.3 Z M45.7 43.5 L44.2 44.5 L44.2 32.5 L45.7 31.5 Z"/><path class="l-b" d="M35.8 46.7 L33.5 46.7 L33.5 34.7 L35.8 34.7 Z M33.5 46.7 L31.2 46.5 L31.2 34.5 L33.5 34.7 Z M31.2 46.5 L28.9 46.0 L28.9 34.0 L31.2 34.5 Z M28.9 46.0 L26.9 45.4 L26.9 33.4 L28.9 34.0 Z M26.9 45.4 L25.1 44.5 L25.1 32.5 L26.9 33.4 Z M25.1 44.5 L23.6 43.5 L23.6 31.5 L25.1 32.5 Z M23.6 43.5 L22.4 42.3 L22.4 30.3 L23.6 31.5 Z M22.4 42.3 L21.6 41.0 L21.6 29.0 L22.4 30.3 Z M21.6 41.0 L21.2 39.7 L21.2 27.7 L21.6 29.0 Z"/><path class="l-t" d="M44.2 32.5 L42.4 33.4 L40.3 34.0 L38.1 34.5 L35.8 34.7 L33.5 34.7 L31.2 34.5 L28.9 34.0 L26.9 33.4 L25.1 32.5 L23.6 31.5 L22.4 30.3 L21.6 29.0 L21.2 27.7 L21.2 26.3 L21.6 25.0 L22.4 23.7 L23.6 22.5 L25.1 21.5 L26.9 20.6 L28.9 20.0 L31.2 19.5 L33.5 19.3 L35.8 19.3 L38.1 19.5 L40.3 20.0 L42.4 20.6 L44.2 21.5 L45.7 22.5 L46.9 23.7 L47.7 25.0 L48.1 26.3 L48.1 27.7 L47.7 29.0 L46.9 30.3 L45.7 31.5 Z"/><path class="l-s" d="M21.2 26.3 L21.6 25.0 L22.4 23.7 L23.6 22.5 L25.1 21.5 L26.9 20.6 L28.9 19.9 L31.1 19.5 L33.5 19.2 L35.8 19.2 L38.1 19.5 L40.3 19.9 L42.4 20.6 L44.2 21.5 L45.7 22.5 L46.9 23.7 L47.6 25.0 L48.1 26.3 L48.1 39.7 L47.6 41.0 L46.9 42.3 L45.7 43.5 L44.2 44.5 L42.4 45.4 L40.3 46.0 L38.1 46.5 L35.8 46.8 L33.5 46.8 L31.1 46.5 L28.9 46.0 L26.9 45.4 L25.1 44.5 L23.6 43.5 L22.4 42.3 L21.6 41.0 L21.2 39.7 Z M44.2 32.5 L42.4 33.4 L40.3 34.0 L38.1 34.5 L35.8 34.7 L33.5 34.7 L31.2 34.5 L28.9 34.0 L26.9 33.4 L25.1 32.5 L23.6 31.5 L22.4 30.3 L21.6 29.0 L21.2 27.7 L21.2 26.3 L21.6 25.0 L22.4 23.7 L23.6 22.5 L25.1 21.5 L26.9 20.6 L28.9 20.0 L31.2 19.5 L33.5 19.3 L35.8 19.3 L38.1 19.5 L40.3 20.0 L42.4 20.6 L44.2 21.5 L45.7 22.5 L46.9 23.7 L47.7 25.0 L48.1 26.3 L48.1 27.7 L47.7 29.0 L46.9 30.3 L45.7 31.5 Z"/></g><path class="v-a" d="M26.0 59.0 L0.0 74.0 L0.0 54.0 L26.0 39.0 Z"/><path class="v-b" d="M0.0 74.0 L-26.0 59.0 L-26.0 39.0 L0.0 54.0 Z"/><path class="v-t" d="M0.0 24.0 L26.0 39.0 L0.0 54.0 L-26.0 39.0 Z"/><path class="v-s" d="M-26.0 39.0 L0.0 24.0 L26.0 39.0 L26.0 59.0 L0.0 74.0 L-26.0 59.0 Z M0.0 24.0 L26.0 39.0 L0.0 54.0 L-26.0 39.0 Z M0.0 74.0 L0.0 54.0"/><g class="hm-iso-lift"><path class="l-a" d="M44.2 84.5 L42.4 85.4 L42.4 73.4 L44.2 72.5 Z M42.4 85.4 L40.3 86.0 L40.3 74.0 L42.4 73.4 Z M40.3 86.0 L38.1 86.5 L38.1 74.5 L40.3 74.0 Z M38.1 86.5 L35.8 86.7 L35.8 74.7 L38.1 74.5 Z M48.1 79.7 L47.7 81.0 L47.7 69.0 L48.1 67.7 Z M47.7 81.0 L46.9 82.3 L46.9 70.3 L47.7 69.0 Z M46.9 82.3 L45.7 83.5 L45.7 71.5 L46.9 70.3 Z M45.7 83.5 L44.2 84.5 L44.2 72.5 L45.7 71.5 Z"/><path class="l-b" d="M35.8 86.7 L33.5 86.7 L33.5 74.7 L35.8 74.7 Z M33.5 86.7 L31.2 86.5 L31.2 74.5 L33.5 74.7 Z M31.2 86.5 L28.9 86.0 L28.9 74.0 L31.2 74.5 Z M28.9 86.0 L26.9 85.4 L26.9 73.4 L28.9 74.0 Z M26.9 85.4 L25.1 84.5 L25.1 72.5 L26.9 73.4 Z M25.1 84.5 L23.6 83.5 L23.6 71.5 L25.1 72.5 Z M23.6 83.5 L22.4 82.3 L22.4 70.3 L23.6 71.5 Z M22.4 82.3 L21.6 81.0 L21.6 69.0 L22.4 70.3 Z M21.6 81.0 L21.2 79.7 L21.2 67.7 L21.6 69.0 Z"/><path class="l-t" d="M44.2 72.5 L42.4 73.4 L40.3 74.0 L38.1 74.5 L35.8 74.7 L33.5 74.7 L31.2 74.5 L28.9 74.0 L26.9 73.4 L25.1 72.5 L23.6 71.5 L22.4 70.3 L21.6 69.0 L21.2 67.7 L21.2 66.3 L21.6 65.0 L22.4 63.7 L23.6 62.5 L25.1 61.5 L26.9 60.6 L28.9 60.0 L31.2 59.5 L33.5 59.3 L35.8 59.3 L38.1 59.5 L40.3 60.0 L42.4 60.6 L44.2 61.5 L45.7 62.5 L46.9 63.7 L47.7 65.0 L48.1 66.3 L48.1 67.7 L47.7 69.0 L46.9 70.3 L45.7 71.5 Z"/><path class="l-s" d="M21.2 66.3 L21.6 65.0 L22.4 63.7 L23.6 62.5 L25.1 61.5 L26.9 60.6 L28.9 60.0 L31.1 59.5 L33.5 59.2 L35.8 59.2 L38.1 59.5 L40.3 60.0 L42.4 60.6 L44.2 61.5 L45.7 62.5 L46.9 63.7 L47.6 65.0 L48.1 66.3 L48.1 79.7 L47.6 81.0 L46.9 82.3 L45.7 83.5 L44.2 84.5 L42.4 85.4 L40.3 86.0 L38.1 86.5 L35.8 86.8 L33.5 86.8 L31.1 86.5 L28.9 86.0 L26.9 85.4 L25.1 84.5 L23.6 83.5 L22.4 82.3 L21.6 81.0 L21.2 79.7 Z M44.2 72.5 L42.4 73.4 L40.3 74.0 L38.1 74.5 L35.8 74.7 L33.5 74.7 L31.2 74.5 L28.9 74.0 L26.9 73.4 L25.1 72.5 L23.6 71.5 L22.4 70.3 L21.6 69.0 L21.2 67.7 L21.2 66.3 L21.6 65.0 L22.4 63.7 L23.6 62.5 L25.1 61.5 L26.9 60.6 L28.9 60.0 L31.2 59.5 L33.5 59.3 L35.8 59.3 L38.1 59.5 L40.3 60.0 L42.4 60.6 L44.2 61.5 L45.7 62.5 L46.9 63.7 L47.7 65.0 L48.1 66.3 L48.1 67.7 L47.7 69.0 L46.9 70.3 L45.7 71.5 Z"/><path class="l-a" d="M-25.1 84.5 L-26.9 85.4 L-26.9 73.4 L-25.1 72.5 Z M-26.9 85.4 L-28.9 86.0 L-28.9 74.0 L-26.9 73.4 Z M-28.9 86.0 L-31.2 86.5 L-31.2 74.5 L-28.9 74.0 Z M-31.2 86.5 L-33.5 86.7 L-33.5 74.7 L-31.2 74.5 Z M-21.2 79.7 L-21.6 81.0 L-21.6 69.0 L-21.2 67.7 Z M-21.6 81.0 L-22.4 82.3 L-22.4 70.3 L-21.6 69.0 Z M-22.4 82.3 L-23.6 83.5 L-23.6 71.5 L-22.4 70.3 Z M-23.6 83.5 L-25.1 84.5 L-25.1 72.5 L-23.6 71.5 Z"/><path class="l-b" d="M-33.5 86.7 L-35.8 86.7 L-35.8 74.7 L-33.5 74.7 Z M-35.8 86.7 L-38.1 86.5 L-38.1 74.5 L-35.8 74.7 Z M-38.1 86.5 L-40.3 86.0 L-40.3 74.0 L-38.1 74.5 Z M-40.3 86.0 L-42.4 85.4 L-42.4 73.4 L-40.3 74.0 Z M-42.4 85.4 L-44.2 84.5 L-44.2 72.5 L-42.4 73.4 Z M-44.2 84.5 L-45.7 83.5 L-45.7 71.5 L-44.2 72.5 Z M-45.7 83.5 L-46.9 82.3 L-46.9 70.3 L-45.7 71.5 Z M-46.9 82.3 L-47.7 81.0 L-47.7 69.0 L-46.9 70.3 Z M-47.7 81.0 L-48.1 79.7 L-48.1 67.7 L-47.7 69.0 Z"/><path class="l-t" d="M-25.1 72.5 L-26.9 73.4 L-28.9 74.0 L-31.2 74.5 L-33.5 74.7 L-35.8 74.7 L-38.1 74.5 L-40.3 74.0 L-42.4 73.4 L-44.2 72.5 L-45.7 71.5 L-46.9 70.3 L-47.7 69.0 L-48.1 67.7 L-48.1 66.3 L-47.7 65.0 L-46.9 63.7 L-45.7 62.5 L-44.2 61.5 L-42.4 60.6 L-40.3 60.0 L-38.1 59.5 L-35.8 59.3 L-33.5 59.3 L-31.2 59.5 L-28.9 60.0 L-26.9 60.6 L-25.1 61.5 L-23.6 62.5 L-22.4 63.7 L-21.6 65.0 L-21.2 66.3 L-21.2 67.7 L-21.6 69.0 L-22.4 70.3 L-23.6 71.5 Z"/><path class="l-s" d="M-48.1 66.3 L-47.6 65.0 L-46.9 63.7 L-45.7 62.5 L-44.2 61.5 L-42.4 60.6 L-40.3 60.0 L-38.1 59.5 L-35.8 59.2 L-33.5 59.2 L-31.1 59.5 L-28.9 60.0 L-26.9 60.6 L-25.1 61.5 L-23.6 62.5 L-22.4 63.7 L-21.6 65.0 L-21.2 66.3 L-21.2 79.7 L-21.6 81.0 L-22.4 82.3 L-23.6 83.5 L-25.1 84.5 L-26.9 85.4 L-28.9 86.0 L-31.1 86.5 L-33.5 86.8 L-35.8 86.8 L-38.1 86.5 L-40.3 86.0 L-42.4 85.4 L-44.2 84.5 L-45.7 83.5 L-46.9 82.3 L-47.6 81.0 L-48.1 79.7 Z M-25.1 72.5 L-26.9 73.4 L-28.9 74.0 L-31.2 74.5 L-33.5 74.7 L-35.8 74.7 L-38.1 74.5 L-40.3 74.0 L-42.4 73.4 L-44.2 72.5 L-45.7 71.5 L-46.9 70.3 L-47.7 69.0 L-48.1 67.7 L-48.1 66.3 L-47.7 65.0 L-46.9 63.7 L-45.7 62.5 L-44.2 61.5 L-42.4 60.6 L-40.3 60.0 L-38.1 59.5 L-35.8 59.3 L-33.5 59.3 L-31.2 59.5 L-28.9 60.0 L-26.9 60.6 L-25.1 61.5 L-23.6 62.5 L-22.4 63.7 L-21.6 65.0 L-21.2 66.3 L-21.2 67.7 L-21.6 69.0 L-22.4 70.3 L-23.6 71.5 Z"/></g></svg></span>
+              <div class="hm-stack-body">
+                <span class="hm-stack-kicker">Matched to your scope</span>
+                <h3>Specialists</h3>
+                <p>Skilled professionals brought in for the specific needs of each project.</p>
+                <p class="hm-stack-list">Designers · Marketers · Developers · Photographers · Videographers · Content creators</p>
+              </div>
+              <span class="hm-chip hm-stack-chip" aria-hidden="true">LAYER_02</span>
+            </div>
+          </li>
+          <li class="hm-stack-card is-outer">
+            <div class="hm-stack-inner">
+              <span class="hm-stack-art" aria-hidden="true"><svg class="hm-iso" viewBox="-151.3 -24.0 302.6 201.9" width="303" height="202" aria-hidden="true" focusable="false"><path class="w-s" d="M-145.3 84.0 L-144.7 81.4 L-143.0 79.0 L-140.3 77.0 L-12.1 3.0 L-8.6 1.4 L-4.4 0.4 L-0.0 0.1 L4.4 0.4 L8.6 1.4 L12.1 3.0 L140.3 77.0 L143.0 79.0 L144.7 81.4 L145.3 84.0 L145.3 88.0 L144.7 90.6 L143.0 93.0 L140.3 95.0 L12.1 169.0 L8.6 170.6 L4.4 171.6 L0.0 171.9 L-4.4 171.6 L-8.6 170.6 L-12.1 169.0 L-140.3 95.0 L-143.0 93.0 L-144.7 90.6 L-145.3 88.0 Z M140.3 77.0 L143.0 79.1 L144.7 81.4 L145.3 84.0 L144.7 86.6 L143.0 88.9 L140.3 91.0 L12.1 165.0 L8.6 166.6 L4.4 167.6 L0.0 167.9 L-4.4 167.6 L-8.6 166.6 L-12.1 165.0 L-140.3 91.0 L-143.0 88.9 L-144.7 86.6 L-145.3 84.0 L-144.7 81.4 L-143.0 79.1 L-140.3 77.0 L-12.1 3.0 L-8.6 1.4 L-4.4 0.4 L-0.0 0.1 L4.4 0.4 L8.6 1.4 L12.1 3.0 Z"/><g class="hm-iso-lift"><path class="l-a" d="M15.6 17.0 L0.0 26.0 L0.0 10.0 L15.6 1.0 Z"/><path class="l-b" d="M0.0 26.0 L-15.6 17.0 L-15.6 1.0 L0.0 10.0 Z"/><path class="l-t" d="M0.0 -8.0 L15.6 1.0 L0.0 10.0 L-15.6 1.0 Z"/><path class="l-s" d="M-15.6 1.0 L0.0 -8.0 L15.6 1.0 L15.6 17.0 L0.0 26.0 L-15.6 17.0 Z M0.0 -8.0 L15.6 1.0 L0.0 10.0 L-15.6 1.0 Z M0.0 26.0 L0.0 10.0"/></g><path class="o-a" d="M81.5 84.0 L81.1 85.8 L81.1 79.8 L81.5 78.0 Z M81.1 85.8 L79.9 87.5 L79.9 81.5 L81.1 79.8 Z M79.9 87.5 L77.9 89.0 L77.9 83.0 L79.9 81.5 Z M77.9 89.0 L8.7 129.0 L8.7 123.0 L77.9 83.0 Z M8.7 129.0 L6.1 130.1 L6.1 124.1 L8.7 123.0 Z M6.1 130.1 L3.2 130.8 L3.2 124.8 L6.1 124.1 Z M3.2 130.8 L0.0 131.1 L0.0 125.1 L3.2 124.8 Z"/><path class="o-b" d="M0.0 131.1 L-3.2 130.8 L-3.2 124.8 L0.0 125.1 Z M-3.2 130.8 L-6.1 130.1 L-6.1 124.1 L-3.2 124.8 Z M-6.1 130.1 L-8.7 129.0 L-8.7 123.0 L-6.1 124.1 Z M-8.7 129.0 L-77.9 89.0 L-77.9 83.0 L-8.7 123.0 Z M-77.9 89.0 L-79.9 87.5 L-79.9 81.5 L-77.9 83.0 Z M-79.9 87.5 L-81.1 85.8 L-81.1 79.8 L-79.9 81.5 Z M-81.1 85.8 L-81.5 84.0 L-81.5 78.0 L-81.1 79.8 Z"/><path class="o-t" d="M77.9 73.0 L79.9 74.5 L81.1 76.2 L81.5 78.0 L81.1 79.8 L79.9 81.5 L77.9 83.0 L8.7 123.0 L6.1 124.1 L3.2 124.8 L0.0 125.1 L-3.2 124.8 L-6.1 124.1 L-8.7 123.0 L-77.9 83.0 L-79.9 81.5 L-81.1 79.8 L-81.5 78.0 L-81.1 76.2 L-79.9 74.5 L-77.9 73.0 L-8.7 33.0 L-6.1 31.9 L-3.2 31.2 L0.0 30.9 L3.2 31.2 L6.1 31.9 L8.7 33.0 Z"/><path class="o-s" d="M-81.5 78.0 L-81.1 76.2 L-79.9 74.5 L-77.9 73.0 L-8.7 33.0 L-6.1 31.9 L-3.2 31.2 L0.0 30.9 L3.2 31.2 L6.1 31.9 L8.7 33.0 L77.9 73.0 L79.9 74.5 L81.1 76.2 L81.5 78.0 L81.5 84.0 L81.1 85.8 L79.9 87.5 L77.9 89.0 L8.7 129.0 L6.1 130.1 L3.2 130.8 L0.0 131.1 L-3.2 130.8 L-6.1 130.1 L-8.7 129.0 L-77.9 89.0 L-79.9 87.5 L-81.1 85.8 L-81.5 84.0 Z M77.9 73.0 L79.9 74.5 L81.1 76.2 L81.5 78.0 L81.1 79.8 L79.9 81.5 L77.9 83.0 L8.7 123.0 L6.1 124.1 L3.2 124.8 L0.0 125.1 L-3.2 124.8 L-6.1 124.1 L-8.7 123.0 L-77.9 83.0 L-79.9 81.5 L-81.1 79.8 L-81.5 78.0 L-81.1 76.2 L-79.9 74.5 L-77.9 73.0 L-8.7 33.0 L-6.1 31.9 L-3.2 31.2 L0.0 30.9 L3.2 31.2 L6.1 31.9 L8.7 33.0 Z"/><path class="o-a" d="M-19.1 67.0 L-20.4 67.6 L-20.4 59.6 L-19.1 59.0 Z M-20.4 67.6 L-21.8 68.1 L-21.8 60.1 L-20.4 59.6 Z M-21.8 68.1 L-23.4 68.5 L-23.4 60.5 L-21.8 60.1 Z M-23.4 68.5 L-25.1 68.6 L-25.1 60.6 L-23.4 60.5 Z M-16.2 63.5 L-16.5 64.5 L-16.5 56.5 L-16.2 55.5 Z M-16.5 64.5 L-17.1 65.4 L-17.1 57.4 L-16.5 56.5 Z M-17.1 65.4 L-18.0 66.2 L-18.0 58.2 L-17.1 57.4 Z M-18.0 66.2 L-19.1 67.0 L-19.1 59.0 L-18.0 58.2 Z"/><path class="o-b" d="M-25.1 68.6 L-26.8 68.6 L-26.8 60.6 L-25.1 60.6 Z M-26.8 68.6 L-28.5 68.5 L-28.5 60.5 L-26.8 60.6 Z M-28.5 68.5 L-30.1 68.1 L-30.1 60.1 L-28.5 60.5 Z M-30.1 68.1 L-31.6 67.6 L-31.6 59.6 L-30.1 60.1 Z M-31.6 67.6 L-32.9 67.0 L-32.9 59.0 L-31.6 59.6 Z M-32.9 67.0 L-34.0 66.2 L-34.0 58.2 L-32.9 59.0 Z M-34.0 66.2 L-34.9 65.4 L-34.9 57.4 L-34.0 58.2 Z M-34.9 65.4 L-35.4 64.5 L-35.4 56.5 L-34.9 57.4 Z M-35.4 64.5 L-35.7 63.5 L-35.7 55.5 L-35.4 56.5 Z"/><path class="o-t" d="M-19.1 59.0 L-20.4 59.6 L-21.8 60.1 L-23.4 60.5 L-25.1 60.6 L-26.8 60.6 L-28.5 60.5 L-30.1 60.1 L-31.6 59.6 L-32.9 59.0 L-34.0 58.2 L-34.9 57.4 L-35.4 56.5 L-35.7 55.5 L-35.7 54.5 L-35.4 53.5 L-34.9 52.6 L-34.0 51.8 L-32.9 51.0 L-31.6 50.4 L-30.1 49.9 L-28.5 49.5 L-26.8 49.4 L-25.1 49.4 L-23.4 49.5 L-21.8 49.9 L-20.4 50.4 L-19.1 51.0 L-18.0 51.8 L-17.1 52.6 L-16.5 53.5 L-16.2 54.5 L-16.2 55.5 L-16.5 56.5 L-17.1 57.4 L-18.0 58.2 Z"/><path class="o-s" d="M-35.7 54.5 L-35.4 53.5 L-34.9 52.6 L-34.0 51.8 L-32.9 51.0 L-31.6 50.4 L-30.1 49.9 L-28.5 49.5 L-26.8 49.4 L-25.1 49.4 L-23.4 49.5 L-21.8 49.9 L-20.4 50.4 L-19.1 51.0 L-17.9 51.8 L-17.1 52.6 L-16.5 53.5 L-16.2 54.5 L-16.2 63.5 L-16.5 64.5 L-17.1 65.4 L-17.9 66.2 L-19.1 67.0 L-20.4 67.6 L-21.8 68.1 L-23.4 68.5 L-25.1 68.6 L-26.8 68.6 L-28.5 68.5 L-30.1 68.1 L-31.6 67.6 L-32.9 67.0 L-34.0 66.2 L-34.9 65.4 L-35.4 64.5 L-35.7 63.5 Z M-19.1 59.0 L-20.4 59.6 L-21.8 60.1 L-23.4 60.5 L-25.1 60.6 L-26.8 60.6 L-28.5 60.5 L-30.1 60.1 L-31.6 59.6 L-32.9 59.0 L-34.0 58.2 L-34.9 57.4 L-35.4 56.5 L-35.7 55.5 L-35.7 54.5 L-35.4 53.5 L-34.9 52.6 L-34.0 51.8 L-32.9 51.0 L-31.6 50.4 L-30.1 49.9 L-28.5 49.5 L-26.8 49.4 L-25.1 49.4 L-23.4 49.5 L-21.8 49.9 L-20.4 50.4 L-19.1 51.0 L-18.0 51.8 L-17.1 52.6 L-16.5 53.5 L-16.2 54.5 L-16.2 55.5 L-16.5 56.5 L-17.1 57.4 L-18.0 58.2 Z"/><path class="o-a" d="M32.9 67.0 L31.6 67.6 L31.6 59.6 L32.9 59.0 Z M31.6 67.6 L30.1 68.1 L30.1 60.1 L31.6 59.6 Z M30.1 68.1 L28.5 68.5 L28.5 60.5 L30.1 60.1 Z M28.5 68.5 L26.8 68.6 L26.8 60.6 L28.5 60.5 Z M35.7 63.5 L35.4 64.5 L35.4 56.5 L35.7 55.5 Z M35.4 64.5 L34.9 65.4 L34.9 57.4 L35.4 56.5 Z M34.9 65.4 L34.0 66.2 L34.0 58.2 L34.9 57.4 Z M34.0 66.2 L32.9 67.0 L32.9 59.0 L34.0 58.2 Z"/><path class="o-b" d="M26.8 68.6 L25.1 68.6 L25.1 60.6 L26.8 60.6 Z M25.1 68.6 L23.4 68.5 L23.4 60.5 L25.1 60.6 Z M23.4 68.5 L21.8 68.1 L21.8 60.1 L23.4 60.5 Z M21.8 68.1 L20.4 67.6 L20.4 59.6 L21.8 60.1 Z M20.4 67.6 L19.1 67.0 L19.1 59.0 L20.4 59.6 Z M19.1 67.0 L18.0 66.2 L18.0 58.2 L19.1 59.0 Z M18.0 66.2 L17.1 65.4 L17.1 57.4 L18.0 58.2 Z M17.1 65.4 L16.5 64.5 L16.5 56.5 L17.1 57.4 Z M16.5 64.5 L16.2 63.5 L16.2 55.5 L16.5 56.5 Z"/><path class="o-t" d="M32.9 59.0 L31.6 59.6 L30.1 60.1 L28.5 60.5 L26.8 60.6 L25.1 60.6 L23.4 60.5 L21.8 60.1 L20.4 59.6 L19.1 59.0 L18.0 58.2 L17.1 57.4 L16.5 56.5 L16.2 55.5 L16.2 54.5 L16.5 53.5 L17.1 52.6 L18.0 51.8 L19.1 51.0 L20.4 50.4 L21.8 49.9 L23.4 49.5 L25.1 49.4 L26.8 49.4 L28.5 49.5 L30.1 49.9 L31.6 50.4 L32.9 51.0 L34.0 51.8 L34.9 52.6 L35.4 53.5 L35.7 54.5 L35.7 55.5 L35.4 56.5 L34.9 57.4 L34.0 58.2 Z"/><path class="o-s" d="M16.2 54.5 L16.5 53.5 L17.1 52.6 L17.9 51.8 L19.1 51.0 L20.4 50.4 L21.8 49.9 L23.4 49.5 L25.1 49.4 L26.8 49.4 L28.5 49.5 L30.1 49.9 L31.6 50.4 L32.9 51.0 L34.0 51.8 L34.9 52.6 L35.4 53.5 L35.7 54.5 L35.7 63.5 L35.4 64.5 L34.9 65.4 L34.0 66.2 L32.9 67.0 L31.6 67.6 L30.1 68.1 L28.5 68.5 L26.8 68.6 L25.1 68.6 L23.4 68.5 L21.8 68.1 L20.4 67.6 L19.1 67.0 L17.9 66.2 L17.1 65.4 L16.5 64.5 L16.2 63.5 Z M32.9 59.0 L31.6 59.6 L30.1 60.1 L28.5 60.5 L26.8 60.6 L25.1 60.6 L23.4 60.5 L21.8 60.1 L20.4 59.6 L19.1 59.0 L18.0 58.2 L17.1 57.4 L16.5 56.5 L16.2 55.5 L16.2 54.5 L16.5 53.5 L17.1 52.6 L18.0 51.8 L19.1 51.0 L20.4 50.4 L21.8 49.9 L23.4 49.5 L25.1 49.4 L26.8 49.4 L28.5 49.5 L30.1 49.9 L31.6 50.4 L32.9 51.0 L34.0 51.8 L34.9 52.6 L35.4 53.5 L35.7 54.5 L35.7 55.5 L35.4 56.5 L34.9 57.4 L34.0 58.2 Z"/><path class="v-a" d="M20.8 78.0 L0.0 90.0 L0.0 74.0 L20.8 62.0 Z"/><path class="v-b" d="M0.0 90.0 L-20.8 78.0 L-20.8 62.0 L0.0 74.0 Z"/><path class="v-t" d="M0.0 50.0 L20.8 62.0 L0.0 74.0 L-20.8 62.0 Z"/><path class="v-s" d="M-20.8 62.0 L0.0 50.0 L20.8 62.0 L20.8 78.0 L0.0 90.0 L-20.8 78.0 Z M0.0 50.0 L20.8 62.0 L0.0 74.0 L-20.8 62.0 Z M0.0 90.0 L0.0 74.0"/><path class="o-a" d="M32.9 97.0 L31.6 97.6 L31.6 89.6 L32.9 89.0 Z M31.6 97.6 L30.1 98.1 L30.1 90.1 L31.6 89.6 Z M30.1 98.1 L28.5 98.5 L28.5 90.5 L30.1 90.1 Z M28.5 98.5 L26.8 98.6 L26.8 90.6 L28.5 90.5 Z M35.7 93.5 L35.4 94.5 L35.4 86.5 L35.7 85.5 Z M35.4 94.5 L34.9 95.4 L34.9 87.4 L35.4 86.5 Z M34.9 95.4 L34.0 96.2 L34.0 88.2 L34.9 87.4 Z M34.0 96.2 L32.9 97.0 L32.9 89.0 L34.0 88.2 Z"/><path class="o-b" d="M26.8 98.6 L25.1 98.6 L25.1 90.6 L26.8 90.6 Z M25.1 98.6 L23.4 98.5 L23.4 90.5 L25.1 90.6 Z M23.4 98.5 L21.8 98.1 L21.8 90.1 L23.4 90.5 Z M21.8 98.1 L20.4 97.6 L20.4 89.6 L21.8 90.1 Z M20.4 97.6 L19.1 97.0 L19.1 89.0 L20.4 89.6 Z M19.1 97.0 L18.0 96.2 L18.0 88.2 L19.1 89.0 Z M18.0 96.2 L17.1 95.4 L17.1 87.4 L18.0 88.2 Z M17.1 95.4 L16.5 94.5 L16.5 86.5 L17.1 87.4 Z M16.5 94.5 L16.2 93.5 L16.2 85.5 L16.5 86.5 Z"/><path class="o-t" d="M32.9 89.0 L31.6 89.6 L30.1 90.1 L28.5 90.5 L26.8 90.6 L25.1 90.6 L23.4 90.5 L21.8 90.1 L20.4 89.6 L19.1 89.0 L18.0 88.2 L17.1 87.4 L16.5 86.5 L16.2 85.5 L16.2 84.5 L16.5 83.5 L17.1 82.6 L18.0 81.8 L19.1 81.0 L20.4 80.4 L21.8 79.9 L23.4 79.5 L25.1 79.4 L26.8 79.4 L28.5 79.5 L30.1 79.9 L31.6 80.4 L32.9 81.0 L34.0 81.8 L34.9 82.6 L35.4 83.5 L35.7 84.5 L35.7 85.5 L35.4 86.5 L34.9 87.4 L34.0 88.2 Z"/><path class="o-s" d="M16.2 84.5 L16.5 83.5 L17.1 82.6 L17.9 81.8 L19.1 81.0 L20.4 80.4 L21.8 79.9 L23.4 79.5 L25.1 79.4 L26.8 79.4 L28.5 79.5 L30.1 79.9 L31.6 80.4 L32.9 81.0 L34.0 81.8 L34.9 82.6 L35.4 83.5 L35.7 84.5 L35.7 93.5 L35.4 94.5 L34.9 95.4 L34.0 96.2 L32.9 97.0 L31.6 97.6 L30.1 98.1 L28.5 98.5 L26.8 98.6 L25.1 98.6 L23.4 98.5 L21.8 98.1 L20.4 97.6 L19.1 97.0 L17.9 96.2 L17.1 95.4 L16.5 94.5 L16.2 93.5 Z M32.9 89.0 L31.6 89.6 L30.1 90.1 L28.5 90.5 L26.8 90.6 L25.1 90.6 L23.4 90.5 L21.8 90.1 L20.4 89.6 L19.1 89.0 L18.0 88.2 L17.1 87.4 L16.5 86.5 L16.2 85.5 L16.2 84.5 L16.5 83.5 L17.1 82.6 L18.0 81.8 L19.1 81.0 L20.4 80.4 L21.8 79.9 L23.4 79.5 L25.1 79.4 L26.8 79.4 L28.5 79.5 L30.1 79.9 L31.6 80.4 L32.9 81.0 L34.0 81.8 L34.9 82.6 L35.4 83.5 L35.7 84.5 L35.7 85.5 L35.4 86.5 L34.9 87.4 L34.0 88.2 Z"/><path class="o-a" d="M-19.1 97.0 L-20.4 97.6 L-20.4 89.6 L-19.1 89.0 Z M-20.4 97.6 L-21.8 98.1 L-21.8 90.1 L-20.4 89.6 Z M-21.8 98.1 L-23.4 98.5 L-23.4 90.5 L-21.8 90.1 Z M-23.4 98.5 L-25.1 98.6 L-25.1 90.6 L-23.4 90.5 Z M-16.2 93.5 L-16.5 94.5 L-16.5 86.5 L-16.2 85.5 Z M-16.5 94.5 L-17.1 95.4 L-17.1 87.4 L-16.5 86.5 Z M-17.1 95.4 L-18.0 96.2 L-18.0 88.2 L-17.1 87.4 Z M-18.0 96.2 L-19.1 97.0 L-19.1 89.0 L-18.0 88.2 Z"/><path class="o-b" d="M-25.1 98.6 L-26.8 98.6 L-26.8 90.6 L-25.1 90.6 Z M-26.8 98.6 L-28.5 98.5 L-28.5 90.5 L-26.8 90.6 Z M-28.5 98.5 L-30.1 98.1 L-30.1 90.1 L-28.5 90.5 Z M-30.1 98.1 L-31.6 97.6 L-31.6 89.6 L-30.1 90.1 Z M-31.6 97.6 L-32.9 97.0 L-32.9 89.0 L-31.6 89.6 Z M-32.9 97.0 L-34.0 96.2 L-34.0 88.2 L-32.9 89.0 Z M-34.0 96.2 L-34.9 95.4 L-34.9 87.4 L-34.0 88.2 Z M-34.9 95.4 L-35.4 94.5 L-35.4 86.5 L-34.9 87.4 Z M-35.4 94.5 L-35.7 93.5 L-35.7 85.5 L-35.4 86.5 Z"/><path class="o-t" d="M-19.1 89.0 L-20.4 89.6 L-21.8 90.1 L-23.4 90.5 L-25.1 90.6 L-26.8 90.6 L-28.5 90.5 L-30.1 90.1 L-31.6 89.6 L-32.9 89.0 L-34.0 88.2 L-34.9 87.4 L-35.4 86.5 L-35.7 85.5 L-35.7 84.5 L-35.4 83.5 L-34.9 82.6 L-34.0 81.8 L-32.9 81.0 L-31.6 80.4 L-30.1 79.9 L-28.5 79.5 L-26.8 79.4 L-25.1 79.4 L-23.4 79.5 L-21.8 79.9 L-20.4 80.4 L-19.1 81.0 L-18.0 81.8 L-17.1 82.6 L-16.5 83.5 L-16.2 84.5 L-16.2 85.5 L-16.5 86.5 L-17.1 87.4 L-18.0 88.2 Z"/><path class="o-s" d="M-35.7 84.5 L-35.4 83.5 L-34.9 82.6 L-34.0 81.8 L-32.9 81.0 L-31.6 80.4 L-30.1 79.9 L-28.5 79.5 L-26.8 79.4 L-25.1 79.4 L-23.4 79.5 L-21.8 79.9 L-20.4 80.4 L-19.1 81.0 L-17.9 81.8 L-17.1 82.6 L-16.5 83.5 L-16.2 84.5 L-16.2 93.5 L-16.5 94.5 L-17.1 95.4 L-17.9 96.2 L-19.1 97.0 L-20.4 97.6 L-21.8 98.1 L-23.4 98.5 L-25.1 98.6 L-26.8 98.6 L-28.5 98.5 L-30.1 98.1 L-31.6 97.6 L-32.9 97.0 L-34.0 96.2 L-34.9 95.4 L-35.4 94.5 L-35.7 93.5 Z M-19.1 89.0 L-20.4 89.6 L-21.8 90.1 L-23.4 90.5 L-25.1 90.6 L-26.8 90.6 L-28.5 90.5 L-30.1 90.1 L-31.6 89.6 L-32.9 89.0 L-34.0 88.2 L-34.9 87.4 L-35.4 86.5 L-35.7 85.5 L-35.7 84.5 L-35.4 83.5 L-34.9 82.6 L-34.0 81.8 L-32.9 81.0 L-31.6 80.4 L-30.1 79.9 L-28.5 79.5 L-26.8 79.4 L-25.1 79.4 L-23.4 79.5 L-21.8 79.9 L-20.4 80.4 L-19.1 81.0 L-18.0 81.8 L-17.1 82.6 L-16.5 83.5 L-16.2 84.5 L-16.2 85.5 L-16.5 86.5 L-17.1 87.4 L-18.0 88.2 Z"/><g class="hm-iso-lift"><path class="l-a" d="M138.6 88.0 L123.0 97.0 L123.0 81.0 L138.6 72.0 Z"/><path class="l-b" d="M123.0 97.0 L107.4 88.0 L107.4 72.0 L123.0 81.0 Z"/><path class="l-t" d="M123.0 63.0 L138.6 72.0 L123.0 81.0 L107.4 72.0 Z"/><path class="l-s" d="M107.4 72.0 L123.0 63.0 L138.6 72.0 L138.6 88.0 L123.0 97.0 L107.4 88.0 Z M123.0 63.0 L138.6 72.0 L123.0 81.0 L107.4 72.0 Z M123.0 97.0 L123.0 81.0"/><path class="l-a" d="M-107.4 88.0 L-123.0 97.0 L-123.0 81.0 L-107.4 72.0 Z"/><path class="l-b" d="M-123.0 97.0 L-138.6 88.0 L-138.6 72.0 L-123.0 81.0 Z"/><path class="l-t" d="M-123.0 63.0 L-107.4 72.0 L-123.0 81.0 L-138.6 72.0 Z"/><path class="l-s" d="M-138.6 72.0 L-123.0 63.0 L-107.4 72.0 L-107.4 88.0 L-123.0 97.0 L-138.6 88.0 Z M-123.0 63.0 L-107.4 72.0 L-123.0 81.0 L-138.6 72.0 Z M-123.0 97.0 L-123.0 81.0"/><path class="l-a" d="M15.6 159.0 L0.0 168.0 L0.0 152.0 L15.6 143.0 Z"/><path class="l-b" d="M0.0 168.0 L-15.6 159.0 L-15.6 143.0 L0.0 152.0 Z"/><path class="l-t" d="M0.0 134.0 L15.6 143.0 L0.0 152.0 L-15.6 143.0 Z"/><path class="l-s" d="M-15.6 143.0 L0.0 134.0 L15.6 143.0 L15.6 159.0 L0.0 168.0 L-15.6 159.0 Z M0.0 134.0 L15.6 143.0 L0.0 152.0 L-15.6 143.0 Z M0.0 168.0 L0.0 152.0"/></g></svg></span>
+              <div class="hm-stack-body">
+                <span class="hm-stack-kicker">When the scope calls for it</span>
+                <h3>Partners</h3>
+                <p>Trusted partners who add technical depth and production capacity when the scope calls for it.</p>
+                <p class="hm-stack-list">Software partners · Technical specialists · Consultants · Production teams</p>
+              </div>
+              <span class="hm-chip hm-stack-chip" aria-hidden="true">LAYER_03</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 05 INSIGHTS (latest 3 posts) ============ -->
+    <!-- SAMPLE posts for the static build: titles, excerpts and dates are placeholders.
+         WordPress: replace the <li> list with a WP_Query loop (posts_per_page => 3, newest first):
+         the_permalink(), the_post_thumbnail(), category name, get_the_date(), the_title(), get_the_excerpt(). -->
+    <section class="hm-insights section" aria-labelledby="insights-title">
+      <div class="container">
+        <header class="hm-in-head">
+          <div class="hm-in-head-main">
+            <span class="index-label"><span>05</span> Insights</span>
+            <h2 id="insights-title" class="hm-h2" data-split>Latest <em>thinking.</em></h2>
+          </div>
+          <a class="link-arrow reveal" href="page-templates/insights.html">All insights <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+        </header>
+
+        <ul class="hm-in-grid">
+          <li class="hm-in-card reveal">
+            <a class="hm-in-link" href="page-templates/insights.html">
+              <span class="hm-in-media">
+                <img src="assets/images/home/svc-marketing.jpg" alt="" width="1200" height="855" loading="lazy" decoding="async">
+                <span class="hm-in-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+              </span>
+              <span class="hm-in-meta"><span class="hm-in-cat">Growth</span><time datetime="2026-12-18">18 Dec 2026</time></span>
+              <h3 class="hm-in-title">Growth starts with knowing what to <em>measure</em></h3>
+              <span class="hm-in-excerpt">Before a campaign goes live, agree on the goals, the audience and the signals that show real progress.</span>
+              <span class="hm-in-more">Read article <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+            </a>
+          </li>
+          <li class="hm-in-card reveal">
+            <a class="hm-in-link" href="page-templates/insights.html">
+              <span class="hm-in-media">
+                <img src="assets/images/home/svc-branding.jpg" alt="" width="1200" height="1500" loading="lazy" decoding="async">
+                <span class="hm-in-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+              </span>
+              <span class="hm-in-meta"><span class="hm-in-cat">Branding</span><time datetime="2026-12-09">9 Dec 2026</time></span>
+              <h3 class="hm-in-title">Consistency is your brand’s quiet <em>advantage</em></h3>
+              <span class="hm-in-excerpt">A clear, consistent presence across every touchpoint builds recognition long before a customer reaches out.</span>
+              <span class="hm-in-more">Read article <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+            </a>
+          </li>
+          <li class="hm-in-card reveal">
+            <a class="hm-in-link" href="page-templates/insights.html">
+              <span class="hm-in-media">
+                <img src="assets/images/home/svc-ai.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async">
+                <span class="hm-in-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+              </span>
+              <span class="hm-in-meta"><span class="hm-in-cat">AI &amp; Automation</span><time datetime="2026-11-27">27 Nov 2026</time></span>
+              <h3 class="hm-in-title">Where automation actually helps a growing <em>business</em></h3>
+              <span class="hm-in-excerpt">Start with the repetitive work. Small, well-chosen automations free your team for the work that needs people.</span>
+              <span class="hm-in-more">Read article <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 06 ENGAGEMENT ============ -->
+    <!-- Screen view (ref: raycast.com): centred heading, then one framed screen with a
+         launcher window; a dock under it switches Retainers / Projects / Campaigns. -->
+    <section class="hm-engage section" aria-labelledby="engage-title">
+      <div class="container">
+        <header class="hm-en-head">
+          <span class="index-label"><span>06</span> Ways to work together</span>
+          <h2 id="engage-title" class="hm-h2" data-split>Ongoing partnership <em>or</em> defined projects.</h2>
+          <p class="hm-en-intro reveal">Every engagement defines scope, deliverables, timeline and pricing up front — <span class="hm-hl">so you always know what you're getting.</span></p>
+        </header>
+
+        <div class="hm-screen hm-en-screen reveal" data-screen-app data-pause-offscreen>
+          <span class="hm-screen-beams" aria-hidden="true"></span>
+
+          <div class="hm-app hm-en-app">
+            <div class="hm-app-search" aria-hidden="true">
+              <span class="hm-glyph is-ring"></span>
+              <span class="hm-app-query"><span data-screen-query>Retainers</span><i class="hm-caret"></i></span>
+              <span class="hm-app-filter">Engagements</span>
+            </div>
+
+            <div class="hm-en-panels">
+              <div class="hm-en-panel" role="tabpanel" id="en-panel-1" aria-labelledby="en-tab-1" data-screen-panel>
+                <div class="hm-en-lead">
+                  <span class="hm-en-k">i · Monthly</span>
+                  <h3>Retainers</h3>
+                  <p>Continuous support that keeps your brand visible and your platforms healthy.</p>
+                </div>
+                <div class="hm-en-results">
+                  <span class="hm-en-group">Typical work</span>
+                  <ul>
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Social media management<span class="hm-en-n" aria-hidden="true">01</span></li>
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Digital marketing<span class="hm-en-n" aria-hidden="true">02</span></li>
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Monthly creative support<span class="hm-en-n" aria-hidden="true">03</span></li>
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Website maintenance<span class="hm-en-n" aria-hidden="true">04</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="hm-en-panel" role="tabpanel" id="en-panel-2" aria-labelledby="en-tab-2" data-screen-panel>
+                <div class="hm-en-lead">
+                  <span class="hm-en-k">ii · Project-based</span>
+                  <h3>Defined projects</h3>
+                  <p>Clear deliverables with a fixed scope, from first brief to final handover.</p>
+                </div>
+                <div class="hm-en-results">
+                  <span class="hm-en-group">Typical work</span>
+                  <ul>
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>Branding &amp; identity<span class="hm-en-n" aria-hidden="true">01</span></li>
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>Website &amp; software development<span class="hm-en-n" aria-hidden="true">02</span></li>
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>UI/UX design<span class="hm-en-n" aria-hidden="true">03</span></li>
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>Photography &amp; videography<span class="hm-en-n" aria-hidden="true">04</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="hm-en-panel" role="tabpanel" id="en-panel-3" aria-labelledby="en-tab-3" data-screen-panel>
+                <div class="hm-en-lead">
+                  <span class="hm-en-k">iii · Specialist</span>
+                  <h3>Campaigns</h3>
+                  <p>Focused engagements built around a launch, a moment or a new capability.</p>
+                </div>
+                <div class="hm-en-results">
+                  <span class="hm-en-group">Typical work</span>
+                  <ul>
+                    <li><span class="hm-glyph is-dot" aria-hidden="true"></span>Advertising campaigns<span class="hm-en-n" aria-hidden="true">01</span></li>
+                    <li><span class="hm-glyph is-dot" aria-hidden="true"></span>Promotional video production<span class="hm-en-n" aria-hidden="true">02</span></li>
+                    <li><span class="hm-glyph is-dot" aria-hidden="true"></span>Event coverage<span class="hm-en-n" aria-hidden="true">03</span></li>
+                    <li><span class="hm-glyph is-dot" aria-hidden="true"></span>AI &amp; automation projects<span class="hm-en-n" aria-hidden="true">04</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="hm-app-foot">
+              <span class="hm-app-status hm-en-hint" aria-hidden="true">Switch <kbd>←</kbd><kbd>→</kbd></span>
+              <a class="hm-app-action" href="page-templates/contact.html">Start a project <kbd aria-hidden="true">↵</kbd></a>
+            </div>
+          </div>
+
+          <!-- dock: one key per engagement model (logo motifs as icons) -->
+          <div class="hm-en-dock" role="tablist" aria-label="Engagement models">
+            <button class="hm-en-key is-active" type="button" role="tab" id="en-tab-1" aria-controls="en-panel-1" aria-selected="true" data-screen-tab>
+              <span class="hm-glyph is-ring" aria-hidden="true"></span><span class="hm-en-tip">Retainers</span>
+            </button>
+            <button class="hm-en-key" type="button" role="tab" id="en-tab-2" aria-controls="en-panel-2" aria-selected="false" tabindex="-1" data-screen-tab>
+              <span class="hm-glyph is-notch" aria-hidden="true"></span><span class="hm-en-tip">Defined projects</span>
+            </button>
+            <button class="hm-en-key" type="button" role="tab" id="en-tab-3" aria-controls="en-panel-3" aria-selected="false" tabindex="-1" data-screen-tab>
+              <span class="hm-glyph is-dot" aria-hidden="true"></span><span class="hm-en-tip">Campaigns</span>
+            </button>
+          </div>
+        </div>
+
+        <p class="hm-en-caption reveal"><strong>No surprises.</strong> Media budgets, hosting and third-party costs are always quoted separately.</p>
+      </div>
+    </section>
+
+    <!-- ============ VISION / MISSION ============ -->
+    <section class="hm-vision" aria-labelledby="vision-title">
+      <div class="hm-vision-media" aria-hidden="true">
+        <img src="assets/images/home/vision-summit.jpg" srcset="assets/images/home/vision-summit-sm.jpg 1280w, assets/images/home/vision-summit.jpg 2400w" sizes="100vw" alt="" width="2400" height="1600" loading="lazy" decoding="async">
+      </div>
+      <div class="container">
+        <h2 id="vision-title" class="visually-hidden">Our direction</h2>
+        <div class="hm-vision-grid">
+          <article class="hm-vision-item reveal">
+            <span class="index-label"><span>Vision</span></span>
+            <p class="hm-vision-quote">Be the partner businesses <em>grow with.</em></p>
+            <p class="hm-vision-text">To become a trusted, integrated digital and technology partner — evolving with industry trends, emerging technologies and changing customer needs.</p>
+          </article>
+          <article class="hm-vision-item reveal">
+            <span class="index-label"><span>Mission</span></span>
+            <p class="hm-vision-quote">Make progress possible <em>through design.</em></p>
+            <p class="hm-vision-text">To empower businesses with meaningful creative, digital and technology solutions that strengthen brands, improve digital presence and support growth.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <!-- Simple, centred: mono eyebrow, headline at section size (words rise), short line,
+         buttons, then email / phone as icon-only round links. -->
+    <section class="hm-cta" aria-labelledby="cta-title">
+      <div class="container hm-cta-inner">
+        <p class="hm-cta-eyebrow"><span class="hm-dot" aria-hidden="true"></span>Have a project in mind?</p>
+        <h2 id="cta-title" class="hm-h2 hm-cta-title" data-split>Let's build what's <em>next.</em></h2>
+        <p class="hm-cta-lead reveal">Tell us what you need. We'll bring the right expertise — with scope, timeline and pricing defined up front.</p>
+        <div class="hm-cta-actions reveal">
+          <a class="btn btn-violet" href="page-templates/contact.html">Start a project <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+          <a class="btn btn-ghost" href="page-templates/about.html">Meet VATZ Global</a>
+        </div>
+        <ul class="hm-cta-icons reveal">
+          <li><a class="hm-cta-icon" href="mailto:vatzglobal@gmail.com" aria-label="Email vatzglobal@gmail.com" title="vatzglobal@gmail.com"><svg class="ico" viewBox="0 0 24 24" focusable="false"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></a></li>
+          <li><a class="hm-cta-icon" href="tel:+918111868800" aria-label="Call +91 8111 86 88 00" title="+91 8111 86 88 00"><svg class="ico" viewBox="0 0 24 24" focusable="false"><path d="M6.6 3.5h2.6l1.5 4.2-2 1.4a11 11 0 0 0 6.2 6.2l1.4-2 4.2 1.5v2.6A2.1 2.1 0 0 1 18.4 19.5 15.5 15.5 0 0 1 4.5 5.6 2.1 2.1 0 0 1 6.6 3.5z"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/images/logo/vatz-global-white.svg" alt="VATZ Global" width="168" height="79">
+          <p>A creative, digital and technology solutions company. Beyond digital. Built for growth.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <div>
+            <h3 class="footer-heading">Company</h3>
+            <ul>
+              <li><a href="page-templates/about.html">About</a></li>
+              <li><a href="page-templates/approach.html">Approach</a></li>
+              <li><a href="page-templates/work.html">Work</a></li>
+              <li><a href="page-templates/insights.html">Insights</a></li>
+              <li><a href="page-templates/contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Services</h3>
+            <ul>
+              <li><a href="page-templates/services/digital-marketing.html">Digital Marketing</a></li>
+              <li><a href="page-templates/services/branding.html">Branding &amp; Design</a></li>
+              <li><a href="page-templates/services/web-software.html">Web &amp; Software</a></li>
+              <li><a href="page-templates/services/ui-ux.html">UI/UX Design</a></li>
+              <li><a href="page-templates/services/media-production.html">Media Production</a></li>
+              <li><a href="page-templates/services/ai-automation.html">AI &amp; Automation</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Contact</h3>
+            <ul>
+              <li><a href="mailto:vatzglobal@gmail.com">vatzglobal@gmail.com</a></li>
+              <li><a href="tel:+918111868800">+91 8111 86 88 00</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <p class="footer-mark" aria-hidden="true">VATZ</p>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> VATZ Global. All rights reserved.</span>
+        <span class="footer-acronym">Visual • Audio • Tech • Zone</span>
+        <span><a href="page-templates/privacy.html">Privacy</a> <span aria-hidden="true">/</span> <a href="page-templates/terms.html">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+  <!-- Floating WhatsApp contact (every page). The bubble pops up once per visit
+       (main.js initWhatsApp); hidden without JS. -->
+  <div class="wa-float-wrap" data-wa>
+    <div class="wa-tip" data-wa-tip hidden>
+      <button class="wa-tip-close" type="button" aria-label="Dismiss" data-wa-close><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+      <span class="wa-tip-k"><span class="wa-tip-live" aria-hidden="true"></span>VATZ Global</span>
+      <p class="wa-tip-text">Hi there! Have a project in mind? Chat with us on WhatsApp.</p>
+      <a class="wa-tip-go" href="https://wa.me/918111868800?text=Hi%20VATZ%20Global%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">Start a chat <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span></a>
+    </div>
+    <a class="wa-float" href="https://wa.me/918111868800?text=Hi%20VATZ%20Global%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat with VATZ Global on WhatsApp (opens in a new tab)">
+      <svg class="wa-float-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+    </a>
+  </div>
+</body>
+</html>

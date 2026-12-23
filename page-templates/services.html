@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Security: strict CSP. Move to HTTP response headers in production (see CLAUDE.md). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>Services — VATZ Global</title>
+  <meta name="description" content="VATZ Global services: digital marketing &amp; growth, branding &amp; creative design, web &amp; software development, UI/UX &amp; product design, photography &amp; media production, and AI solutions &amp; business automation.">
+  <meta name="theme-color" content="#08060D">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VATZ Global">
+  <meta property="og:title" content="Services — VATZ Global">
+  <meta property="og:description" content="Six capabilities. One connected ecosystem — creative, digital and technology services for growing businesses.">
+  <meta property="og:image" content="../assets/images/logo/vatz-icon.png">
+
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/images/logo/vatz-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&amp;family=Instrument+Serif:ital@0;1&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261223u">
+
+  <script src="../assets/js/main.js?v=20261223u"></script>
+  <script src="../assets/js/pages/services.js?v=20261223u" defer></script>
+</head>
+<body class="page-services">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="VATZ Global — Home">
+        <img src="../assets/images/logo/vatz-logo-white.svg" alt="VATZ" width="112" height="39">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu" data-menu-toggle>
+        <i aria-hidden="true"></i><i aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ FULL-SCREEN MENU ============ -->
+  <div class="site-menu" id="site-menu" data-menu inert>
+    <div class="site-menu-panel">
+      <div class="container site-menu-inner">
+        <div class="menu-media" aria-hidden="true">
+          <div class="menu-media-frame">
+          <img data-src="../assets/images/home/hero-abstract-sm.jpg" alt="" width="1200" height="1500" decoding="async" class="is-active">
+          <img data-src="../assets/images/home/company-team.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="../assets/images/home/svc-branding.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="../assets/images/home/approach-meeting.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="../assets/images/home/svc-web.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="../assets/images/home/reel-visual-sm.jpg" alt="" width="1200" height="1500" decoding="async">
+          <img data-src="../assets/images/home/vision-summit-sm.jpg" alt="" width="1200" height="1500" decoding="async">
+          </div>
+          <div class="menu-caps">
+          <p class="menu-cap is-active">Beyond digital. Built for <em>growth.</em></p>
+          <p class="menu-cap">Visual · Audio · Tech · <em>Zone.</em></p>
+          <p class="menu-cap">Six capabilities. One connected <em>ecosystem.</em></p>
+          <p class="menu-cap">Understand the need. Deliver with <em>care.</em></p>
+          <p class="menu-cap">Creative thinking. Digital <em>impact.</em></p>
+          <p class="menu-cap">Markets shift. We keep <em>evolving.</em></p>
+          <p class="menu-cap">Let's start a <em>conversation.</em></p>
+          </div>
+        </div>
+
+        <nav class="site-menu-nav" aria-label="Primary">
+          <ul class="menu-list">
+          <li>
+            <a href="about.html" data-menu-item="1">
+              <span class="menu-n">01</span>
+              <span class="menu-w"><span>About</span></span>
+              <span class="menu-d">Who we are</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="services.html" data-menu-item="2">
+              <span class="menu-n">02</span>
+              <span class="menu-w"><span>Services</span></span>
+              <span class="menu-d">Six capabilities</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="approach.html" data-menu-item="3">
+              <span class="menu-n">03</span>
+              <span class="menu-w"><span>Approach</span></span>
+              <span class="menu-d">How we work</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="work.html" data-menu-item="4">
+              <span class="menu-n">04</span>
+              <span class="menu-w"><span>Work</span></span>
+              <span class="menu-d">Our work</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="insights.html" data-menu-item="5">
+              <span class="menu-n">05</span>
+              <span class="menu-w"><span>Insights</span></span>
+              <span class="menu-d">Ideas &amp; notes</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="contact.html" data-menu-item="6">
+              <span class="menu-n">06</span>
+              <span class="menu-w"><span>Contact</span></span>
+              <span class="menu-d">Start a conversation</span>
+              <span class="menu-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          </ul>
+        </nav>
+
+        <div class="site-menu-foot">
+          <a class="menu-contact" href="mailto:vatzglobal@gmail.com">vatzglobal@gmail.com</a>
+          <a class="menu-contact" href="tel:+918111868800">+91 8111 86 88 00</a>
+          <a class="btn btn-light" href="contact.html">Start a project <span class="btn-dot" aria-hidden="true"></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <!-- Shared inner-page hero (same pattern as About / Contact). -->
+    <section class="page-hero sv-hero" aria-labelledby="sv-title">
+      <div class="page-hero-grid" aria-hidden="true"></div>
+      <div class="container">
+        <nav class="crumbs reveal" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="services.html" aria-current="page">Services</a></li>
+          </ol>
+        </nav>
+
+        <p class="page-hero-kicker reveal"><span class="hm-dot" aria-hidden="true"></span>Services · Six capabilities</p>
+        <h1 class="page-title reveal" id="sv-title">Creative, digital and technology, <em>connected</em><span class="page-title-dot" aria-hidden="true"></span></h1>
+
+        <div class="page-hero-foot reveal">
+          <p class="page-lede">A service portfolio designed to cover the essential creative, marketing and technology needs of growing businesses — coordinated by one team around your goals.</p>
+          <div class="page-hero-actions">
+            <a class="btn btn-violet" href="contact.html">Start a project <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+            <a class="btn btn-ghost" href="#sv-engage-title">Ways to engage <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Index: the six services as one rounded card (jump links) -->
+    <div class="sv-idx-band">
+      <div class="container">
+        <nav class="sv-idx" aria-label="Our services">
+          <ul>
+            <li class="reveal"><a href="#digital-marketing" data-n="1"><span class="sv-idx-n">01</span><span class="sv-idx-name">Digital Marketing &amp; Growth</span><span class="sv-idx-g">Core</span><span class="sv-idx-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a></li>
+            <li class="reveal"><a href="#branding" data-n="2"><span class="sv-idx-n">02</span><span class="sv-idx-name">Branding &amp; Creative Design</span><span class="sv-idx-g">Core</span><span class="sv-idx-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a></li>
+            <li class="reveal"><a href="#web-software" data-n="3"><span class="sv-idx-n">03</span><span class="sv-idx-name">Web &amp; Software Development</span><span class="sv-idx-g">Core</span><span class="sv-idx-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a></li>
+            <li class="reveal"><a href="#ui-ux" data-n="4"><span class="sv-idx-n">04</span><span class="sv-idx-name">UI/UX &amp; Product Design</span><span class="sv-idx-g">Specialist</span><span class="sv-idx-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a></li>
+            <li class="reveal"><a href="#media-production" data-n="5"><span class="sv-idx-n">05</span><span class="sv-idx-name">Photography &amp; Media Production</span><span class="sv-idx-g">Specialist</span><span class="sv-idx-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a></li>
+            <li class="reveal"><a href="#ai-automation" data-n="6"><span class="sv-idx-n">06</span><span class="sv-idx-name">AI Solutions &amp; Business Automation</span><span class="sv-idx-g">Specialist</span><span class="sv-idx-go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <!-- ============ 01 CORE SERVICES ============ -->
+    <!-- Chapters beside a sticky photo frame (services.js crossfades the frame to the
+         chapter nearest mid-screen and dims the others). Without JS / ≤860px each
+         chapter shows its own photo and the frame is hidden. -->
+    <section class="sv-group section" aria-labelledby="sv-core-title" data-sv-group>
+      <div class="container">
+        <header class="hm-head">
+          <div class="hm-head-main">
+            <span class="index-label"><span>01</span> Core services</span>
+            <h2 id="sv-core-title" class="hm-h2 reveal">Strategy, brand and <em>platforms.</em></h2>
+          </div>
+          <div class="hm-intro reveal">
+            <p>The essentials every growing business needs — <span class="hm-hl">connecting strategy, creativity and technology to deliver meaningful business outcomes.</span></p>
+          </div>
+        </header>
+
+        <div class="sv-group-grid">
+          <div class="sv-stage-col" aria-hidden="true">
+            <div class="sv-stage">
+              <div class="sv-frame">
+                <img class="is-active" data-sv-slide src="../assets/images/home/svc-marketing.jpg" alt="" width="1200" height="855" decoding="async">
+                <img data-sv-slide src="../assets/images/home/svc-branding.jpg" alt="" width="1200" height="1500" decoding="async" loading="lazy">
+                <img data-sv-slide src="../assets/images/home/svc-web.jpg" alt="" width="1200" height="1500" decoding="async" loading="lazy">
+                <span class="sv-ticks"><i class="is-active" data-sv-tick></i><i data-sv-tick></i><i data-sv-tick></i></span>
+                <span class="sv-frame-cap">
+                  <span class="sv-cap is-active" data-sv-cap><b>01</b>Digital Marketing &amp; Growth</span>
+                  <span class="sv-cap" data-sv-cap><b>02</b>Branding &amp; Creative Design</span>
+                  <span class="sv-cap" data-sv-cap><b>03</b>Web &amp; Software Development</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="sv-chapters">
+            <article class="sv-ch is-on" id="digital-marketing" aria-labelledby="sv-ch1-title" data-sv-ch="0">
+              <div class="sv-ch-inner reveal">
+                <div class="sv-ch-media"><img src="../assets/images/home/svc-marketing.jpg" alt="" width="1200" height="855" loading="lazy" decoding="async"></div>
+                <div class="sv-ch-top"><span class="hm-chip" aria-hidden="true">SERVICE_01</span><span class="sv-ch-num" aria-hidden="true">01</span></div>
+                <h3 class="sv-ch-title" id="sv-ch1-title">Digital Marketing &amp; <em>Growth</em></h3>
+                <p class="sv-ch-text">Improve visibility, reach the right audience and support measurable marketing outcomes.</p>
+                <div class="sv-ch-block">
+                  <span class="sv-ch-k">What's included</span>
+                  <ul class="sv-ch-list">
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Social media marketing &amp; management</li>
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>SEO, Google Ads &amp; Meta Ads</li>
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Content strategy &amp; campaigns</li>
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Online brand promotion</li>
+                  </ul>
+                </div>
+                <div class="sv-ch-foot">
+                  <div class="sv-ch-ways"><span class="sv-ch-k">Ways to engage</span><ul class="hm-tags"><li>Monthly retainer</li><li>Campaign</li></ul></div>
+                  <a class="link-arrow" href="services/digital-marketing.html">Explore the service <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="sv-ch" id="branding" aria-labelledby="sv-ch2-title" data-sv-ch="1">
+              <div class="sv-ch-inner reveal">
+                <div class="sv-ch-media"><img src="../assets/images/home/svc-branding.jpg" alt="" width="1200" height="1500" loading="lazy" decoding="async"></div>
+                <div class="sv-ch-top"><span class="hm-chip" aria-hidden="true">SERVICE_02</span><span class="sv-ch-num" aria-hidden="true">02</span></div>
+                <h3 class="sv-ch-title" id="sv-ch2-title">Branding &amp; Creative <em>Design</em></h3>
+                <p class="sv-ch-text">Build distinctive identities and consistent visual communication across every customer touchpoint.</p>
+                <div class="sv-ch-block">
+                  <span class="sv-ch-k">What's included</span>
+                  <ul class="sv-ch-list">
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Brand strategy &amp; identity</li>
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Logo design &amp; brand guidelines</li>
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Graphic &amp; social media design</li>
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Advertising &amp; print materials</li>
+                  </ul>
+                </div>
+                <div class="sv-ch-foot">
+                  <div class="sv-ch-ways"><span class="sv-ch-k">Ways to engage</span><ul class="hm-tags"><li>Defined project</li><li>Monthly retainer</li><li>Campaign</li></ul></div>
+                  <a class="link-arrow" href="services/branding.html">Explore the service <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="sv-ch" id="web-software" aria-labelledby="sv-ch3-title" data-sv-ch="2">
+              <div class="sv-ch-inner reveal">
+                <div class="sv-ch-media"><img src="../assets/images/home/svc-web.jpg" alt="" width="1200" height="1500" loading="lazy" decoding="async"></div>
+                <div class="sv-ch-top"><span class="hm-chip" aria-hidden="true">SERVICE_03</span><span class="sv-ch-num" aria-hidden="true">03</span></div>
+                <h3 class="sv-ch-title" id="sv-ch3-title">Web &amp; Software <em>Development</em></h3>
+                <p class="sv-ch-text">Create functional digital platforms that support your online presence and operations.</p>
+                <div class="sv-ch-block">
+                  <span class="sv-ch-k">What's included</span>
+                  <ul class="sv-ch-list">
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Business &amp; e-commerce websites</li>
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Landing pages &amp; web applications</li>
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Custom software solutions</li>
+                    <li><span class="hm-glyph is-ring" aria-hidden="true"></span>Maintenance &amp; technical support</li>
+                  </ul>
+                </div>
+                <div class="sv-ch-foot">
+                  <div class="sv-ch-ways"><span class="sv-ch-k">Ways to engage</span><ul class="hm-tags"><li>Defined project</li><li>Monthly retainer</li></ul></div>
+                  <a class="link-arrow" href="services/web-software.html">Explore the service <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 SPECIALIST CAPABILITIES ============ -->
+    <!-- Same chapter mechanics, mirrored: frame on the right, on --bg-2. -->
+    <section class="sv-group sv-group-alt section" aria-labelledby="sv-spec-title" data-sv-group>
+      <div class="container">
+        <header class="hm-head">
+          <div class="hm-head-main">
+            <span class="index-label"><span>02</span> Specialist capabilities</span>
+            <h2 id="sv-spec-title" class="hm-h2 reveal">Design, media and <em>intelligent</em> solutions.</h2>
+          </div>
+          <div class="hm-intro reveal">
+            <p>Specialist capabilities complement the core services — <span class="hm-hl">and expand the ways we can support your project.</span></p>
+          </div>
+        </header>
+
+        <div class="sv-group-grid is-flip">
+          <div class="sv-stage-col" aria-hidden="true">
+            <div class="sv-stage">
+              <div class="sv-frame">
+                <img class="is-active" data-sv-slide src="../assets/images/home/svc-uiux.jpg" alt="" width="1200" height="800" decoding="async" loading="lazy">
+                <img data-sv-slide src="../assets/images/home/svc-media.jpg" alt="" width="1200" height="1500" decoding="async" loading="lazy">
+                <img data-sv-slide src="../assets/images/home/svc-ai.jpg" alt="" width="1200" height="675" decoding="async" loading="lazy">
+                <span class="sv-ticks"><i class="is-active" data-sv-tick></i><i data-sv-tick></i><i data-sv-tick></i></span>
+                <span class="sv-frame-cap">
+                  <span class="sv-cap is-active" data-sv-cap><b>04</b>UI/UX &amp; Product Design</span>
+                  <span class="sv-cap" data-sv-cap><b>05</b>Photography &amp; Media Production</span>
+                  <span class="sv-cap" data-sv-cap><b>06</b>AI Solutions &amp; Business Automation</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="sv-chapters">
+            <article class="sv-ch is-on" id="ui-ux" aria-labelledby="sv-ch4-title" data-sv-ch="0">
+              <div class="sv-ch-inner reveal">
+                <div class="sv-ch-media"><img src="../assets/images/home/svc-uiux.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></div>
+                <div class="sv-ch-top"><span class="hm-chip" aria-hidden="true">SERVICE_04</span><span class="sv-ch-num" aria-hidden="true">04</span></div>
+                <h3 class="sv-ch-title" id="sv-ch4-title">UI/UX &amp; Product <em>Design</em></h3>
+                <p class="sv-ch-text">Design intuitive, user-centred experiences for websites, apps and software products.</p>
+                <div class="sv-ch-block">
+                  <span class="sv-ch-k">What's included</span>
+                  <ul class="sv-ch-list">
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>UI and UX design</li>
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>Wireframes &amp; prototypes</li>
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>Research, IA &amp; user flows</li>
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>Design systems &amp; product UI</li>
+                  </ul>
+                </div>
+                <div class="sv-ch-foot">
+                  <div class="sv-ch-ways"><span class="sv-ch-k">Ways to engage</span><ul class="hm-tags"><li>Defined project</li></ul></div>
+                  <a class="link-arrow" href="services/ui-ux.html">Explore the service <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="sv-ch" id="media-production" aria-labelledby="sv-ch5-title" data-sv-ch="1">
+              <div class="sv-ch-inner reveal">
+                <div class="sv-ch-media"><img src="../assets/images/home/svc-media.jpg" alt="" width="1200" height="1500" loading="lazy" decoding="async"></div>
+                <div class="sv-ch-top"><span class="hm-chip" aria-hidden="true">SERVICE_05</span><span class="sv-ch-num" aria-hidden="true">05</span></div>
+                <h3 class="sv-ch-title" id="sv-ch5-title">Photography &amp; Media <em>Production</em></h3>
+                <p class="sv-ch-text">Create visual content that communicates your products, people and brand story.</p>
+                <div class="sv-ch-block">
+                  <span class="sv-ch-k">What's included</span>
+                  <ul class="sv-ch-list">
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>Product &amp; corporate photography</li>
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>Event photography</li>
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>Brand videos &amp; social reels</li>
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>Video editing &amp; motion graphics</li>
+                  </ul>
+                </div>
+                <div class="sv-ch-foot">
+                  <div class="sv-ch-ways"><span class="sv-ch-k">Ways to engage</span><ul class="hm-tags"><li>Defined project</li><li>Campaign</li></ul></div>
+                  <a class="link-arrow" href="services/media-production.html">Explore the service <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="sv-ch" id="ai-automation" aria-labelledby="sv-ch6-title" data-sv-ch="2">
+              <div class="sv-ch-inner reveal">
+                <div class="sv-ch-media"><img src="../assets/images/home/svc-ai.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async"></div>
+                <div class="sv-ch-top"><span class="hm-chip" aria-hidden="true">SERVICE_06</span><span class="sv-ch-num" aria-hidden="true">06</span></div>
+                <h3 class="sv-ch-title" id="sv-ch6-title">AI Solutions &amp; Business <em>Automation</em></h3>
+                <p class="sv-ch-text">Use AI and automation to improve productivity and simplify business workflows.</p>
+                <div class="sv-ch-block">
+                  <span class="sv-ch-k">What's included</span>
+                  <ul class="sv-ch-list">
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>AI-assisted content &amp; creative</li>
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>Business process automation</li>
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>Workflow automation &amp; integration</li>
+                    <li><span class="hm-glyph is-notch" aria-hidden="true"></span>Productivity and AI-based solutions</li>
+                  </ul>
+                </div>
+                <div class="sv-ch-foot">
+                  <div class="sv-ch-ways"><span class="sv-ch-k">Ways to engage</span><ul class="hm-tags"><li>Defined project</li><li>Campaign</li></ul></div>
+                  <a class="link-arrow" href="services/ai-automation.html">Explore the service <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 ONE WAY OF WORKING ============ -->
+    <!-- Four steps on one dashed line that draws left -> right on reveal (vertical ≤860px). -->
+    <section class="sv-flow-sec section" aria-labelledby="sv-flow-title">
+      <div class="container">
+        <header class="hm-head">
+          <div class="hm-head-main">
+            <span class="index-label"><span>03</span> How every service runs</span>
+            <h2 id="sv-flow-title" class="hm-h2 reveal">Six services. <em>One way</em> of working.</h2>
+          </div>
+          <div class="hm-intro reveal">
+            <p>Our core team manages the relationship, requirements, coordination and quality — <span class="hm-hl">bringing in the right professionals for each project's scope.</span></p>
+          </div>
+        </header>
+
+        <div class="sv-flow reveal">
+          <span class="sv-flow-line" aria-hidden="true"><i></i></span>
+          <ol class="sv-flow-steps">
+          <li class="sv-step">
+            <span class="sv-step-node" aria-hidden="true"><span class="hm-glyph is-dot"></span></span>
+            <span class="hm-chip" aria-hidden="true">STEP_01</span>
+            <h3>Understand the need.</h3>
+            <p>We start with your business and your goals, then shape the right mix of services around them.</p>
+          </li>
+          <li class="sv-step">
+            <span class="sv-step-node" aria-hidden="true"><span class="hm-glyph is-notch"></span></span>
+            <span class="hm-chip" aria-hidden="true">STEP_02</span>
+            <h3>Bring the right expertise.</h3>
+            <p>Our core team brings in the specialists and partners each project calls for.</p>
+          </li>
+          <li class="sv-step">
+            <span class="sv-step-node" aria-hidden="true"><span class="hm-glyph is-ring"></span></span>
+            <span class="hm-chip" aria-hidden="true">STEP_03</span>
+            <h3>Deliver with care.</h3>
+            <p>Scope, deliverables, timeline and pricing are agreed up front — then we deliver to them.</p>
+          </li>
+          <li class="sv-step">
+            <span class="sv-step-node" aria-hidden="true"><span class="hm-glyph ab-glyph-dash"></span></span>
+            <span class="hm-chip" aria-hidden="true">STEP_04</span>
+            <h3>Keep evolving.</h3>
+            <p>As your needs, your customers and technology change, the support grows with you.</p>
+          </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 WAYS TO ENGAGE ============ -->
+    <!-- ONE rounded card: column labels, three model rows split by hairlines, then a
+         two-cell footer (defined up front / quoted separately). -->
+    <section class="sv-engage section" aria-labelledby="sv-engage-title">
+      <div class="container">
+        <header class="hm-head">
+          <div class="hm-head-main">
+            <span class="index-label"><span>04</span> Ways to engage</span>
+            <h2 id="sv-engage-title" class="hm-h2 reveal">Choose how we <em>work together.</em></h2>
+          </div>
+          <div class="hm-intro reveal">
+            <p>Predictable monthly support, defined projects or focused campaigns — <span class="hm-hl">so you always know what you're getting.</span></p>
+          </div>
+        </header>
+
+        <div class="sv-eng reveal">
+          <div class="sv-eng-head" aria-hidden="true">
+            <span>Model</span><span>What it is</span><span>Typical work</span>
+          </div>
+          <ul class="sv-eng-rows">
+            <li class="sv-eng-row">
+              <div class="sv-eng-name"><span class="hm-glyph is-ring" aria-hidden="true"></span><span class="sv-eng-k">i · Monthly</span><h3>Retainers</h3></div>
+              <p class="sv-eng-text">Continuous support that keeps your brand visible and your platforms healthy.</p>
+              <ul class="sv-eng-work">
+                <li>Social media management</li><li>Digital marketing</li><li>Monthly creative support</li><li>Website maintenance</li><li>Ongoing digital support</li>
+              </ul>
+            </li>
+            <li class="sv-eng-row">
+              <div class="sv-eng-name"><span class="hm-glyph is-notch" aria-hidden="true"></span><span class="sv-eng-k">ii · Project-based</span><h3>Defined projects</h3></div>
+              <p class="sv-eng-text">Clear deliverables with a fixed scope, from first brief to final handover.</p>
+              <ul class="sv-eng-work">
+                <li>Branding &amp; identity</li><li>Website development</li><li>UI/UX design</li><li>Software development</li><li>Photography &amp; videography</li>
+              </ul>
+            </li>
+            <li class="sv-eng-row">
+              <div class="sv-eng-name"><span class="hm-glyph is-dot" aria-hidden="true"></span><span class="sv-eng-k">iii · Specialist</span><h3>Campaigns</h3></div>
+              <p class="sv-eng-text">Focused engagements built around a launch, a moment or a new capability.</p>
+              <ul class="sv-eng-work">
+                <li>Advertising campaigns</li><li>Promotional video production</li><li>Event coverage</li><li>Special creative campaigns</li><li>AI &amp; automation projects</li>
+              </ul>
+            </li>
+          </ul>
+          <div class="sv-eng-foot">
+            <p><span class="hm-chip" aria-hidden="true">UP_FRONT</span>Every engagement defines scope, deliverables, timeline and pricing before work begins.</p>
+            <p><span class="hm-chip" aria-hidden="true">SEPARATE</span>Advertising budgets, hosting, production and third-party costs are quoted separately.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <!-- Same as home / About: simple, centred. -->
+    <section class="hm-cta" aria-labelledby="cta-title">
+      <div class="container hm-cta-inner">
+        <p class="hm-cta-eyebrow"><span class="hm-dot" aria-hidden="true"></span>Not sure where to start?</p>
+        <h2 id="cta-title" class="hm-h2 hm-cta-title reveal">Let's build what's <em>next.</em></h2>
+        <p class="hm-cta-lead reveal">Tell us what you need. We'll bring the right expertise — with scope, timeline and pricing defined up front.</p>
+        <div class="hm-cta-actions reveal">
+          <a class="btn btn-violet" href="contact.html">Start a project <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+          <a class="btn btn-ghost" href="about.html">Meet VATZ Global</a>
+        </div>
+        <ul class="hm-cta-icons reveal">
+          <li><a class="hm-cta-icon" href="mailto:vatzglobal@gmail.com" aria-label="Email vatzglobal@gmail.com" title="vatzglobal@gmail.com"><svg class="ico" viewBox="0 0 24 24" focusable="false"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></a></li>
+          <li><a class="hm-cta-icon" href="tel:+918111868800" aria-label="Call +91 8111 86 88 00" title="+91 8111 86 88 00"><svg class="ico" viewBox="0 0 24 24" focusable="false"><path d="M6.6 3.5h2.6l1.5 4.2-2 1.4a11 11 0 0 0 6.2 6.2l1.4-2 4.2 1.5v2.6A2.1 2.1 0 0 1 18.4 19.5 15.5 15.5 0 0 1 4.5 5.6 2.1 2.1 0 0 1 6.6 3.5z"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="../assets/images/logo/vatz-global-white.svg" alt="VATZ Global" width="168" height="79">
+          <p>A creative, digital and technology solutions company. Beyond digital. Built for growth.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <div>
+            <h3 class="footer-heading">Company</h3>
+            <ul>
+              <li><a href="about.html">About</a></li>
+              <li><a href="approach.html">Approach</a></li>
+              <li><a href="work.html">Work</a></li>
+              <li><a href="insights.html">Insights</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Services</h3>
+            <ul>
+              <li><a href="services/digital-marketing.html">Digital Marketing</a></li>
+              <li><a href="services/branding.html">Branding &amp; Design</a></li>
+              <li><a href="services/web-software.html">Web &amp; Software</a></li>
+              <li><a href="services/ui-ux.html">UI/UX Design</a></li>
+              <li><a href="services/media-production.html">Media Production</a></li>
+              <li><a href="services/ai-automation.html">AI &amp; Automation</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Contact</h3>
+            <ul>
+              <li><a href="mailto:vatzglobal@gmail.com">vatzglobal@gmail.com</a></li>
+              <li><a href="tel:+918111868800">+91 8111 86 88 00</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <p class="footer-mark" aria-hidden="true">VATZ</p>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> VATZ Global. All rights reserved.</span>
+        <span class="footer-acronym">Visual • Audio • Tech • Zone</span>
+        <span><a href="privacy.html">Privacy</a> <span aria-hidden="true">/</span> <a href="terms.html">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+  <!-- Floating WhatsApp contact (every page). The bubble pops up once per visit
+       (main.js initWhatsApp); hidden without JS. -->
+  <div class="wa-float-wrap" data-wa>
+    <div class="wa-tip" data-wa-tip hidden>
+      <button class="wa-tip-close" type="button" aria-label="Dismiss" data-wa-close><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+      <span class="wa-tip-k"><span class="wa-tip-live" aria-hidden="true"></span>VATZ Global</span>
+      <p class="wa-tip-text">Hi there! Have a project in mind? Chat with us on WhatsApp.</p>
+      <a class="wa-tip-go" href="https://wa.me/918111868800?text=Hi%20VATZ%20Global%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">Start a chat <span aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" focusable="false"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span></a>
+    </div>
+    <a class="wa-float" href="https://wa.me/918111868800?text=Hi%20VATZ%20Global%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat with VATZ Global on WhatsApp (opens in a new tab)">
+      <svg class="wa-float-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+    </a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Logs / temp
+*.log
+*.tmp
+
+# Internal source document (not for the repo)
+Vatz_Global_Profile_3469.pdf

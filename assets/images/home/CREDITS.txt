@@ -1,0 +1,18 @@
+Photos from Unsplash (Unsplash License). Source IDs:
+approach-meeting.jpg  https://images.unsplash.com/photo-1542744173-8e7e53415bb0  (1400x934)
+company-team.jpg  https://images.unsplash.com/photo-1522071820081-009f0129c71c  (1400x934)
+hero-abstract.jpg  https://images.unsplash.com/photo-1620641788421-7a1c342ea42e  (1600x1200)  — recoloured Dec 17 2026: pink/blue hues mapped onto brand violet #8400f5 + lilac core (shape unchanged)
+svc-ai.jpg  https://images.unsplash.com/photo-1677442136019-21780ecad995  (1200x675)
+svc-branding.jpg  https://images.unsplash.com/photo-1561070791-2526d30994b5  (1200x1500)
+svc-marketing.jpg  https://images.unsplash.com/photo-1460925895917-afdab827c52f  (1200x855)
+svc-media.jpg  https://images.unsplash.com/photo-1516035069371-29a1b244cc32  (1200x1500)
+svc-uiux.jpg  https://images.unsplash.com/photo-1581291518857-4e27b48ff24e  (1200x800)
+svc-web.jpg  https://images.unsplash.com/photo-1547658719-da2b51169166  (1200x1500)
+vision-summit.jpg  https://images.unsplash.com/photo-1492691527719-9d1e07e534b4  (1600x1066)
+reel-visual.jpg  https://images.unsplash.com/photo-1535016120720-40c646be5580  (1800x1200)
+reel-audio.jpg  https://images.unsplash.com/photo-1478737270239-2f02b77fc618  (1800x1200)
+reel-tech.jpg  https://images.unsplash.com/photo-1518770660439-4636190af475  (1800x1200)
+reel-zone.jpg  https://images.unsplash.com/photo-1451187580459-43490279c0fa  (1800x1198)
+
+Full-bleed images re-exported Dec 2026 from 3200px originals: hero-abstract (2880 + -sm 1440, colour grade baked in),
+reel-* and vision-summit (2400 + -sm 1280).
